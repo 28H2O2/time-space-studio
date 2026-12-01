@@ -1,4 +1,579 @@
 {
   "version": 1,
-  "issues": []
+  "issues": [
+    {
+      "id": "queue-fountain-scales",
+      "notBefore": "2026-12-02",
+      "title": "从桌面到花园的喷泉",
+      "approvedBy": "codex",
+      "approvedAt": "2026-12-01T03:33:32.025Z",
+      "featuredIds": [
+        "cma-table-fountain-1924-859",
+        "cma-gothic-fountain-design-1937-565",
+        "cma-atget-enceladus-1985-117"
+      ],
+      "artworks": [
+        {
+          "id": "cma-table-fountain-1924-859",
+          "title": "桌上喷泉",
+          "titleOriginal": "Table Fountain",
+          "creator": "未知",
+          "year": "约1320–1340年",
+          "category": "art",
+          "methods": [
+            "层叠",
+            "镂空"
+          ],
+          "topics": [
+            "喷泉",
+            "金工"
+          ],
+          "sourceUrl": "https://www.clevelandart.org/art/1924.859",
+          "imageKey": "cma-table-fountain-1924-859.jpg",
+          "width": 3033,
+          "height": 3400,
+          "rights": {
+            "label": "CC0 · Public Domain",
+            "url": "https://www.clevelandart.org/open-access",
+            "credit": "Maker unknown, Table Fountain, c. 1320–40. The Cleveland Museum of Art, Gift of J. H. Wade, 1924.859.",
+            "usage": "馆方开放藏品图像，以 CC0 提供。本站使用馆方印刷分辨率 JPEG，保留完整画幅及馆藏署名。"
+          },
+          "observation": "几根细柱托起宽台，外沿伸出兽首。往上看，彩色珐琅片排成一圈，两侧的小轮盘高过栏杆。",
+          "evidence": "馆藏编号 1924.859，馆方媒介记为 gilt-silver and translucent enamels。已核对藏品页的年代、署名与入藏记录，开放数据标记为 CC0。",
+          "analysis": {
+            "structure": "底座窄，出水的兽首却探得很远，从正面就能看出水将落在支架之外。",
+            "borrow": "给器物画侧影时，把决定用途的突出部分留在轮廓上。",
+            "application": "解释小型水利装置时，可以先标出出水口，再带读者看支撑它的层架。"
+          },
+          "locations": {
+            "collection": {
+              "id": "cleveland-museum-of-art",
+              "name": "克利夫兰艺术博物馆",
+              "region": "美国俄亥俄州克利夫兰",
+              "note": "馆藏编号 1924.859。",
+              "mapQuery": "Cleveland Museum of Art, Cleveland, USA",
+              "sourceUrl": "https://www.clevelandart.org/art/1924.859",
+              "checkedAt": "2026-12-01",
+              "verification": "source"
+            }
+          },
+          "writing": {
+            "author": "codex",
+            "generatedAt": "2026-12-01T03:33:32.025Z",
+            "inputHash": "7dd772da60270e21521dca6772caa667ca6e7064a3216e6ffa057f6e364be958",
+            "referenceSources": [
+              "https://www.clevelandart.org/art/1924.859",
+              "https://www.clevelandart.org/open-access"
+            ]
+          },
+          "addedAt": "2026-12-01T03:33:32.025Z"
+        },
+        {
+          "id": "cma-gothic-fountain-design-1937-565",
+          "title": "哥特式喷泉设计图",
+          "titleOriginal": "Design for a Gothic Fountain",
+          "creator": "持钥匙的W大师",
+          "year": "约1470年",
+          "category": "graphic",
+          "methods": [
+            "轴线对称",
+            "线刻"
+          ],
+          "topics": [
+            "喷泉",
+            "器物设计"
+          ],
+          "sourceUrl": "https://www.clevelandart.org/art/1937.565",
+          "imageKey": "cma-gothic-fountain-design-1937-565.jpg",
+          "width": 1636,
+          "height": 3400,
+          "rights": {
+            "label": "CC0 · Public Domain",
+            "url": "https://www.clevelandart.org/open-access",
+            "credit": "Master W with the Key, Design for a Gothic Fountain, c. 1470. The Cleveland Museum of Art, Dudley P. Allen Fund, 1937.565.",
+            "usage": "馆方开放藏品图像，以 CC0 提供。本站使用馆方印刷分辨率 JPEG，保留完整画幅及馆藏署名。"
+          },
+          "observation": "细尖塔几乎触到纸边，两侧小塔逐级降低。底部的方池露出转角，池壁比上方的尖拱浓黑。",
+          "evidence": "馆藏编号 1937.565，馆方媒介记为 engraving。已核对藏品页的年代、署名与入藏记录，开放数据标记为 CC0。",
+          "analysis": {
+            "structure": "尖顶、支柱和池角沿中轴展开。刻线在底部加密，把能盛水的部分从通透的上层区分出来。",
+            "borrow": "用线距交代厚薄，让镂空的框架与封闭的池壁在同一张图上读得清。",
+            "application": "适合为展签绘制器物结构图，交代构件之间的高差。"
+          },
+          "locations": {
+            "collection": {
+              "id": "cleveland-museum-of-art",
+              "name": "克利夫兰艺术博物馆",
+              "region": "美国俄亥俄州克利夫兰",
+              "note": "馆藏编号 1937.565。",
+              "mapQuery": "Cleveland Museum of Art, Cleveland, USA",
+              "sourceUrl": "https://www.clevelandart.org/art/1937.565",
+              "checkedAt": "2026-12-01",
+              "verification": "source",
+              "isImpression": true
+            }
+          },
+          "writing": {
+            "author": "codex",
+            "generatedAt": "2026-12-01T03:33:32.025Z",
+            "inputHash": "48dbcea20a17849820d30d427427dd4866627da2d0af4524983e2f250fb31c0b",
+            "referenceSources": [
+              "https://www.clevelandart.org/art/1937.565",
+              "https://www.clevelandart.org/open-access"
+            ]
+          },
+          "addedAt": "2026-12-01T03:33:32.025Z"
+        },
+        {
+          "id": "cma-atget-enceladus-1985-117",
+          "title": "凡尔赛的恩克拉多斯喷泉",
+          "titleOriginal": "Versailles, Fountain of Enceladus",
+          "creator": "欧仁·阿杰",
+          "year": "1922–1923年",
+          "category": "time-space",
+          "methods": [
+            "倒影",
+            "明暗对照"
+          ],
+          "topics": [
+            "喷泉",
+            "园林摄影"
+          ],
+          "sourceUrl": "https://www.clevelandart.org/art/1985.117",
+          "imageKey": "cma-atget-enceladus-1985-117.jpg",
+          "width": 2641,
+          "height": 3400,
+          "rights": {
+            "label": "CC0 · Public Domain",
+            "url": "https://www.clevelandart.org/open-access",
+            "credit": "Eugène Atget, Versailles, Fountain of Enceladus, 1922–1923. The Cleveland Museum of Art, John L. Severance Fund, 1985.117.",
+            "usage": "馆方开放藏品图像，以 CC0 提供。本站使用馆方印刷分辨率 JPEG，保留完整画幅及馆藏署名。"
+          },
+          "observation": "石堆中露出巨人的头部。身后的树几乎连成一片黑色，前景池面却有一道朝向画面下缘的亮痕。",
+          "evidence": "馆藏编号 1985.117，馆方媒介记为 albumen print, gold toned。已核对藏品页的年代、署名与入藏记录，开放数据标记为 CC0。",
+          "analysis": {
+            "structure": "人物只占池心一小块，前后的暗部把目光留在脸上和水面的反光处。",
+            "borrow": "拍园林雕塑时多留一点池面，让水中的光斑交代观看距离。",
+            "application": "同一组园林照片里，可以用倒影和树影记录池岸到雕塑的空间关系。"
+          },
+          "locations": {
+            "collection": {
+              "id": "cleveland-museum-of-art",
+              "name": "克利夫兰艺术博物馆",
+              "region": "美国俄亥俄州克利夫兰",
+              "note": "馆藏编号 1985.117。",
+              "mapQuery": "Cleveland Museum of Art, Cleveland, USA",
+              "sourceUrl": "https://www.clevelandart.org/art/1985.117",
+              "checkedAt": "2026-12-01",
+              "verification": "source",
+              "isImpression": true
+            },
+            "depicted": [
+              {
+                "id": "versailles-enceladus",
+                "name": "凡尔赛宫花园的恩克拉多斯喷泉",
+                "region": "法国凡尔赛",
+                "note": "馆方题名指明这座喷泉。",
+                "mapQuery": "Bosquet de l’Encelade, Versailles, France",
+                "sourceUrl": "https://www.clevelandart.org/art/1985.117",
+                "checkedAt": "2026-12-01",
+                "verification": "source"
+              }
+            ]
+          },
+          "writing": {
+            "author": "codex",
+            "generatedAt": "2026-12-01T03:33:32.025Z",
+            "inputHash": "1fdfb8d165b0a4f847679ea80dbaa1d46825ee3447ea9e6edc19859a4b4ada59",
+            "referenceSources": [
+              "https://www.clevelandart.org/art/1985.117",
+              "https://www.clevelandart.org/open-access"
+            ]
+          },
+          "addedAt": "2026-12-01T03:33:32.025Z"
+        }
+      ]
+    },
+    {
+      "id": "queue-window-frames",
+      "notBefore": "2026-12-03",
+      "title": "窗框里的远近",
+      "approvedBy": "codex",
+      "approvedAt": "2026-12-01T03:33:32.025Z",
+      "featuredIds": [
+        "cma-hinds-window-1966-432",
+        "cma-rembrandt-window-1934-350",
+        "cma-catel-naples-1994-198"
+      ],
+      "artworks": [
+        {
+          "id": "cma-hinds-window-1966-432",
+          "title": "欣兹宅的彩色玻璃窗",
+          "titleOriginal": "Hinds House Window",
+          "creator": "蒂芙尼玻璃装饰公司",
+          "year": "约1900年",
+          "category": "art",
+          "methods": [
+            "分格",
+            "透光色块"
+          ],
+          "topics": [
+            "窗",
+            "彩色玻璃"
+          ],
+          "sourceUrl": "https://www.clevelandart.org/art/1966.432",
+          "imageKey": "cma-hinds-window-1966-432.jpg",
+          "width": 1717,
+          "height": 3400,
+          "rights": {
+            "label": "CC0 · Public Domain",
+            "url": "https://www.clevelandart.org/open-access",
+            "credit": "Tiffany Glass & Decorating Company, Hinds House Window, c. 1900. The Cleveland Museum of Art, Gift of Mrs. Robert M. Fallon, 1966.432.",
+            "usage": "馆方开放藏品图像，以 CC0 提供。本站使用馆方印刷分辨率 JPEG，保留完整画幅及馆藏署名。"
+          },
+          "observation": "上下两带深绿色玻璃围着中间的景色，黄绿色小方格沿外框排开。中段可见浅色柱子，柱旁枝叶盖住了部分天空。",
+          "evidence": "馆藏编号 1966.432，馆方媒介记为 leaded glass。已核对藏品页的年代、署名与入藏记录，开放数据标记为 CC0。",
+          "analysis": {
+            "structure": "边框保持等宽，景物里的玻璃片却随枝叶和石柱改变大小；两种分块把平面窗格和深处的风景接在一起。",
+            "borrow": "用规则的小格收住四边，在中央放开轮廓，景物就能从装饰边框里显出来。",
+            "application": "可用于检查一幅透光拼画：远看先认出景物，走近再看各块玻璃的接缝。"
+          },
+          "locations": {
+            "collection": {
+              "id": "cleveland-museum-of-art",
+              "name": "克利夫兰艺术博物馆",
+              "region": "美国俄亥俄州克利夫兰",
+              "note": "馆藏编号 1966.432。",
+              "mapQuery": "Cleveland Museum of Art, Cleveland, USA",
+              "sourceUrl": "https://www.clevelandart.org/art/1966.432",
+              "checkedAt": "2026-12-01",
+              "verification": "source"
+            }
+          },
+          "writing": {
+            "author": "codex",
+            "generatedAt": "2026-12-01T03:33:32.025Z",
+            "inputHash": "5e80065d7a9037b9f4e91b971fdf56c5efb13e2d2af31dfb5182346eb319b25e",
+            "referenceSources": [
+              "https://www.clevelandart.org/art/1966.432",
+              "https://www.clevelandart.org/open-access"
+            ]
+          },
+          "addedAt": "2026-12-01T03:33:32.025Z"
+        },
+        {
+          "id": "cma-rembrandt-window-1934-350",
+          "title": "窗边作画的自画像",
+          "titleOriginal": "Self-Portrait Drawing at a Window",
+          "creator": "伦勃朗·范·莱因",
+          "year": "1648年",
+          "category": "graphic",
+          "methods": [
+            "排线",
+            "侧光"
+          ],
+          "topics": [
+            "窗",
+            "自画像"
+          ],
+          "sourceUrl": "https://www.clevelandart.org/art/1934.350",
+          "imageKey": "cma-rembrandt-window-1934-350.jpg",
+          "width": 2893,
+          "height": 3400,
+          "rights": {
+            "label": "CC0 · Public Domain",
+            "url": "https://www.clevelandart.org/open-access",
+            "credit": "Rembrandt van Rijn, Self-Portrait Drawing at a Window, 1648. The Cleveland Museum of Art, Gift of Leonard C. Hanna Jr., 1934.350.",
+            "usage": "馆方开放藏品图像，以 CC0 提供。本站使用馆方印刷分辨率 JPEG，保留完整画幅及馆藏署名。"
+          },
+          "observation": "左侧窗洞几乎是白的。人物从暗处面向观者，帽檐压着额头，一只手停在身前摊开的纸页上。",
+          "evidence": "馆藏编号 1934.350，馆方媒介记为 etching, drypoint, and engraving。已核对藏品页的年代、署名与入藏记录，开放数据标记为 CC0。",
+          "analysis": {
+            "structure": "窗边的浅色从左侧一直连到手下的纸，把窗、手和脸放进同一条光路。",
+            "borrow": "安排工作照时，把光源和手里的工作放在同一个取景框里。",
+            "application": "用于讲解版画明暗时，可以顺着纸张、脸颊到帽檐观察刻线怎样逐渐变密。"
+          },
+          "locations": {
+            "collection": {
+              "id": "cleveland-museum-of-art",
+              "name": "克利夫兰艺术博物馆",
+              "region": "美国俄亥俄州克利夫兰",
+              "note": "馆藏编号 1934.350。",
+              "mapQuery": "Cleveland Museum of Art, Cleveland, USA",
+              "sourceUrl": "https://www.clevelandart.org/art/1934.350",
+              "checkedAt": "2026-12-01",
+              "verification": "source",
+              "isImpression": true
+            }
+          },
+          "writing": {
+            "author": "codex",
+            "generatedAt": "2026-12-01T03:33:32.025Z",
+            "inputHash": "9efa9c49344774a56fa3e0c2a0cc6d79a40a7f0df090c60666afa65bdeeccdea",
+            "referenceSources": [
+              "https://www.clevelandart.org/art/1934.350",
+              "https://www.clevelandart.org/open-access"
+            ]
+          },
+          "addedAt": "2026-12-01T03:33:32.025Z"
+        },
+        {
+          "id": "cma-catel-naples-1994-198",
+          "title": "从窗口望见那不勒斯",
+          "titleOriginal": "A View of Naples through a Window",
+          "creator": "弗朗茨·路德维希·卡特尔",
+          "year": "1824年",
+          "category": "time-space",
+          "methods": [
+            "框景",
+            "远近层次"
+          ],
+          "topics": [
+            "窗",
+            "城市景观"
+          ],
+          "sourceUrl": "https://www.clevelandart.org/art/1994.198",
+          "imageKey": "cma-catel-naples-1994-198.jpg",
+          "width": 2412,
+          "height": 3400,
+          "rights": {
+            "label": "CC0 · Public Domain",
+            "url": "https://www.clevelandart.org/open-access",
+            "credit": "Franz Ludwig Catel, A View of Naples through a Window, 1824. The Cleveland Museum of Art, Mr. and Mrs. William H. Marlatt Fund, 1994.198.",
+            "usage": "馆方开放藏品图像，以 CC0 提供。本站使用馆方印刷分辨率 JPEG，保留完整画幅及馆藏署名。"
+          },
+          "observation": "薄帘在右边束起，留下斜斜的开口。栏杆下有一只小狗，远处的山峰上升起一缕烟。",
+          "evidence": "馆藏编号 1994.198，馆方媒介记为 oil on paper, mounted on canvas。已核对藏品页的年代、署名与入藏记录，开放数据标记为 CC0。",
+          "analysis": {
+            "structure": "门窗的竖框一直延伸到画面上缘，远山却只占开口里的一小截；室内和山之间隔着栏杆与街景。",
+            "borrow": "画远景时留一个贴近观者的小尺度参照物，例如这里的小狗与栏杆。",
+            "application": "适合用来比较同一城市的远眺视角，记录哪些地标能从室内看见。"
+          },
+          "locations": {
+            "collection": {
+              "id": "cleveland-museum-of-art",
+              "name": "克利夫兰艺术博物馆",
+              "region": "美国俄亥俄州克利夫兰",
+              "note": "馆藏编号 1994.198。",
+              "mapQuery": "Cleveland Museum of Art, Cleveland, USA",
+              "sourceUrl": "https://www.clevelandart.org/art/1994.198",
+              "checkedAt": "2026-12-01",
+              "verification": "source"
+            },
+            "depicted": [
+              {
+                "id": "naples",
+                "name": "那不勒斯",
+                "region": "意大利",
+                "note": "馆方说明画家从当地一间旅馆向外取景，未指明旅馆地址。",
+                "mapQuery": "Naples, Italy",
+                "sourceUrl": "https://www.clevelandart.org/art/1994.198",
+                "checkedAt": "2026-12-01",
+                "verification": "source"
+              },
+              {
+                "id": "vesuvius",
+                "name": "维苏威火山",
+                "region": "意大利坎帕尼亚",
+                "note": "馆方辨认出窗外远处的火山。",
+                "mapQuery": "Mount Vesuvius, Campania, Italy",
+                "sourceUrl": "https://www.clevelandart.org/art/1994.198",
+                "checkedAt": "2026-12-01",
+                "verification": "source"
+              }
+            ]
+          },
+          "writing": {
+            "author": "codex",
+            "generatedAt": "2026-12-01T03:33:32.025Z",
+            "inputHash": "75e2438333174e7c5b545f4e13f450cc29f8cd7c6c817fbe4b8c2eb676585fed",
+            "referenceSources": [
+              "https://www.clevelandart.org/art/1994.198",
+              "https://www.clevelandart.org/open-access"
+            ]
+          },
+          "addedAt": "2026-12-01T03:33:32.025Z"
+        }
+      ]
+    },
+    {
+      "id": "queue-spiral-surfaces",
+      "notBefore": "2026-12-04",
+      "title": "绕在器物上的旋纹",
+      "approvedBy": "codex",
+      "approvedAt": "2026-12-01T03:33:32.025Z",
+      "featuredIds": [
+        "cma-isis-serapis-ring-1916-103",
+        "cma-majiayao-spirals-2004-64",
+        "cma-addedomaros-stater-1969-147"
+      ],
+      "artworks": [
+        {
+          "id": "cma-isis-serapis-ring-1916-103",
+          "title": "伊西斯与塞拉皮斯螺旋金戒",
+          "titleOriginal": "Spiral Ring with Isis and Serapis",
+          "creator": "未知",
+          "year": "公元1–100年",
+          "category": "art",
+          "methods": [
+            "连续曲线",
+            "端点造型"
+          ],
+          "topics": [
+            "螺旋",
+            "首饰"
+          ],
+          "sourceUrl": "https://www.clevelandart.org/art/1916.103",
+          "imageKey": "cma-isis-serapis-ring-1916-103.jpg",
+          "width": 3067,
+          "height": 2639,
+          "rights": {
+            "label": "CC0 · Public Domain",
+            "url": "https://www.clevelandart.org/open-access",
+            "credit": "Maker unknown, Spiral Ring with Isis and Serapis, 1–100 CE. The Cleveland Museum of Art, Gift of Mr. and Mrs. J. H. Wade, 1916.103.",
+            "usage": "馆方开放藏品图像，以 CC0 提供。本站使用馆方印刷分辨率 JPEG，保留完整画幅及馆藏署名。"
+          },
+          "observation": "金带连续绕了几圈，两端各有一尊小胸像。靠近镜头的胸像正面可见，另一尊退在金圈后。",
+          "evidence": "馆藏编号 1916.103，馆方媒介记为 gold。已核对藏品页的年代、署名与入藏记录，开放数据标记为 CC0。",
+          "analysis": {
+            "structure": "中段重复绕圈，到了两端才变宽、出现面孔；视线沿金带走一遍，也就找到了两个端点。",
+            "borrow": "需要标出一条曲线的起止时，可以把标记直接做进两端的形状。",
+            "application": "拍摄开口首饰时，试着同时显出两端与中间的空隙。"
+          },
+          "locations": {
+            "collection": {
+              "id": "cleveland-museum-of-art",
+              "name": "克利夫兰艺术博物馆",
+              "region": "美国俄亥俄州克利夫兰",
+              "note": "馆藏编号 1916.103。",
+              "mapQuery": "Cleveland Museum of Art, Cleveland, USA",
+              "sourceUrl": "https://www.clevelandart.org/art/1916.103",
+              "checkedAt": "2026-12-01",
+              "verification": "source"
+            }
+          },
+          "writing": {
+            "author": "codex",
+            "generatedAt": "2026-12-01T03:33:32.025Z",
+            "inputHash": "63d292d934a0e467952da566a217aca23f79d5c077f1428f08225f96654c2496",
+            "referenceSources": [
+              "https://www.clevelandart.org/art/1916.103",
+              "https://www.clevelandart.org/open-access"
+            ]
+          },
+          "addedAt": "2026-12-01T03:33:32.025Z"
+        },
+        {
+          "id": "cma-majiayao-spirals-2004-64",
+          "title": "马家窑文化旋纹彩陶罐",
+          "titleOriginal": "Jar with Spiral Designs",
+          "creator": "未知",
+          "year": "公元前3300–2650年",
+          "category": "graphic",
+          "methods": [
+            "平行曲线",
+            "环带构图"
+          ],
+          "topics": [
+            "螺旋",
+            "彩陶"
+          ],
+          "sourceUrl": "https://www.clevelandart.org/art/2004.64",
+          "imageKey": "cma-majiayao-spirals-2004-64.jpg",
+          "width": 2806,
+          "height": 3400,
+          "rights": {
+            "label": "CC0 · Public Domain",
+            "url": "https://www.clevelandart.org/open-access",
+            "credit": "Maker unknown, Jar with Spiral Designs, 3300–2650 BCE. The Cleveland Museum of Art, Gift of Donna S. and James S. Reid Jr. in honor of Dr. Ju-hsi Chou, 2004.64.",
+            "usage": "馆方开放藏品图像，以 CC0 提供。本站使用馆方印刷分辨率 JPEG，保留完整画幅及馆藏署名。"
+          },
+          "observation": "黑色细线顺着鼓起的罐肩铺开，在两个圆点周围回旋。纹样到了腹部的横带就停下，下面露出陶土本色。",
+          "evidence": "馆藏编号 2004.64，馆方媒介记为 earthenware with slip-painted decoration。已核对藏品页的年代、署名与入藏记录，开放数据标记为 CC0。",
+          "analysis": {
+            "structure": "线与线的间距大致相等，行进方向却不断转弯，把几个旋心接成覆盖罐肩的一片纹样。",
+            "borrow": "在曲面上布置连续纹样时，先定旋心和下边界，再补进平行线。",
+            "application": "为容器设计环绕图案时，可用侧面草图检查相邻两组线有没有断开。"
+          },
+          "locations": {
+            "collection": {
+              "id": "cleveland-museum-of-art",
+              "name": "克利夫兰艺术博物馆",
+              "region": "美国俄亥俄州克利夫兰",
+              "note": "馆藏编号 2004.64。",
+              "mapQuery": "Cleveland Museum of Art, Cleveland, USA",
+              "sourceUrl": "https://www.clevelandart.org/art/2004.64",
+              "checkedAt": "2026-12-01",
+              "verification": "source"
+            }
+          },
+          "writing": {
+            "author": "codex",
+            "generatedAt": "2026-12-01T03:33:32.025Z",
+            "inputHash": "c28e08640ce8b15e49ba9156aa2ef6f4c312b5b00329f3b6aa2b17110a7cbe11",
+            "referenceSources": [
+              "https://www.clevelandart.org/art/2004.64",
+              "https://www.clevelandart.org/open-access"
+            ]
+          },
+          "addedAt": "2026-12-01T03:33:32.025Z"
+        },
+        {
+          "id": "cma-addedomaros-stater-1969-147",
+          "title": "阿德多马罗斯金币的两面",
+          "titleOriginal": "Addedomaros Stater: Crescents (obverse); Horse, Branch, and Spiral Sun (reverse)",
+          "creator": "未知",
+          "year": "公元前50年–公元10年",
+          "category": "graphic",
+          "methods": [
+            "浮雕",
+            "正反面对照"
+          ],
+          "topics": [
+            "螺旋",
+            "钱币"
+          ],
+          "sourceUrl": "https://www.clevelandart.org/art/1969.147",
+          "imageKey": "cma-addedomaros-stater-1969-147.jpg",
+          "width": 3400,
+          "height": 1748,
+          "rights": {
+            "label": "CC0 · Public Domain",
+            "url": "https://www.clevelandart.org/open-access",
+            "credit": "Maker unknown, Addedomaros Stater: Crescents (obverse); Horse, Branch, and Spiral Sun (reverse), 50 BCE–10 CE. The Cleveland Museum of Art, The Norweb Collection, 1969.147.",
+            "usage": "馆方开放藏品图像，以 CC0 提供。本站使用馆方印刷分辨率 JPEG，保留完整画幅及馆藏署名。"
+          },
+          "observation": "图左一面有奔马、卷曲线条和边缘文字；图右一面大部平坦，中央两枚弯月状纹饰相接。",
+          "evidence": "馆藏编号 1969.147，馆方媒介记为 gold。已核对藏品页的年代、署名与入藏记录，开放数据标记为 CC0。",
+          "analysis": {
+            "structure": "两面并排保持同一尺度。一面把小记号排在马身周围，另一面把图形收到中央，四周留下宽边。",
+            "borrow": "比较小物件的正反面时，固定大小和照明，让读者自己找到两面的密度差。",
+            "application": "适合在钱币图录中说明馆方所称的螺旋太阳纹与马、枝条在同一面的位置关系。"
+          },
+          "locations": {
+            "collection": {
+              "id": "cleveland-museum-of-art",
+              "name": "克利夫兰艺术博物馆",
+              "region": "美国俄亥俄州克利夫兰",
+              "note": "馆藏编号 1969.147。",
+              "mapQuery": "Cleveland Museum of Art, Cleveland, USA",
+              "sourceUrl": "https://www.clevelandart.org/art/1969.147",
+              "checkedAt": "2026-12-01",
+              "verification": "source"
+            }
+          },
+          "writing": {
+            "author": "codex",
+            "generatedAt": "2026-12-01T03:33:32.025Z",
+            "inputHash": "67215e993830b7e18f16b6cb26df1d34987b5fbd95ba98f60207116a3a22d220",
+            "referenceSources": [
+              "https://www.clevelandart.org/art/1969.147",
+              "https://www.clevelandart.org/open-access"
+            ]
+          },
+          "addedAt": "2026-12-01T03:33:32.025Z"
+        }
+      ]
+    }
+  ]
 }
