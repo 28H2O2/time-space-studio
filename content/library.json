@@ -1,6 +1,185 @@
 {
   "artworks": [
     {
+      "id": "cma-table-fountain-1924-859",
+      "title": "桌上喷泉",
+      "titleOriginal": "Table Fountain",
+      "creator": "未知",
+      "year": "约1320–1340年",
+      "category": "art",
+      "methods": [
+        "层叠",
+        "镂空"
+      ],
+      "topics": [
+        "喷泉",
+        "金工"
+      ],
+      "sourceUrl": "https://www.clevelandart.org/art/1924.859",
+      "imageKey": "cma-table-fountain-1924-859.jpg",
+      "width": 3033,
+      "height": 3400,
+      "rights": {
+        "label": "CC0 · Public Domain",
+        "url": "https://www.clevelandart.org/open-access",
+        "credit": "Maker unknown, Table Fountain, c. 1320–40. The Cleveland Museum of Art, Gift of J. H. Wade, 1924.859.",
+        "usage": "馆方开放藏品图像，以 CC0 提供。本站使用馆方印刷分辨率 JPEG，保留完整画幅及馆藏署名。"
+      },
+      "observation": "几根细柱托起宽台，外沿伸出兽首。往上看，彩色珐琅片排成一圈，两侧的小轮盘高过栏杆。",
+      "evidence": "馆藏编号 1924.859，馆方媒介记为 gilt-silver and translucent enamels。已核对藏品页的年代、署名与入藏记录，开放数据标记为 CC0。",
+      "analysis": {
+        "structure": "底座窄，出水的兽首却探得很远，从正面就能看出水将落在支架之外。",
+        "borrow": "给器物画侧影时，把决定用途的突出部分留在轮廓上。",
+        "application": "解释小型水利装置时，可以先标出出水口，再带读者看支撑它的层架。"
+      },
+      "locations": {
+        "collection": {
+          "id": "cleveland-museum-of-art",
+          "name": "克利夫兰艺术博物馆",
+          "region": "美国俄亥俄州克利夫兰",
+          "note": "馆藏编号 1924.859。",
+          "mapQuery": "Cleveland Museum of Art, Cleveland, USA",
+          "sourceUrl": "https://www.clevelandart.org/art/1924.859",
+          "checkedAt": "2026-12-01",
+          "verification": "source"
+        }
+      },
+      "writing": {
+        "author": "codex",
+        "generatedAt": "2026-12-01T03:33:32.025Z",
+        "inputHash": "7dd772da60270e21521dca6772caa667ca6e7064a3216e6ffa057f6e364be958",
+        "referenceSources": [
+          "https://www.clevelandart.org/art/1924.859",
+          "https://www.clevelandart.org/open-access"
+        ]
+      },
+      "addedAt": "2026-12-02T00:02:00.195Z"
+    },
+    {
+      "id": "cma-gothic-fountain-design-1937-565",
+      "title": "哥特式喷泉设计图",
+      "titleOriginal": "Design for a Gothic Fountain",
+      "creator": "持钥匙的W大师",
+      "year": "约1470年",
+      "category": "graphic",
+      "methods": [
+        "轴线对称",
+        "线刻"
+      ],
+      "topics": [
+        "喷泉",
+        "器物设计"
+      ],
+      "sourceUrl": "https://www.clevelandart.org/art/1937.565",
+      "imageKey": "cma-gothic-fountain-design-1937-565.jpg",
+      "width": 1636,
+      "height": 3400,
+      "rights": {
+        "label": "CC0 · Public Domain",
+        "url": "https://www.clevelandart.org/open-access",
+        "credit": "Master W with the Key, Design for a Gothic Fountain, c. 1470. The Cleveland Museum of Art, Dudley P. Allen Fund, 1937.565.",
+        "usage": "馆方开放藏品图像，以 CC0 提供。本站使用馆方印刷分辨率 JPEG，保留完整画幅及馆藏署名。"
+      },
+      "observation": "细尖塔几乎触到纸边，两侧小塔逐级降低。底部的方池露出转角，池壁比上方的尖拱浓黑。",
+      "evidence": "馆藏编号 1937.565，馆方媒介记为 engraving。已核对藏品页的年代、署名与入藏记录，开放数据标记为 CC0。",
+      "analysis": {
+        "structure": "尖顶、支柱和池角沿中轴展开。刻线在底部加密，把能盛水的部分从通透的上层区分出来。",
+        "borrow": "用线距交代厚薄，让镂空的框架与封闭的池壁在同一张图上读得清。",
+        "application": "适合为展签绘制器物结构图，交代构件之间的高差。"
+      },
+      "locations": {
+        "collection": {
+          "id": "cleveland-museum-of-art",
+          "name": "克利夫兰艺术博物馆",
+          "region": "美国俄亥俄州克利夫兰",
+          "note": "馆藏编号 1937.565。",
+          "mapQuery": "Cleveland Museum of Art, Cleveland, USA",
+          "sourceUrl": "https://www.clevelandart.org/art/1937.565",
+          "checkedAt": "2026-12-01",
+          "verification": "source",
+          "isImpression": true
+        }
+      },
+      "writing": {
+        "author": "codex",
+        "generatedAt": "2026-12-01T03:33:32.025Z",
+        "inputHash": "48dbcea20a17849820d30d427427dd4866627da2d0af4524983e2f250fb31c0b",
+        "referenceSources": [
+          "https://www.clevelandart.org/art/1937.565",
+          "https://www.clevelandart.org/open-access"
+        ]
+      },
+      "addedAt": "2026-12-02T00:02:00.195Z"
+    },
+    {
+      "id": "cma-atget-enceladus-1985-117",
+      "title": "凡尔赛的恩克拉多斯喷泉",
+      "titleOriginal": "Versailles, Fountain of Enceladus",
+      "creator": "欧仁·阿杰",
+      "year": "1922–1923年",
+      "category": "time-space",
+      "methods": [
+        "倒影",
+        "明暗对照"
+      ],
+      "topics": [
+        "喷泉",
+        "园林摄影"
+      ],
+      "sourceUrl": "https://www.clevelandart.org/art/1985.117",
+      "imageKey": "cma-atget-enceladus-1985-117.jpg",
+      "width": 2641,
+      "height": 3400,
+      "rights": {
+        "label": "CC0 · Public Domain",
+        "url": "https://www.clevelandart.org/open-access",
+        "credit": "Eugène Atget, Versailles, Fountain of Enceladus, 1922–1923. The Cleveland Museum of Art, John L. Severance Fund, 1985.117.",
+        "usage": "馆方开放藏品图像，以 CC0 提供。本站使用馆方印刷分辨率 JPEG，保留完整画幅及馆藏署名。"
+      },
+      "observation": "石堆中露出巨人的头部。身后的树几乎连成一片黑色，前景池面却有一道朝向画面下缘的亮痕。",
+      "evidence": "馆藏编号 1985.117，馆方媒介记为 albumen print, gold toned。已核对藏品页的年代、署名与入藏记录，开放数据标记为 CC0。",
+      "analysis": {
+        "structure": "人物只占池心一小块，前后的暗部把目光留在脸上和水面的反光处。",
+        "borrow": "拍园林雕塑时多留一点池面，让水中的光斑交代观看距离。",
+        "application": "同一组园林照片里，可以用倒影和树影记录池岸到雕塑的空间关系。"
+      },
+      "locations": {
+        "collection": {
+          "id": "cleveland-museum-of-art",
+          "name": "克利夫兰艺术博物馆",
+          "region": "美国俄亥俄州克利夫兰",
+          "note": "馆藏编号 1985.117。",
+          "mapQuery": "Cleveland Museum of Art, Cleveland, USA",
+          "sourceUrl": "https://www.clevelandart.org/art/1985.117",
+          "checkedAt": "2026-12-01",
+          "verification": "source",
+          "isImpression": true
+        },
+        "depicted": [
+          {
+            "id": "versailles-enceladus",
+            "name": "凡尔赛宫花园的恩克拉多斯喷泉",
+            "region": "法国凡尔赛",
+            "note": "馆方题名指明这座喷泉。",
+            "mapQuery": "Bosquet de l’Encelade, Versailles, France",
+            "sourceUrl": "https://www.clevelandart.org/art/1985.117",
+            "checkedAt": "2026-12-01",
+            "verification": "source"
+          }
+        ]
+      },
+      "writing": {
+        "author": "codex",
+        "generatedAt": "2026-12-01T03:33:32.025Z",
+        "inputHash": "1fdfb8d165b0a4f847679ea80dbaa1d46825ee3447ea9e6edc19859a4b4ada59",
+        "referenceSources": [
+          "https://www.clevelandart.org/art/1985.117",
+          "https://www.clevelandart.org/open-access"
+        ]
+      },
+      "addedAt": "2026-12-02T00:02:00.195Z"
+    },
+    {
       "id": "art-sisley-villeneuve-64-287",
       "title": "维勒讷夫拉加雷讷的桥",
       "titleOriginal": "The Bridge at Villeneuve-la-Garenne",
@@ -7374,6 +7553,19 @@
   ],
   "batches": [
     {
+      "id": "daily-2026-12-02",
+      "date": "2026-12-02",
+      "featuredIds": [
+        "cma-table-fountain-1924-859",
+        "cma-gothic-fountain-design-1937-565",
+        "cma-atget-enceladus-1985-117"
+      ],
+      "status": "published",
+      "count": 3,
+      "createdAt": "2026-12-02T00:02:00.195Z",
+      "queueId": "queue-fountain-scales"
+    },
+    {
       "id": "daily-2026-11-29",
       "date": "2026-11-29",
       "featuredIds": [
@@ -7874,5 +8066,5 @@
       "createdAt": "2026-10-22T04:49:27.635Z"
     }
   ],
-  "latestSuccess": "2026-11-29T00:02:00.684Z"
+  "latestSuccess": "2026-12-02T00:02:00.195Z"
 }
