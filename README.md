@@ -37,7 +37,7 @@ git commit -m "content: add daily selection YYYY-MM-DD"
 git push origin main
 ```
 
-构建会检查重复 ID、重复图片、缺失来源、图像文件、三图期刊和常见私人配置，并核对英文版：英文条目必须对应现有作品，原站条目必须全部有英文，两份界面文字的键必须一致。尚无英文的作品只会列出提示，不会让构建失败。检查不能替代人工核对作者、事实、读图观察和版权许可。
+构建会检查重复 ID、重复图片、缺失来源、图像文件、三图期刊和常见私人配置，并核对英文版：英文条目必须对应现有作品，原站条目必须全部有英文，两份界面文字的键必须一致。尚无英文的作品只会列出提示，不会让构建失败。检查不能替代人工核对作者、事实、读图观察和版权许可。构建还会用 sharp 从 `public/media/` 生成两档 JPEG（列表缩略图、查看器展示图）并写入 `dist/`，这些派生图不进入 Git。首页和图像库不再请求原图。
 
 [内容维护说明](docs/content-workflow.md) · [可发给 dot 的维护提示词](docs/dot-handoff.md)
 
@@ -101,7 +101,7 @@ git commit -m "content: add daily selection YYYY-MM-DD"
 git push origin main
 ```
 
-The build checks for duplicate IDs, duplicate images, missing sources, image files, three-image issues and common private configuration. It also checks the English text: each English entry must match an existing work, every external entry must have an English version, and the two interface files must have the same keys. A work with no English yet is listed as a notice and does not fail the build. These checks do not replace a human check of creators, facts, observations and copyright permission.
+The build checks for duplicate IDs, duplicate images, missing sources, image files, three-image issues and common private configuration. It also checks the English text: each English entry must match an existing work, every external entry must have an English version, and the two interface files must have the same keys. A work with no English yet is listed as a notice and does not fail the build. These checks do not replace a human check of creators, facts, observations and copyright permission. The build also uses sharp to write two JPEG sizes from `public/media/` into `dist/` (a thumbnail for lists, a display image for the viewer). Those derivatives are not committed. The home page and the library no longer request the original files.
 
 [Content workflow](docs/content-workflow.md) · [Maintenance prompt for dot](docs/dot-handoff.md) (both in Chinese)
 

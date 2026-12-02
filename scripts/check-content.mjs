@@ -1,9 +1,12 @@
 import { readFileSync, readdirSync, statSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
 import assert from 'node:assert/strict';
 import { text, url, validateLibrary, validateTranslations } from './content-validation.mjs';
+import { validateImageFiles } from './validate-image-files.mjs';
 const data = JSON.parse(readFileSync(new URL('../content/library.json', import.meta.url)));
 const media = new URL('../public/media/', import.meta.url);
 const { ids, images, batches } = validateLibrary(data, a => readFileSync(new URL(a.imageKey, media)));
+await validateImageFiles(data.artworks, fileURLToPath(media));
 assert.deepEqual(readdirSync(media).sort(), [...images].sort(), 'Unreferenced media is not allowed in the public folder');
 const references = JSON.parse(readFileSync(new URL('../src/lib/contemporary-references.json',import.meta.url)));
 assert(references.every(r => url(r.url) && text(r.title) && text(r.summary)));
@@ -15,7 +18,7 @@ if (untranslated.length) console.warn(`English text pending for ${untranslated.l
 const root = new URL('../',import.meta.url);
 function scan(dir) {
   for (const name of readdirSync(dir)) {
-    if (['node_modules','dist','.git'].includes(name)) continue;
+    if (['node_modules','dist','.git','.image-cache'].includes(name)) continue;
     const path = new URL(name,dir), stat = statSync(path);
     assert(!/^\.env/.test(name) && !['.openai','.wrangler','wrangler.jsonc'].includes(name), `Private configuration: ${name}`);
     if (stat.isDirectory()) { scan(new URL(name+'/',dir)); continue; }
