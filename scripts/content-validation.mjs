@@ -7,6 +7,42 @@ export const text = value => typeof value === 'string' && value.trim().length > 
 export const url = value => { try { return new URL(value).protocol === 'https:'; } catch { return false; } };
 export const sha256 = bytes => createHash('sha256').update(bytes).digest('hex');
 
+// Source files stay in git as the archive. Pages never decode them: lists use a
+// thumbnail and the zoom viewer uses a display image, both generated at build time.
+// The caps sit just above the largest scan already in the library (about 14500px / 140MP).
+export const imageLimits = {
+  sourceMaxBytes: 20_000_000,
+  sourceMaxEdge: 16_000,
+  sourceMaxPixels: 150_000_000,
+  thumbMaxEdge: 1280,
+  displayMaxEdge: 2400,
+  thumbMaxBytes: 400_000,
+  displayMaxBytes: 1_600_000,
+};
+
+export function displayedDimensions(metadata) {
+  assert(Number.isInteger(metadata?.width) && metadata.width > 0 && Number.isInteger(metadata?.height) && metadata.height > 0, 'Unreadable image dimensions');
+  const swap = metadata.orientation >= 5 && metadata.orientation <= 8;
+  return swap ? { width: metadata.height, height: metadata.width } : { width: metadata.width, height: metadata.height };
+}
+
+export function validateSourceImage(artwork, metadata) {
+  const { width, height } = displayedDimensions(metadata);
+  assert(width === artwork.width && height === artwork.height, `Recorded dimensions do not match the file: ${artwork.imageKey} (${width}×${height})`);
+  assert(Math.max(width, height) <= imageLimits.sourceMaxEdge, `Image edge exceeds ${imageLimits.sourceMaxEdge}px: ${artwork.imageKey}`);
+  assert(width * height <= imageLimits.sourceMaxPixels, `Image exceeds ${imageLimits.sourceMaxPixels} pixels: ${artwork.imageKey}`);
+}
+
+export function validateDerivative(kind, metadata, byteLength) {
+  assert(kind === 'thumb' || kind === 'display', `Unknown derivative: ${kind}`);
+  const { width, height } = displayedDimensions(metadata);
+  const edge = imageLimits[kind === 'thumb' ? 'thumbMaxEdge' : 'displayMaxEdge'];
+  const maxBytes = imageLimits[kind === 'thumb' ? 'thumbMaxBytes' : 'displayMaxBytes'];
+  assert(Math.max(width, height) <= edge, `${kind} is larger than ${edge}px on the long edge`);
+  assert(width * height <= edge * edge, `${kind} has too many pixels`);
+  assert(byteLength > 100 && byteLength <= maxBytes, `${kind} is ${byteLength} bytes; limit is ${maxBytes}`);
+}
+
 const object = value => value !== null && typeof value === 'object' && !Array.isArray(value);
 export function validateLocations(locations, id) {
   if (locations === undefined) return;
@@ -88,7 +124,7 @@ export function validateArtworks(artworks, readImage) {
     assert(/^[a-z0-9][a-z0-9-]+\.(jpg|png)$/.test(a.imageKey) && !a.imageKey.startsWith('personal-'));
     assert(!images.has(a.imageKey), `Duplicate image name: ${a.imageKey}`); images.add(a.imageKey);
     const bytes = readImage(a);
-    assert(bytes.length > 100 && bytes.length < 20_000_000, `Invalid image size: ${a.imageKey}`);
+    assert(bytes.length > 100 && bytes.length < imageLimits.sourceMaxBytes, `Invalid image size: ${a.imageKey}`);
     assert(a.imageKey.endsWith('.png') ? bytes.subarray(0, 8).toString('hex') === '89504e470d0a1a0a' : bytes[0] === 255 && bytes[1] === 216, `Invalid image bytes: ${a.imageKey}`);
     const hash = sha256(bytes);
     assert(!hashes.has(hash), `Duplicate image: ${a.imageKey}`); hashes.add(hash);

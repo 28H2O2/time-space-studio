@@ -2,8 +2,8 @@
 import { useEffect, useRef, useState } from 'react';
 import { Plus, Minus, Maximize2, Move } from 'lucide-react';
 import type { Artwork } from './lib/types';
+import { displayPath } from './lib/images';
 import { useLang } from './lib/lang';
-export const imagePath = (a: Artwork) => `/media/${encodeURIComponent(a.imageKey)}`;
 export default function ImageViewer({ artwork }: { artwork: Artwork }) {
   const { c } = useLang();
   const box = useRef<HTMLDivElement>(null);
@@ -21,6 +21,6 @@ export default function ImageViewer({ artwork }: { artwork: Artwork }) {
   </div></div><div ref={box} className={`zoom-viewport ${zoom > 1 ? 'pannable' : ''}`} onDoubleClick={() => setZoom(zoom === 1 ? 2 : 1)}
     onPointerDown={e => { if (zoom > 1 && e.pointerType === 'mouse' && box.current) { drag.current = { x: e.clientX, y: e.clientY, left: box.current.scrollLeft, top: box.current.scrollTop }; e.currentTarget.setPointerCapture(e.pointerId); } }}
     onPointerMove={e => { if (drag.current && box.current) { box.current.scrollLeft = drag.current.left - e.clientX + drag.current.x; box.current.scrollTop = drag.current.top - e.clientY + drag.current.y; } }} onPointerUp={() => { drag.current = null; }} onPointerCancel={() => { drag.current = null; }}>
-    {failed ? <div className="image-failure"><p>{c.imageError}</p><a href={artwork.sourceUrl} target="_blank" rel="noreferrer">{c.viewSource} ↗</a></div> : <div className="zoom-canvas" style={{ minWidth: '100%', minHeight: '100%', width: width + 32, height: height + 32 }}><img src={imagePath(artwork)} alt={artwork.title} width={width} height={height} style={{ width, height }} draggable={false} onError={() => setFailed(true)} /></div>}
+    {failed ? <div className="image-failure"><p>{c.imageError}</p><a href={artwork.sourceUrl} target="_blank" rel="noreferrer">{c.viewSource} ↗</a></div> : <div className="zoom-canvas" style={{ minWidth: '100%', minHeight: '100%', width: width + 32, height: height + 32 }}><img src={displayPath(artwork.imageKey)} alt={artwork.title} width={width} height={height} style={{ width, height }} decoding="async" draggable={false} onError={() => setFailed(true)} /></div>}
   </div></div>;
 }
