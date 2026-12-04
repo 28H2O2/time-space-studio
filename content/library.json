@@ -1,6 +1,171 @@
 {
   "artworks": [
     {
+      "id": "cma-isis-serapis-ring-1916-103",
+      "title": "伊西斯与塞拉皮斯螺旋金戒",
+      "titleOriginal": "Spiral Ring with Isis and Serapis",
+      "creator": "未知",
+      "year": "公元1–100年",
+      "category": "art",
+      "methods": [
+        "连续曲线",
+        "端点造型"
+      ],
+      "topics": [
+        "螺旋",
+        "首饰"
+      ],
+      "sourceUrl": "https://www.clevelandart.org/art/1916.103",
+      "imageKey": "cma-isis-serapis-ring-1916-103.jpg",
+      "width": 3067,
+      "height": 2639,
+      "rights": {
+        "label": "CC0 · Public Domain",
+        "url": "https://www.clevelandart.org/open-access",
+        "credit": "Maker unknown, Spiral Ring with Isis and Serapis, 1–100 CE. The Cleveland Museum of Art, Gift of Mr. and Mrs. J. H. Wade, 1916.103.",
+        "usage": "馆方开放藏品图像，以 CC0 提供。本站使用馆方印刷分辨率 JPEG，保留完整画幅及馆藏署名。"
+      },
+      "observation": "金带连续绕了几圈，两端各有一尊小胸像。靠近镜头的胸像正面可见，另一尊退在金圈后。",
+      "evidence": "馆藏编号 1916.103，馆方媒介记为 gold。已核对藏品页的年代、署名与入藏记录，开放数据标记为 CC0。",
+      "analysis": {
+        "structure": "中段重复绕圈，到了两端才变宽、出现面孔；视线沿金带走一遍，也就找到了两个端点。",
+        "borrow": "需要标出一条曲线的起止时，可以把标记直接做进两端的形状。",
+        "application": "拍摄开口首饰时，试着同时显出两端与中间的空隙。"
+      },
+      "locations": {
+        "collection": {
+          "id": "cleveland-museum-of-art",
+          "name": "克利夫兰艺术博物馆",
+          "region": "美国俄亥俄州克利夫兰",
+          "note": "馆藏编号 1916.103。",
+          "mapQuery": "Cleveland Museum of Art, Cleveland, USA",
+          "sourceUrl": "https://www.clevelandart.org/art/1916.103",
+          "checkedAt": "2026-12-01",
+          "verification": "source"
+        }
+      },
+      "writing": {
+        "author": "codex",
+        "generatedAt": "2026-12-01T03:33:32.025Z",
+        "inputHash": "63d292d934a0e467952da566a217aca23f79d5c077f1428f08225f96654c2496",
+        "referenceSources": [
+          "https://www.clevelandart.org/art/1916.103",
+          "https://www.clevelandart.org/open-access"
+        ]
+      },
+      "addedAt": "2026-12-04T12:48:33.765Z"
+    },
+    {
+      "id": "cma-majiayao-spirals-2004-64",
+      "title": "马家窑文化旋纹彩陶罐",
+      "titleOriginal": "Jar with Spiral Designs",
+      "creator": "未知",
+      "year": "公元前3300–2650年",
+      "category": "graphic",
+      "methods": [
+        "平行曲线",
+        "环带构图"
+      ],
+      "topics": [
+        "螺旋",
+        "彩陶"
+      ],
+      "sourceUrl": "https://www.clevelandart.org/art/2004.64",
+      "imageKey": "cma-majiayao-spirals-2004-64.jpg",
+      "width": 2806,
+      "height": 3400,
+      "rights": {
+        "label": "CC0 · Public Domain",
+        "url": "https://www.clevelandart.org/open-access",
+        "credit": "Maker unknown, Jar with Spiral Designs, 3300–2650 BCE. The Cleveland Museum of Art, Gift of Donna S. and James S. Reid Jr. in honor of Dr. Ju-hsi Chou, 2004.64.",
+        "usage": "馆方开放藏品图像，以 CC0 提供。本站使用馆方印刷分辨率 JPEG，保留完整画幅及馆藏署名。"
+      },
+      "observation": "黑色细线顺着鼓起的罐肩铺开，在两个圆点周围回旋。纹样到了腹部的横带就停下，下面露出陶土本色。",
+      "evidence": "馆藏编号 2004.64，馆方媒介记为 earthenware with slip-painted decoration。已核对藏品页的年代、署名与入藏记录，开放数据标记为 CC0。",
+      "analysis": {
+        "structure": "线与线的间距大致相等，行进方向却不断转弯，把几个旋心接成覆盖罐肩的一片纹样。",
+        "borrow": "在曲面上布置连续纹样时，先定旋心和下边界，再补进平行线。",
+        "application": "为容器设计环绕图案时，可用侧面草图检查相邻两组线有没有断开。"
+      },
+      "locations": {
+        "collection": {
+          "id": "cleveland-museum-of-art",
+          "name": "克利夫兰艺术博物馆",
+          "region": "美国俄亥俄州克利夫兰",
+          "note": "馆藏编号 2004.64。",
+          "mapQuery": "Cleveland Museum of Art, Cleveland, USA",
+          "sourceUrl": "https://www.clevelandart.org/art/2004.64",
+          "checkedAt": "2026-12-01",
+          "verification": "source"
+        }
+      },
+      "writing": {
+        "author": "codex",
+        "generatedAt": "2026-12-01T03:33:32.025Z",
+        "inputHash": "c28e08640ce8b15e49ba9156aa2ef6f4c312b5b00329f3b6aa2b17110a7cbe11",
+        "referenceSources": [
+          "https://www.clevelandart.org/art/2004.64",
+          "https://www.clevelandart.org/open-access"
+        ]
+      },
+      "addedAt": "2026-12-04T12:48:33.765Z"
+    },
+    {
+      "id": "cma-addedomaros-stater-1969-147",
+      "title": "阿德多马罗斯金币的两面",
+      "titleOriginal": "Addedomaros Stater: Crescents (obverse); Horse, Branch, and Spiral Sun (reverse)",
+      "creator": "未知",
+      "year": "公元前50年–公元10年",
+      "category": "graphic",
+      "methods": [
+        "浮雕",
+        "正反面对照"
+      ],
+      "topics": [
+        "螺旋",
+        "钱币"
+      ],
+      "sourceUrl": "https://www.clevelandart.org/art/1969.147",
+      "imageKey": "cma-addedomaros-stater-1969-147.jpg",
+      "width": 3400,
+      "height": 1748,
+      "rights": {
+        "label": "CC0 · Public Domain",
+        "url": "https://www.clevelandart.org/open-access",
+        "credit": "Maker unknown, Addedomaros Stater: Crescents (obverse); Horse, Branch, and Spiral Sun (reverse), 50 BCE–10 CE. The Cleveland Museum of Art, The Norweb Collection, 1969.147.",
+        "usage": "馆方开放藏品图像，以 CC0 提供。本站使用馆方印刷分辨率 JPEG，保留完整画幅及馆藏署名。"
+      },
+      "observation": "图左一面有奔马、卷曲线条和边缘文字；图右一面大部平坦，中央两枚弯月状纹饰相接。",
+      "evidence": "馆藏编号 1969.147，馆方媒介记为 gold。已核对藏品页的年代、署名与入藏记录，开放数据标记为 CC0。",
+      "analysis": {
+        "structure": "两面并排保持同一尺度。一面把小记号排在马身周围，另一面把图形收到中央，四周留下宽边。",
+        "borrow": "比较小物件的正反面时，固定大小和照明，让读者自己找到两面的密度差。",
+        "application": "适合在钱币图录中说明馆方所称的螺旋太阳纹与马、枝条在同一面的位置关系。"
+      },
+      "locations": {
+        "collection": {
+          "id": "cleveland-museum-of-art",
+          "name": "克利夫兰艺术博物馆",
+          "region": "美国俄亥俄州克利夫兰",
+          "note": "馆藏编号 1969.147。",
+          "mapQuery": "Cleveland Museum of Art, Cleveland, USA",
+          "sourceUrl": "https://www.clevelandart.org/art/1969.147",
+          "checkedAt": "2026-12-01",
+          "verification": "source"
+        }
+      },
+      "writing": {
+        "author": "codex",
+        "generatedAt": "2026-12-01T03:33:32.025Z",
+        "inputHash": "67215e993830b7e18f16b6cb26df1d34987b5fbd95ba98f60207116a3a22d220",
+        "referenceSources": [
+          "https://www.clevelandart.org/art/1969.147",
+          "https://www.clevelandart.org/open-access"
+        ]
+      },
+      "addedAt": "2026-12-04T12:48:33.765Z"
+    },
+    {
       "id": "cma-hinds-window-1966-432",
       "title": "欣兹宅的彩色玻璃窗",
       "titleOriginal": "Hinds House Window",
@@ -7741,6 +7906,19 @@
   ],
   "batches": [
     {
+      "id": "daily-2026-12-04",
+      "date": "2026-12-04",
+      "featuredIds": [
+        "cma-isis-serapis-ring-1916-103",
+        "cma-majiayao-spirals-2004-64",
+        "cma-addedomaros-stater-1969-147"
+      ],
+      "status": "published",
+      "count": 3,
+      "createdAt": "2026-12-04T12:48:33.765Z",
+      "queueId": "queue-spiral-surfaces"
+    },
+    {
       "id": "daily-2026-12-03",
       "date": "2026-12-03",
       "featuredIds": [
@@ -8267,5 +8445,5 @@
       "createdAt": "2026-10-22T04:49:27.635Z"
     }
   ],
-  "latestSuccess": "2026-12-03T00:02:53.384Z"
+  "latestSuccess": "2026-12-04T12:48:33.765Z"
 }
