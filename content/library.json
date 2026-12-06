@@ -1,6 +1,196 @@
 {
   "artworks": [
     {
+      "id": "cma-eisen-carp-1940-1049",
+      "title": "逆瀑而上的鲤鱼",
+      "titleOriginal": "Carp Ascending a Waterfall",
+      "creator": "溪斋英泉",
+      "year": "19世纪30年代初至中期",
+      "category": "graphic",
+      "methods": [
+        "彩色木版印刷",
+        "纵向构图"
+      ],
+      "topics": [
+        "瀑布",
+        "鲤鱼"
+      ],
+      "imageKey": "cma-eisen-carp-1940-1049.jpg",
+      "width": 1202,
+      "height": 3400,
+      "observation": "长幅画面中，鲤鱼向上弯身，蓝色水流从鱼身前后贯穿；纸张中部可见一道横向接缝。",
+      "evidence": "馆方记录为彩色木版画，指出鲤鱼逆瀑是日本设计中的惯常主题；未指定具体瀑布。",
+      "analysis": {
+        "structure": "深色鱼身穿过一组纵向水带，鳞片的重复节奏与水流方向交错。",
+        "borrow": "用连续的方向线穿过主体，既保留遮挡，也让动作方向清晰。",
+        "application": "适合比较同一画面中向上运动的主体与向下流动的背景。"
+      },
+      "sourceUrl": "https://www.clevelandart.org/art/1940.1049",
+      "rights": {
+        "label": "CC0 · Public Domain",
+        "url": "https://www.clevelandart.org/open-access",
+        "credit": "Keisai Eisen, Carp Ascending a Waterfall, early or mid-1830s. The Cleveland Museum of Art, Bequest of James Parmelee, 1940.1049.",
+        "usage": "馆方开放藏品图像以 CC0 提供；使用馆方印刷分辨率 JPEG，保留馆藏署名。"
+      },
+      "locations": {
+        "collection": {
+          "id": "cleveland-museum-of-art",
+          "name": "克利夫兰艺术博物馆",
+          "region": "美国俄亥俄州克利夫兰",
+          "note": "馆藏编号 1940.1049。",
+          "mapQuery": "Cleveland Museum of Art, Cleveland, USA",
+          "sourceUrl": "https://www.clevelandart.org/art/1940.1049",
+          "checkedAt": "2026-12-03",
+          "verification": "source",
+          "isImpression": true
+        }
+      },
+      "writing": {
+        "author": "codex",
+        "generatedAt": "2026-12-03T05:06:57.939Z",
+        "inputHash": "b8261474b3ef0c35093bb05a7d6898f26fc8adf515727fb7cca37909b273be9c",
+        "referenceSources": [
+          "https://www.clevelandart.org/art/1940.1049",
+          "https://www.clevelandart.org/open-access"
+        ]
+      },
+      "addedAt": "2026-12-06T00:02:39.091Z"
+    },
+    {
+      "id": "cma-kensett-niagara-1999-210",
+      "title": "尼亚加拉瀑布远眺",
+      "titleOriginal": "View of Niagara Falls",
+      "creator": "约翰·弗雷德里克·肯塞特",
+      "year": "约1851—1852年",
+      "category": "art",
+      "methods": [
+        "布面油画",
+        "远景"
+      ],
+      "topics": [
+        "瀑布",
+        "河流"
+      ],
+      "imageKey": "cma-kensett-niagara-1999-210.jpg",
+      "width": 3400,
+      "height": 2375,
+      "observation": "瀑布位于画面远处左侧，前景的深色岩石和水面占据较大面积，右岸树林延伸向远方。",
+      "evidence": "馆方将作品定名为尼亚加拉瀑布景观，并说明画家从下游远望，将注意力放在河中岩石。",
+      "analysis": {
+        "structure": "浅色天空与河面之间，瀑布只占远景一小段；前景岩石给宽阔水面建立尺度。",
+        "borrow": "表现宏大景观时，可把标志性主体放远，让近处的物体组织观看距离。",
+        "application": "用于对照远景瀑布、近景岩石和河岸在画面中的层次。"
+      },
+      "sourceUrl": "https://www.clevelandart.org/art/1999.210",
+      "rights": {
+        "label": "CC0 · Public Domain",
+        "url": "https://www.clevelandart.org/open-access",
+        "credit": "John Frederick Kensett, View of Niagara Falls, c. 1851–52. The Cleveland Museum of Art, Gift in memory of John M. Henderson, 1999.210.",
+        "usage": "馆方开放藏品图像以 CC0 提供；使用馆方印刷分辨率 JPEG，保留馆藏署名。"
+      },
+      "locations": {
+        "collection": {
+          "id": "cleveland-museum-of-art",
+          "name": "克利夫兰艺术博物馆",
+          "region": "美国俄亥俄州克利夫兰",
+          "note": "馆藏编号 1999.210。",
+          "mapQuery": "Cleveland Museum of Art, Cleveland, USA",
+          "sourceUrl": "https://www.clevelandart.org/art/1999.210",
+          "checkedAt": "2026-12-03",
+          "verification": "source"
+        },
+        "depicted": [
+          {
+            "id": "niagara-falls",
+            "name": "尼亚加拉瀑布",
+            "region": "美国与加拿大边境",
+            "note": "从下游远望；画面不标示精确观察点。",
+            "mapQuery": "Niagara Falls, USA and Canada",
+            "sourceUrl": "https://www.clevelandart.org/art/1999.210",
+            "checkedAt": "2026-12-03",
+            "verification": "source"
+          }
+        ]
+      },
+      "writing": {
+        "author": "codex",
+        "generatedAt": "2026-12-03T05:06:57.939Z",
+        "inputHash": "51a3f3672b40456485fba52af8aa09728493d792486eba0d893493d8bc88ce24",
+        "referenceSources": [
+          "https://www.clevelandart.org/art/1999.210",
+          "https://www.clevelandart.org/open-access"
+        ]
+      },
+      "addedAt": "2026-12-06T00:02:39.091Z"
+    },
+    {
+      "id": "cma-st-anthony-2002-40",
+      "title": "隔河望圣安东尼瀑布",
+      "titleOriginal": "St. Anthony Falls from Across the River",
+      "creator": "未知",
+      "year": "约1853—1854年",
+      "category": "time-space",
+      "methods": [
+        "银版摄影",
+        "河岸远眺"
+      ],
+      "topics": [
+        "瀑布",
+        "密西西比河"
+      ],
+      "imageKey": "cma-st-anthony-2002-40.jpg",
+      "width": 3400,
+      "height": 2666,
+      "observation": "暗色银版照片以拱角框围住河岸景色；瀑布横贯中部，前景可见木板与岩石，远岸有树木。",
+      "evidence": "馆方记录为半版银版照片，地点是明尼阿波利斯的密西西比河圣安东尼瀑布；摄影者不详。",
+      "analysis": {
+        "structure": "瀑布的浅色横线嵌在前景暗岸与远处树线之间，金色装框保留了物件边界。",
+        "borrow": "让一道高亮的水平线穿过暗色层次，可以引导视线找到画面主体。",
+        "application": "可观察早期摄影中水流、河岸和实物装框如何共同构成一张图像。"
+      },
+      "sourceUrl": "https://www.clevelandart.org/art/2002.40",
+      "rights": {
+        "label": "CC0 · Public Domain",
+        "url": "https://www.clevelandart.org/open-access",
+        "credit": "Artist unknown, St. Anthony Falls from Across the River, c. 1853–54. The Cleveland Museum of Art, John L. Severance Fund, 2002.40.",
+        "usage": "馆方开放藏品图像以 CC0 提供；使用馆方印刷分辨率 JPEG，保留馆藏署名。"
+      },
+      "locations": {
+        "collection": {
+          "id": "cleveland-museum-of-art",
+          "name": "克利夫兰艺术博物馆",
+          "region": "美国俄亥俄州克利夫兰",
+          "note": "馆藏编号 2002.40。",
+          "mapQuery": "Cleveland Museum of Art, Cleveland, USA",
+          "sourceUrl": "https://www.clevelandart.org/art/2002.40",
+          "checkedAt": "2026-12-03",
+          "verification": "source"
+        },
+        "depicted": [
+          {
+            "id": "saint-anthony-falls",
+            "name": "圣安东尼瀑布",
+            "region": "美国明尼苏达州明尼阿波利斯",
+            "note": "这张银版照片从对岸记录密西西比河上的瀑布，摄于当地在19世纪50年代中期走向工业化之前。馆方未标明精确机位。",
+            "mapQuery": "Saint Anthony Falls, Minneapolis, Minnesota, USA",
+            "sourceUrl": "https://www.clevelandart.org/art/2002.40",
+            "checkedAt": "2026-12-05",
+            "verification": "source"
+          }
+        ]
+      },
+      "writing": {
+        "author": "codex",
+        "generatedAt": "2026-12-03T05:06:57.939Z",
+        "inputHash": "86a3809862835e2b3048dfcbfccb1923eddf4662004c5bfefbfd5714638550b7",
+        "referenceSources": [
+          "https://www.clevelandart.org/art/2002.40",
+          "https://www.clevelandart.org/open-access"
+        ]
+      },
+      "addedAt": "2026-12-06T00:02:39.091Z"
+    },
+    {
       "id": "cma-lunar-atlas-2011-172",
       "title": "月面摄影：哥白尼、开普勒与阿里斯塔克",
       "titleOriginal": "Photographie Lunaire: Copernic-Képler-Aristarique",
@@ -8095,6 +8285,19 @@
   ],
   "batches": [
     {
+      "id": "daily-2026-12-06",
+      "date": "2026-12-06",
+      "featuredIds": [
+        "cma-eisen-carp-1940-1049",
+        "cma-kensett-niagara-1999-210",
+        "cma-st-anthony-2002-40"
+      ],
+      "status": "published",
+      "count": 3,
+      "createdAt": "2026-12-06T00:02:39.091Z",
+      "queueId": "queue-waterfall-views"
+    },
+    {
       "id": "daily-2026-12-05",
       "date": "2026-12-05",
       "featuredIds": [
@@ -8647,5 +8850,5 @@
       "createdAt": "2026-10-22T04:49:27.635Z"
     }
   ],
-  "latestSuccess": "2026-12-05T00:03:40.412Z"
+  "latestSuccess": "2026-12-06T00:02:39.091Z"
 }
