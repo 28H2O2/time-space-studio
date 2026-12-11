@@ -1,6 +1,175 @@
 {
   "artworks": [
     {
+      "id": "cma-atkins-fern-1995-26",
+      "title": "蓝底上的鹿舌蕨",
+      "titleOriginal": "Scolopendrium Vulgare",
+      "creator": "安娜·阿特金斯",
+      "year": "1852—1854年",
+      "category": "art",
+      "methods": [
+        "蓝晒摄影",
+        "接触曝光",
+        "剪影对照"
+      ],
+      "topics": [
+        "蕨叶",
+        "植物图像"
+      ],
+      "imageKey": "cma-atkins-fern-1995-26.jpg",
+      "width": 2365,
+      "height": 3400,
+      "observation": "蓝底上留下四片浅色的叶形。左侧两片细长，右侧两片较小，叶缘略带波折，左下角有一行浅色手写字。",
+      "evidence": "克利夫兰艺术博物馆将这件作品定为1852—1854年的蓝晒，辨认出鹿舌蕨，并说明阿特金斯把植物直接放在感光纸上曝光。馆藏条目没有给出标本采集地。",
+      "analysis": {
+        "structure": "四个轮廓留在同一块蓝底上，大小不同，彼此没有重叠。细长叶片之间的缝隙把叶缘的轻微起伏显出来。",
+        "borrow": "比较同类形状时，用同一底色和一致的方向摆放样本，给每个轮廓留出间隔。",
+        "application": "制作植物索引或样本卡时，先用剪影检查哪些特征已经足够辨认，再考虑加纹理和标注。"
+      },
+      "sourceUrl": "https://www.clevelandart.org/art/1995.26",
+      "rights": {
+        "label": "CC0 · Public Domain",
+        "url": "https://www.clevelandart.org/open-access",
+        "credit": "Anna Atkins, Scolopendrium Vulgare, 1852–54. The Cleveland Museum of Art, Norman O. Stone and Ella A. Stone Memorial Fund, 1995.26.",
+        "usage": "使用馆方开放的印刷分辨率 JPEG，保留馆藏署名。"
+      },
+      "locations": {
+        "collection": {
+          "id": "cleveland-museum-of-art",
+          "name": "克利夫兰艺术博物馆",
+          "region": "美国俄亥俄州克利夫兰",
+          "note": "馆藏编号 1995.26，所示为馆藏蓝晒原张。",
+          "mapQuery": "Cleveland Museum of Art, Cleveland, USA",
+          "sourceUrl": "https://www.clevelandart.org/art/1995.26",
+          "checkedAt": "2026-12-05",
+          "verification": "source",
+          "isImpression": true
+        }
+      },
+      "writing": {
+        "author": "codex",
+        "generatedAt": "2026-12-05T05:11:52.376Z",
+        "inputHash": "ab27e8646ee7636812cfbc4147c24b2fd0fe81ebef20d58c3679d67564587e82",
+        "referenceSources": [
+          "https://www.clevelandart.org/art/1995.26",
+          "https://www.clevelandart.org/open-access"
+        ]
+      },
+      "addedAt": "2026-12-11T00:06:53.241Z"
+    },
+    {
+      "id": "cma-redoute-pasture-rose-1959-15",
+      "title": "牧野蔷薇的花与果",
+      "titleOriginal": "Pasture Rose (Rosa Carolina Corymbosa)",
+      "creator": "皮埃尔-约瑟夫·雷杜德",
+      "year": "1817—1824年",
+      "category": "graphic",
+      "methods": [
+        "犊皮纸水彩",
+        "植物图谱",
+        "局部单列"
+      ],
+      "topics": [
+        "蔷薇",
+        "花果形态"
+      ],
+      "imageKey": "cma-redoute-pasture-rose-1959-15.jpg",
+      "width": 2346,
+      "height": 3400,
+      "observation": "带刺的枝条从下向上展开，粉色花瓣围住黄色花心，几枚细长花苞伸在上方。一个红果单独画在枝条左下。",
+      "evidence": "克利夫兰艺术博物馆著录为1817—1824年的犊皮纸水彩，并将它归入雷杜德的植物绘画。条目没有标明所绘植株来自哪里。",
+      "analysis": {
+        "structure": "主枝将花、花苞和叶片连成一体，单列的小果借周围留白获得自己的位置。",
+        "borrow": "画样本时可以保留整体的生长关系，再把容易遮挡的小部件单独放在旁边。",
+        "application": "给图谱安排主图和局部时，先找出必须连在一起看的形状，再把可以独立辨认的细节放进空白处。"
+      },
+      "sourceUrl": "https://www.clevelandart.org/art/1959.15",
+      "rights": {
+        "label": "CC0 · Public Domain",
+        "url": "https://www.clevelandart.org/open-access",
+        "credit": "Pierre-Joseph Redouté, Pasture Rose (Rosa Carolina Corymbosa), 1817–24. The Cleveland Museum of Art, Gift in the name of Warren H. Corning from his wife and children, 1959.15.",
+        "usage": "使用馆方开放的印刷分辨率 JPEG，保留馆藏署名。"
+      },
+      "locations": {
+        "collection": {
+          "id": "cleveland-museum-of-art",
+          "name": "克利夫兰艺术博物馆",
+          "region": "美国俄亥俄州克利夫兰",
+          "note": "馆藏编号 1959.15。",
+          "mapQuery": "Cleveland Museum of Art, Cleveland, USA",
+          "sourceUrl": "https://www.clevelandart.org/art/1959.15",
+          "checkedAt": "2026-12-05",
+          "verification": "source"
+        }
+      },
+      "writing": {
+        "author": "codex",
+        "generatedAt": "2026-12-05T05:11:52.376Z",
+        "inputHash": "d1d3eaefef00d25ed6b79614bd304e32be01dd536f2382774371f28ea726a230",
+        "referenceSources": [
+          "https://www.clevelandart.org/art/1959.15",
+          "https://www.clevelandart.org/open-access"
+        ]
+      },
+      "addedAt": "2026-12-11T00:06:53.241Z"
+    },
+    {
+      "id": "cma-fortuny-velvet-1975-253",
+      "title": "福尔图尼的两幅拼接彩绘天鹅绒",
+      "titleOriginal": "Two Joined Panels of \"Fortuny Painted Velvet\"",
+      "creator": "马里亚诺·福尔图尼·伊·马德拉索",
+      "year": "20世纪20年代初",
+      "category": "graphic",
+      "methods": [
+        "天鹅绒彩绘",
+        "纹样重复",
+        "织物拼接"
+      ],
+      "topics": [
+        "花叶纹样",
+        "织物"
+      ],
+      "imageKey": "cma-fortuny-velvet-1975-253.jpg",
+      "width": 2262,
+      "height": 3400,
+      "observation": "赭褐色的花叶在两段绒面上重复，卷曲的粗叶包住较细的浅色花枝。横向接缝附近，两个图案单元各保留自己的中心。",
+      "evidence": "克利夫兰艺术博物馆著录为20世纪20年代初的彩绘天鹅绒，由福尔图尼设计制作。威尼斯是制作归属，花叶为装饰纹样。",
+      "analysis": {
+        "structure": "卷叶围出较大的空隙，浅色小花在这些空隙间穿插。相同的排列在接缝两侧再次出现，让人容易找到重复单元。",
+        "borrow": "从植物形态里挑出一组粗线条和一组细节，先把粗线条排出间距，再用小形状填补疏处。",
+        "application": "做连续花纹时，可把两个图案单元拼在一起检查，观察接缝是否打断原先的疏密节奏。"
+      },
+      "sourceUrl": "https://www.clevelandart.org/art/1975.253",
+      "rights": {
+        "label": "CC0 · Public Domain",
+        "url": "https://www.clevelandart.org/open-access",
+        "credit": "Mariano Fortuny y Madrazo, Two Joined Panels of \"Fortuny Painted Velvet\", early 1920s. The Cleveland Museum of Art, Gift of Countess Elsie Lee Gozzi, 1975.253.",
+        "usage": "使用馆方开放的印刷分辨率 JPEG，保留馆藏署名。"
+      },
+      "locations": {
+        "collection": {
+          "id": "cleveland-museum-of-art",
+          "name": "克利夫兰艺术博物馆",
+          "region": "美国俄亥俄州克利夫兰",
+          "note": "馆藏编号 1975.253。",
+          "mapQuery": "Cleveland Museum of Art, Cleveland, USA",
+          "sourceUrl": "https://www.clevelandart.org/art/1975.253",
+          "checkedAt": "2026-12-05",
+          "verification": "source"
+        }
+      },
+      "writing": {
+        "author": "codex",
+        "generatedAt": "2026-12-05T05:11:52.376Z",
+        "inputHash": "968e588c73a6bbb52f5b5473e69d904b444cd5add5bd4dc87d50c7674fbcf19e",
+        "referenceSources": [
+          "https://www.clevelandart.org/art/1975.253",
+          "https://www.clevelandart.org/open-access"
+        ]
+      },
+      "addedAt": "2026-12-11T00:06:53.241Z"
+    },
+    {
       "id": "met-sandglass-12-23-1",
       "title": "半小时沙漏",
       "titleOriginal": "Half-hour sandglass",
@@ -8660,6 +8829,19 @@
   ],
   "batches": [
     {
+      "id": "daily-2026-12-11",
+      "date": "2026-12-11",
+      "featuredIds": [
+        "cma-atkins-fern-1995-26",
+        "cma-redoute-pasture-rose-1959-15",
+        "cma-fortuny-velvet-1975-253"
+      ],
+      "status": "published",
+      "count": 3,
+      "createdAt": "2026-12-11T00:06:53.241Z",
+      "queueId": "queue-plant-forms"
+    },
+    {
       "id": "daily-2026-12-10",
       "date": "2026-12-10",
       "featuredIds": [
@@ -9251,5 +9433,5 @@
       "createdAt": "2026-10-22T04:49:27.635Z"
     }
   ],
-  "latestSuccess": "2026-12-10T01:47:00.214Z"
+  "latestSuccess": "2026-12-11T00:06:53.241Z"
 }
