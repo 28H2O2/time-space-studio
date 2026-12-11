@@ -1,4 +1,724 @@
 {
   "version": 1,
-  "issues": []
+  "issues": [
+    {
+      "id": "queue-vesuvius-viewpoints",
+      "notBefore": "2026-12-12",
+      "title": "从火山口到海湾",
+      "approvedBy": "codex",
+      "approvedAt": "2026-12-11T05:09:26.476Z",
+      "featuredIds": [
+        "met-dahl-vesuvius-2019-167-1",
+        "met-vesuvius-fan-38-91-105",
+        "met-caneva-vesuvius-286574"
+      ],
+      "artworks": [
+        {
+          "id": "met-dahl-vesuvius-2019-167-1",
+          "title": "维苏威火山喷发",
+          "titleOriginal": "An Eruption of Vesuvius",
+          "creator": "约翰·克里斯蒂安·达尔",
+          "year": "1824年",
+          "category": "time-space",
+          "methods": [
+            "明暗分区",
+            "人物尺度"
+          ],
+          "topics": [
+            "火山",
+            "近景与远景"
+          ],
+          "sourceUrl": "https://www.metmuseum.org/art/collection/search/438159",
+          "locations": {
+            "collection": {
+              "name": "大都会艺术博物馆",
+              "id": "metropolitan-museum-of-art",
+              "region": "美国纽约州纽约市",
+              "note": "馆藏编号 2019.167.1。",
+              "mapQuery": "The Metropolitan Museum of Art, New York, USA",
+              "sourceUrl": "https://www.metmuseum.org/art/collection/search/438159",
+              "checkedAt": "2026-12-11",
+              "verification": "source"
+            },
+            "depicted": [
+              {
+                "id": "vesuvius",
+                "name": "维苏威火山",
+                "region": "意大利坎帕尼亚大区",
+                "sourceUrl": "https://www.metmuseum.org/art/collection/search/438159",
+                "checkedAt": "2026-12-11",
+                "verification": "source",
+                "note": "达尔于1820年见到喷发，1824年据当时的油彩习作完成这幅画。",
+                "mapQuery": "Mount Vesuvius, Campania, Italy"
+              },
+              {
+                "id": "bay-of-naples",
+                "name": "那不勒斯湾",
+                "region": "意大利坎帕尼亚大区",
+                "sourceUrl": "https://www.metmuseum.org/fr/perspectives/sublime-northern-romantic-painting-christen-sveaas",
+                "checkedAt": "2026-12-11",
+                "verification": "source",
+                "note": "馆方专题将烟柱右侧的远景认作那不勒斯湾。",
+                "mapQuery": "Bay of Naples, Campania, Italy"
+              },
+              {
+                "id": "ischia",
+                "name": "伊斯基亚岛",
+                "region": "意大利坎帕尼亚大区",
+                "sourceUrl": "https://www.metmuseum.org/fr/perspectives/sublime-northern-romantic-painting-christen-sveaas",
+                "checkedAt": "2026-12-11",
+                "verification": "source",
+                "note": "馆方专题将地平线上的远岛辨认为伊斯基亚岛。",
+                "mapQuery": "Ischia, Metropolitan City of Naples, Italy"
+              }
+            ]
+          },
+          "imageKey": "met-dahl-vesuvius-2019-167-1.jpg",
+          "width": 3907,
+          "height": 2629,
+          "rights": {
+            "label": "公有领域图像 · CC0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "credit": "Johan Christian Dahl, An Eruption of Vesuvius, 1824. The Metropolitan Museum of Art, Gift of Christen Sveaas, in celebration of the Museum’s 150th Anniversary, 2019 (2019.167.1).",
+            "usage": "按馆方开放条款展示官方原图并保留署名。"
+          },
+          "observation": "红色熔岩沿左侧斜坡落下，浓烟填满近处的天空。右侧露出海湾和淡蓝色山脊。火线旁站着两个小人，更靠右还有几个人与坐骑。",
+          "evidence": "馆方作品页确认此为1824年油画，基于达尔亲见1820年喷发后绘成的油彩习作。馆方专题辨认出远景的那不勒斯湾和伊斯基亚岛。已核对开放许可并实际查看官方原图，未见水印、色卡或尺标。",
+          "analysis": {
+            "structure": "熔岩的亮线从左缘折进画面中央，把视线带到火线旁的人，再让右侧的海湾把距离拉开。",
+            "borrow": "要让读者同时读到事件和地形，可以让事件占据近景，同时保留一条看得见的远景。",
+            "application": "做火山景区地貌解说图时，在同一剖视里安排近处的人行尺度与远处的海岸轮廓，分别标明实际比例和示意部分。"
+          },
+          "writing": {
+            "author": "codex",
+            "generatedAt": "2026-12-11T05:09:26.476Z",
+            "inputHash": "3740cd6fa12551a214adfb4bfeff7f3b8143b05c480a0038e40c64501342a504",
+            "referenceSources": [
+              "https://www.metmuseum.org/art/collection/search/438159",
+              "https://collectionapi.metmuseum.org/public/collection/v1/objects/438159",
+              "https://www.metmuseum.org/hubs/open-access",
+              "https://creativecommons.org/publicdomain/zero/1.0/",
+              "https://www.metmuseum.org/fr/perspectives/sublime-northern-romantic-painting-christen-sveaas"
+            ]
+          },
+          "addedAt": "2026-12-11T05:09:26.476Z"
+        },
+        {
+          "id": "met-vesuvius-fan-38-91-105",
+          "title": "扇面上的维苏威三景",
+          "titleOriginal": "Hand-painted Fan with Three Views of Mount Vesuvius",
+          "creator": "佚名（意大利）",
+          "year": "约1770—1780年",
+          "category": "graphic",
+          "methods": [
+            "分幅",
+            "弧形构图"
+          ],
+          "topics": [
+            "火山",
+            "视点"
+          ],
+          "sourceUrl": "https://www.metmuseum.org/art/collection/search/393910",
+          "locations": {
+            "collection": {
+              "name": "大都会艺术博物馆",
+              "id": "metropolitan-museum-of-art",
+              "region": "美国纽约州纽约市",
+              "note": "馆藏编号 38.91.105。",
+              "mapQuery": "The Metropolitan Museum of Art, New York, USA",
+              "sourceUrl": "https://www.metmuseum.org/art/collection/search/393910",
+              "checkedAt": "2026-12-11",
+              "verification": "source"
+            },
+            "depicted": [
+              {
+                "id": "vesuvius",
+                "name": "维苏威火山",
+                "region": "意大利坎帕尼亚大区",
+                "sourceUrl": "https://www.metmuseum.org/art/collection/search/393910",
+                "checkedAt": "2026-12-11",
+                "verification": "source",
+                "note": "三幅共享同一座火山。馆方指出中央一幅呈现夜间喷发，记录未给出喷发的确切日期。",
+                "mapQuery": "Mount Vesuvius, Campania, Italy"
+              },
+              {
+                "id": "bay-of-naples",
+                "name": "那不勒斯湾",
+                "region": "意大利坎帕尼亚大区",
+                "sourceUrl": "https://www.metmuseum.org/art/collection/search/393910",
+                "checkedAt": "2026-12-11",
+                "verification": "source",
+                "note": "馆方说明三幅取自海湾的不同方向，地图链接指向海湾范围。",
+                "mapQuery": "Bay of Naples, Campania, Italy"
+              }
+            ]
+          },
+          "imageKey": "met-vesuvius-fan-38-91-105.jpg",
+          "width": 3753,
+          "height": 2270,
+          "rights": {
+            "label": "公有领域图像 · CC0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "credit": "Anonymous, Italian, Hand-painted Fan with Three Views of Mount Vesuvius, ca. 1770–80. The Metropolitan Museum of Art, Harris Brisbane Dick Fund, 1938 (38.91.105).",
+            "usage": "按馆方开放条款展示官方原图并保留署名。"
+          },
+          "observation": "扇面的弧形被花纹分成三幅。较宽的中央一幅里，火光把夜空照红。两侧的小幅用淡蓝色描出水面与冒烟的山体。",
+          "evidence": "馆方记录为羊皮纸上不透明水彩，作者佚名，年代约1770至1780年。说明指出三幅包括夜间喷发和从那不勒斯湾不同方向所见的火山。已核对开放许可并实际查看官方原图，未见水印、色卡或尺标。",
+          "analysis": {
+            "structure": "中央一幅在面积和明暗上占优，两翼重复火山与烟柱，让观者在三个视点之间来回比较。",
+            "borrow": "用同一个地标贯穿相邻画幅，读者可以先认出对象，再观察取景和状态的差别。",
+            "application": "做海岸步道导览时，可以让三张图共用醒目的山形轮廓，并在图下各标观察方向。"
+          },
+          "writing": {
+            "author": "codex",
+            "generatedAt": "2026-12-11T05:09:26.476Z",
+            "inputHash": "ce054e2cc6303bab0e335b32d284d502df540881df05567a2d7fc49ae1b0ceb7",
+            "referenceSources": [
+              "https://www.metmuseum.org/art/collection/search/393910",
+              "https://collectionapi.metmuseum.org/public/collection/v1/objects/393910",
+              "https://www.metmuseum.org/hubs/open-access",
+              "https://creativecommons.org/publicdomain/zero/1.0/"
+            ]
+          },
+          "addedAt": "2026-12-11T05:09:26.476Z"
+        },
+        {
+          "id": "met-caneva-vesuvius-286574",
+          "title": "从梅尔杰利纳望维苏威火山",
+          "titleOriginal": "[Vesuvius from Mergellina]",
+          "creator": "贾科莫·卡内瓦",
+          "year": "约1855年",
+          "category": "time-space",
+          "methods": [
+            "横向全景",
+            "色调分层"
+          ],
+          "topics": [
+            "火山",
+            "海岸"
+          ],
+          "sourceUrl": "https://www.metmuseum.org/art/collection/search/286574",
+          "locations": {
+            "collection": {
+              "name": "大都会艺术博物馆",
+              "id": "metropolitan-museum-of-art",
+              "region": "美国纽约州纽约市",
+              "note": "馆藏编号 2005.100.570。",
+              "mapQuery": "The Metropolitan Museum of Art, New York, USA",
+              "isImpression": true,
+              "sourceUrl": "https://www.metmuseum.org/art/collection/search/286574",
+              "checkedAt": "2026-12-11",
+              "verification": "source"
+            },
+            "depicted": [
+              {
+                "id": "vesuvius",
+                "name": "维苏威火山",
+                "region": "意大利坎帕尼亚大区",
+                "sourceUrl": "https://www.metmuseum.org/art/collection/search/286574",
+                "checkedAt": "2026-12-11",
+                "verification": "source",
+                "note": "维苏威火山位于全景远处，馆方题名将梅尔杰利纳列为观察方向。",
+                "mapQuery": "Mount Vesuvius, Campania, Italy"
+              },
+              {
+                "id": "bay-of-naples",
+                "name": "那不勒斯湾",
+                "region": "意大利坎帕尼亚大区",
+                "sourceUrl": "https://www.metmuseum.org/art/collection/search/286574",
+                "checkedAt": "2026-12-11",
+                "verification": "source",
+                "note": "画面前景为那不勒斯湾。馆方题名给出梅尔杰利纳这一取景地名，未给出具体机位。",
+                "mapQuery": "Bay of Naples, Campania, Italy"
+              }
+            ]
+          },
+          "imageKey": "met-caneva-vesuvius-286574.jpg",
+          "width": 3863,
+          "height": 1835,
+          "rights": {
+            "label": "公有领域图像 · CC0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "credit": "Giacomo Caneva, [Vesuvius from Mergellina], ca. 1855. The Metropolitan Museum of Art, Gilman Collection, Purchase, Mrs. Walter Annenberg and The Annenberg Foundation Gift, 2005 (2005.100.570).",
+            "usage": "按馆方开放条款展示官方原图并保留署名。"
+          },
+          "observation": "浅色天空占据上半部，棕色山脊从左侧建筑后方抬起，在右半部形成两个峰头。前景的水面暗得几乎和山脚连成一片。",
+          "evidence": "馆方题名记述从梅尔杰利纳眺望，说明确认这是维苏威火山和那不勒斯湾的全景。此件是纸底片制作的盐纸印相，画面裁成长横幅。已核对开放许可并实际查看官方原图，未见水印、色卡或尺标。",
+          "analysis": {
+            "structure": "低矮的建筑给山体提供宽度参照，几乎连成一片的水面和山脚把注意力留给轮廓。",
+            "borrow": "横向长幅可以保留同一条天际线两端的地标，让相隔很远的对象留在同一个画面里。",
+            "application": "整理海湾的固定视点影像时，可以沿用同一段天际线和裁幅，对照出现位置与轮廓的变化。"
+          },
+          "writing": {
+            "author": "codex",
+            "generatedAt": "2026-12-11T05:09:26.476Z",
+            "inputHash": "ebc217f755af8265a5a5f4ac42b68a566dcfa72f886539cbababdbf4a0f2bb36",
+            "referenceSources": [
+              "https://www.metmuseum.org/art/collection/search/286574",
+              "https://collectionapi.metmuseum.org/public/collection/v1/objects/286574",
+              "https://www.metmuseum.org/hubs/open-access",
+              "https://creativecommons.org/publicdomain/zero/1.0/"
+            ]
+          },
+          "addedAt": "2026-12-11T05:09:26.476Z"
+        }
+      ]
+    },
+    {
+      "id": "queue-bells-and-spaces",
+      "notBefore": "2026-12-13",
+      "title": "钟声从哪里来",
+      "approvedBy": "codex",
+      "approvedAt": "2026-12-11T05:09:26.476Z",
+      "featuredIds": [
+        "met-niuzhong-1997-442-8",
+        "met-hiroshige-miidera-49931",
+        "loc-liberty-bell-2016804777"
+      ],
+      "artworks": [
+        {
+          "id": "met-niuzhong-1997-442-8",
+          "title": "东周青铜钮钟",
+          "titleOriginal": "Bell (niuzhong)",
+          "creator": "未知",
+          "year": "公元前5世纪",
+          "category": "art",
+          "methods": [
+            "器形观察",
+            "纹样分区"
+          ],
+          "topics": [
+            "声音",
+            "青铜器"
+          ],
+          "sourceUrl": "https://www.metmuseum.org/art/collection/search/39762",
+          "locations": {
+            "collection": {
+              "name": "大都会艺术博物馆",
+              "id": "metropolitan-museum-of-art",
+              "region": "美国纽约州纽约市",
+              "note": "馆藏编号 1997.442.8。",
+              "mapQuery": "The Metropolitan Museum of Art, New York, USA",
+              "sourceUrl": "https://www.metmuseum.org/art/collection/search/39762",
+              "checkedAt": "2026-12-11",
+              "verification": "source"
+            }
+          },
+          "imageKey": "met-niuzhong-1997-442-8.jpg",
+          "width": 3001,
+          "height": 4000,
+          "rights": {
+            "label": "公有领域图像 · CC0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "credit": "Bell (niuzhong), China, Eastern Zhou dynasty, 5th century BCE. The Metropolitan Museum of Art, Gift of Enid A. Haupt, 1997 (1997.442.8).",
+            "usage": "按馆方开放条款展示官方原图并保留署名。"
+          },
+          "observation": "拱状钮立在钟顶，钟身正面被一条竖带分为两半，两边各有三排凸起的乳钉。下缘中间微微上弯。",
+          "evidence": "馆方将此件编目为东周、公元前5世纪的青铜钮钟，未列制作者。图片是单件实物的器物照，纹饰未提供可定位的场景。已核对开放许可并实际查看官方原图，未见水印、色卡或尺标。",
+          "analysis": {
+            "structure": "顶部的钮、正面的凸点和下方成片的纹样各占一个区域，表面再密也能逐段读清。",
+            "borrow": "画器物图解时，可以先顺着实际的形体分界划分阅读区域，再给不同部位标注。",
+            "application": "制作钟类藏品的对照图时，统一呈现悬挂处、钟身和钟口，把声音资料附在有测量记录的器物下面。"
+          },
+          "writing": {
+            "author": "codex",
+            "generatedAt": "2026-12-11T05:09:26.476Z",
+            "inputHash": "e2592ca22cf23f5d42751533d27365c25eec609d6a6d865bac4472e7e90d2248",
+            "referenceSources": [
+              "https://www.metmuseum.org/art/collection/search/39762",
+              "https://collectionapi.metmuseum.org/public/collection/v1/objects/39762",
+              "https://www.metmuseum.org/hubs/open-access",
+              "https://creativecommons.org/publicdomain/zero/1.0/"
+            ]
+          },
+          "addedAt": "2026-12-11T05:09:26.476Z"
+        },
+        {
+          "id": "met-hiroshige-miidera-49931",
+          "title": "近江八景：三井晚钟",
+          "titleOriginal": "Evening Bell at Miidera Temple, from the series Eight Views of Ōmi (Ōmi hakkei)",
+          "creator": "歌川广重",
+          "year": "约1834—1835年",
+          "category": "graphic",
+          "methods": [
+            "题记",
+            "留白"
+          ],
+          "topics": [
+            "声音",
+            "湖岸"
+          ],
+          "sourceUrl": "https://www.metmuseum.org/art/collection/search/49931",
+          "locations": {
+            "collection": {
+              "name": "大都会艺术博物馆",
+              "id": "metropolitan-museum-of-art",
+              "region": "美国纽约州纽约市",
+              "note": "馆藏编号 JP1192。",
+              "mapQuery": "The Metropolitan Museum of Art, New York, USA",
+              "isImpression": true,
+              "sourceUrl": "https://www.metmuseum.org/art/collection/search/49931",
+              "checkedAt": "2026-12-11",
+              "verification": "source"
+            },
+            "depicted": [
+              {
+                "id": "miidera",
+                "name": "三井寺（园城寺）",
+                "region": "日本滋贺县大津市",
+                "sourceUrl": "https://www.metmuseum.org/art/collection/search/49931",
+                "checkedAt": "2026-12-11",
+                "verification": "source",
+                "note": "馆方题名对应近江八景的三井晚钟。画面中的屋顶未逐栋辨认。",
+                "mapQuery": "Mii-dera Temple, Otsu, Shiga, Japan"
+              },
+              {
+                "id": "lake-biwa",
+                "name": "琵琶湖",
+                "region": "日本滋贺县",
+                "sourceUrl": "https://otsu.or.jp/en/thingstodo/spot75/",
+                "checkedAt": "2026-12-11",
+                "verification": "source",
+                "note": "三井寺所在的近江西南湖岸为这幅湖景的地理背景，版画里的远山和帆船位置未作精确定位。",
+                "mapQuery": "Lake Biwa, Shiga, Japan"
+              }
+            ]
+          },
+          "imageKey": "met-hiroshige-miidera-49931.jpg",
+          "width": 3798,
+          "height": 2797,
+          "rights": {
+            "label": "公有领域图像 · CC0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "credit": "Utagawa Hiroshige, Evening Bell at Miidera Temple, from the series Eight Views of Ōmi, ca. 1834–35. The Metropolitan Museum of Art, Rogers Fund, 1919 (JP1192).",
+            "usage": "按馆方开放条款展示官方原图并保留署名。"
+          },
+          "observation": "湖上的几片白帆散在左侧，右侧山坡上的屋顶露出松林。画幅上方写有「三井晚鐘」，画面上看不见一口清楚可辨的钟。",
+          "evidence": "馆方对象页以三井寺晚钟为题，确认彩色木版画的署名、年代和印本编号。大津当地资料确认三井寺地址及其与近江八景、琵琶湖的关系。已核对开放许可并实际查看官方原图，未见水印、色卡或尺标。",
+          "analysis": {
+            "structure": "题记指明声音的来处，坡上的屋顶给出方向，留在左半幅的水面把寺院与远山拉开。",
+            "borrow": "用简短题记交代看不见的感官信息，画面可以保留对象所在的环境。",
+            "application": "做声音地图的封面时，可把声源写在相应的景物旁，再用单独的数据层记录实际听见声音的位置。"
+          },
+          "writing": {
+            "author": "codex",
+            "generatedAt": "2026-12-11T05:09:26.476Z",
+            "inputHash": "e052ce6d56813f7dbb49af0b328615600279f7d6d0853df4bee99606ff673886",
+            "referenceSources": [
+              "https://www.metmuseum.org/art/collection/search/49931",
+              "https://collectionapi.metmuseum.org/public/collection/v1/objects/49931",
+              "https://www.metmuseum.org/hubs/open-access",
+              "https://creativecommons.org/publicdomain/zero/1.0/",
+              "https://otsu.or.jp/en/thingstodo/spot75/"
+            ]
+          },
+          "addedAt": "2026-12-11T05:09:26.476Z"
+        },
+        {
+          "id": "loc-liberty-bell-2016804777",
+          "title": "独立厅楼梯间里的自由钟",
+          "titleOriginal": "Liberty Bell and stairway, Independence Hall, Philadelphia, Pa.",
+          "creator": "摄影者未知，底特律出版公司（出版及版权登记）",
+          "year": "约1905年（国会图书馆编目）",
+          "category": "time-space",
+          "methods": [
+            "框中框",
+            "明暗对照"
+          ],
+          "topics": [
+            "声音",
+            "展陈空间"
+          ],
+          "sourceUrl": "https://www.loc.gov/item/2016804777/",
+          "locations": {
+            "collection": {
+              "id": "library-of-congress-prints-photographs",
+              "name": "美国国会图书馆版画与照片部",
+              "region": "美国华盛顿哥伦比亚特区",
+              "sourceUrl": "https://www.loc.gov/item/2016804777/",
+              "checkedAt": "2026-12-11",
+              "verification": "source",
+              "note": "此图扫描自该部所藏的玻璃底片 LC-D4-18507。",
+              "mapQuery": "Library of Congress, Washington, DC, USA"
+            },
+            "depicted": [
+              {
+                "id": "independence-hall",
+                "name": "独立厅",
+                "region": "美国宾夕法尼亚州费城",
+                "sourceUrl": "https://www.loc.gov/item/2016804777/",
+                "checkedAt": "2026-12-11",
+                "verification": "source",
+                "note": "馆方题名指向自由钟曾陈列的独立厅楼梯间。此地点记录的是照片里的历史展陈。",
+                "mapQuery": "Independence Hall, Philadelphia, PA, USA"
+              }
+            ]
+          },
+          "imageKey": "loc-liberty-bell-2016804777.jpg",
+          "width": 10330,
+          "height": 8139,
+          "rights": {
+            "label": "无已知出版限制",
+            "url": "https://www.loc.gov/item/2016804777/?fo=json",
+            "credit": "Unknown photographer. Detroit Publishing Co., publisher and copyright claimant. Library of Congress, Prints and Photographs Division, LC-D4-18507, digital ID LC-DIG-det-4a12588.",
+            "usage": "展示馆方原底片扫描的全分辨率JPEG，保留原扫描边缘和题名。"
+          },
+          "observation": "自由钟悬在玻璃展柜里，裂缝从钟身向下延伸。展柜居中，左侧扶手和右上方的楼梯底面夹出一条视觉通道。",
+          "evidence": "美国国会图书馆对象记录将年代列为约1905年，底特律出版公司为出版方及版权登记方，原件为玻璃底片。馆方注明无已知出版限制。已查看馆方最高分辨率扫描及转换后的JPEG，保留原扫描边框和历史题名。国家公园管理局的展陈史记载钟在不同年份多次移动，拍摄日期沿用档案馆的约数。",
+          "analysis": {
+            "structure": "楼梯与展柜先在画面里交代人的动线，再让视线落到展柜内的钟。照片同时记录器物和它在房间里的位置。",
+            "borrow": "记录一场展览时，可以在拍特写之前拍一张带入口、楼梯或通道的全景，给观看位置留一个参照。",
+            "application": "给同一件器物整理历史展陈图时，把每张照片的拍摄地点与当前展出地址分开标注。"
+          },
+          "writing": {
+            "author": "codex",
+            "generatedAt": "2026-12-11T05:09:26.476Z",
+            "inputHash": "46de0e2edd21b812a637dd1c5da95817c9b5dbbdce5d8545a3da5165671e75b6",
+            "referenceSources": [
+              "https://www.loc.gov/item/2016804777/",
+              "https://www.loc.gov/item/2016804777/?fo=json",
+              "https://www.loc.gov/resource/det.4a12588/",
+              "https://www.loc.gov/pictures/item/93845504/",
+              "https://www.nps.gov/articles/000/independence-displayingthebell.htm"
+            ]
+          },
+          "addedAt": "2026-12-11T05:09:26.476Z"
+        }
+      ]
+    },
+    {
+      "id": "queue-giza-scales",
+      "notBefore": "2026-12-14",
+      "title": "吉萨的三种尺度",
+      "approvedBy": "codex",
+      "approvedAt": "2026-12-11T05:09:26.476Z",
+      "featuredIds": [
+        "met-dauzats-giza-2015-506-1",
+        "met-frith-pyramid-sphinx-286141",
+        "met-kuninaga-pyramids-910571"
+      ],
+      "artworks": [
+        {
+          "id": "met-dauzats-giza-2015-506-1",
+          "title": "攀登吉萨大金字塔",
+          "titleOriginal": "The Great Pyramid, Giza",
+          "creator": "阿德里安·多扎",
+          "year": "1830年或稍后",
+          "category": "time-space",
+          "methods": [
+            "贴近取景",
+            "人物尺度"
+          ],
+          "topics": [
+            "金字塔",
+            "垂直距离"
+          ],
+          "sourceUrl": "https://www.metmuseum.org/art/collection/search/441357",
+          "locations": {
+            "collection": {
+              "name": "大都会艺术博物馆",
+              "id": "metropolitan-museum-of-art",
+              "region": "美国纽约州纽约市",
+              "note": "馆藏编号 2015.506.1。",
+              "mapQuery": "The Metropolitan Museum of Art, New York, USA",
+              "sourceUrl": "https://www.metmuseum.org/art/collection/search/441357",
+              "checkedAt": "2026-12-11",
+              "verification": "source"
+            },
+            "depicted": [
+              {
+                "id": "great-pyramid-of-giza",
+                "name": "吉萨大金字塔",
+                "region": "埃及吉萨",
+                "sourceUrl": "https://www.metmuseum.org/art/collection/search/441357",
+                "checkedAt": "2026-12-11",
+                "verification": "source",
+                "note": "馆方题名和创作记录指向吉萨的胡夫金字塔，画中视点为油画构图。",
+                "mapQuery": "Great Pyramid of Giza, Giza, Egypt"
+              }
+            ]
+          },
+          "imageKey": "met-dauzats-giza-2015-506-1.jpg",
+          "width": 2995,
+          "height": 3880,
+          "rights": {
+            "label": "公有领域图像 · CC0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "credit": "Adrien Dauzats, The Great Pyramid, Giza, 1830 or later. The Metropolitan Museum of Art, Gift of Kenneth Jay Lane, 2015 (2015.506.1).",
+            "usage": "按馆方开放条款展示官方原图并保留署名。"
+          },
+          "observation": "金字塔的棱线从画幅左上方向下延伸。石块在画面下部显得尤其大，几个攀登者分布在不同高度，右侧天空里画着鸟和弯月。",
+          "evidence": "馆方将此油画标为1830年或稍后，记载多扎在1830年随法国外交使团到埃及，回巴黎后作画。哈佛大学吉萨项目确认大金字塔是胡夫金字塔。已核对开放许可并实际查看官方原图，未见水印、色卡或尺标。",
+          "analysis": {
+            "structure": "近处石块几乎占满画幅，攀登者把建筑总体的高度拆成一个个身体要跨过的台阶。",
+            "borrow": "讲一段较长的上升路线时，除了标总高度，还可以用人的身量或步幅给局部高度提供参照。",
+            "application": "做有高差的遗址导览时，用一张近景剖面注明关键台阶，再用总平面图交代实际路线。"
+          },
+          "writing": {
+            "author": "codex",
+            "generatedAt": "2026-12-11T05:09:26.476Z",
+            "inputHash": "a4807b27922e9a588b140f4fdbb1fa7320bc4467b51f85fde2a607bfa88f733f",
+            "referenceSources": [
+              "https://www.metmuseum.org/art/collection/search/441357",
+              "https://collectionapi.metmuseum.org/public/collection/v1/objects/441357",
+              "https://www.metmuseum.org/hubs/open-access",
+              "https://creativecommons.org/publicdomain/zero/1.0/",
+              "https://giza.fas.harvard.edu/commontopics/"
+            ]
+          },
+          "addedAt": "2026-12-11T05:09:26.476Z"
+        },
+        {
+          "id": "met-frith-pyramid-sphinx-286141",
+          "title": "大金字塔与狮身人面像",
+          "titleOriginal": "The Great Pyramid and The Great Sphinx",
+          "creator": "弗朗西斯·弗里思",
+          "year": "1858年",
+          "category": "time-space",
+          "methods": [
+            "前后景重叠",
+            "摄影取景"
+          ],
+          "topics": [
+            "金字塔",
+            "空间尺度"
+          ],
+          "sourceUrl": "https://www.metmuseum.org/art/collection/search/286141",
+          "locations": {
+            "collection": {
+              "name": "大都会艺术博物馆",
+              "id": "metropolitan-museum-of-art",
+              "region": "美国纽约州纽约市",
+              "note": "馆藏编号 2005.100.555。",
+              "mapQuery": "The Metropolitan Museum of Art, New York, USA",
+              "isImpression": true,
+              "sourceUrl": "https://www.metmuseum.org/art/collection/search/286141",
+              "checkedAt": "2026-12-11",
+              "verification": "source"
+            },
+            "depicted": [
+              {
+                "id": "great-pyramid-of-giza",
+                "name": "吉萨大金字塔",
+                "region": "埃及吉萨",
+                "sourceUrl": "https://www.metmuseum.org/art/collection/search/286141",
+                "checkedAt": "2026-12-11",
+                "verification": "source",
+                "note": "馆方题名将背景中的塔记为吉萨大金字塔。",
+                "mapQuery": "Great Pyramid of Giza, Giza, Egypt"
+              },
+              {
+                "id": "great-sphinx-of-giza",
+                "name": "吉萨狮身人面像",
+                "region": "埃及吉萨",
+                "sourceUrl": "https://www.metmuseum.org/art/collection/search/286141",
+                "checkedAt": "2026-12-11",
+                "verification": "source",
+                "note": "馆方题名点出前景遗迹。照片记录19世纪所见的地表与埋露状态。",
+                "mapQuery": "Great Sphinx of Giza, Giza, Egypt"
+              }
+            ]
+          },
+          "imageKey": "met-frith-pyramid-sphinx-286141.jpg",
+          "width": 3686,
+          "height": 2901,
+          "rights": {
+            "label": "公有领域图像 · CC0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "credit": "Francis Frith, The Great Pyramid and The Great Sphinx, 1858. The Metropolitan Museum of Art, Gilman Collection, Purchase, William Talbott Hillman Foundation Gift, 2005 (2005.100.555).",
+            "usage": "按馆方开放条款展示官方原图并保留署名。"
+          },
+          "observation": "狮身人面像横贯前景，头部靠右。陡峭的金字塔从后方升起，两面一亮一暗。人面像下方能看到几个比石像小得多的人影。",
+          "evidence": "馆方编目确认弗里思及1858年年代，介质为玻璃底片制作的蛋白银盐相纸印相。馆方题名分别点出大金字塔和狮身人面像，吉萨项目资料核对两处遗迹。已核对开放许可并实际查看官方原图，未见水印、色卡或尺标。",
+          "analysis": {
+            "structure": "前景的石像拦住一部分远处塔基，两件体型迥异的遗迹在照片里互相叠住。底部的人影给出了具身尺度。",
+            "borrow": "并置两个地标时，可以保留遮挡关系，并在画面外围补一张俯视图，供读者核对各自的位置。",
+            "application": "做遗址的历史与当代对照时，先对齐地标轮廓，再用独立比例尺标示实地距离。"
+          },
+          "writing": {
+            "author": "codex",
+            "generatedAt": "2026-12-11T05:09:26.476Z",
+            "inputHash": "6edb43e5d545251f34815b80f41fe6aa40244e57ad403ef3fe9fad027bb95825",
+            "referenceSources": [
+              "https://www.metmuseum.org/art/collection/search/286141",
+              "https://collectionapi.metmuseum.org/public/collection/v1/objects/286141",
+              "https://www.metmuseum.org/hubs/open-access",
+              "https://creativecommons.org/publicdomain/zero/1.0/",
+              "https://giza.fas.harvard.edu/commontopics/"
+            ]
+          },
+          "addedAt": "2026-12-11T05:09:26.476Z"
+        },
+        {
+          "id": "met-kuninaga-pyramids-910571",
+          "title": "歌川国长想象中的埃及金字塔",
+          "titleOriginal": "“The Pyramids of Egypt” (Egefutekoku senkei kodai), from the series Newly Published Dutch Perspective Prints (Shinpan Oranda uki-e)",
+          "creator": "歌川国长（画）；和泉屋市兵卫（出版）",
+          "year": "1829年",
+          "category": "graphic",
+          "methods": [
+            "线性透视",
+            "前景遮挡"
+          ],
+          "topics": [
+            "金字塔",
+            "地理想象"
+          ],
+          "sourceUrl": "https://www.metmuseum.org/art/collection/search/910571",
+          "locations": {
+            "collection": {
+              "name": "大都会艺术博物馆",
+              "id": "metropolitan-museum-of-art",
+              "region": "美国纽约州纽约市",
+              "note": "馆藏编号 2024.625。",
+              "mapQuery": "The Metropolitan Museum of Art, New York, USA",
+              "isImpression": true,
+              "sourceUrl": "https://www.metmuseum.org/art/collection/search/910571",
+              "checkedAt": "2026-12-11",
+              "verification": "source"
+            },
+            "depicted": [
+              {
+                "id": "great-pyramid-of-giza",
+                "name": "吉萨大金字塔（想象中的景观）",
+                "region": "埃及吉萨（题材所指）",
+                "sourceUrl": "https://www.metmuseum.org/art/collection/search/910571",
+                "checkedAt": "2026-12-11",
+                "verification": "source",
+                "note": "馆方认为这幅透视版画借吉萨大金字塔为题材，窄高的塔形、园路及荷兰访客构成想象场景，无法与实地一一对应。"
+              }
+            ]
+          },
+          "imageKey": "met-kuninaga-pyramids-910571.jpg",
+          "width": 3791,
+          "height": 2544,
+          "rights": {
+            "label": "公有领域图像 · CC0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "credit": "Utagawa Kuninaga, published by Izumiya Ichibei, The Pyramids of Egypt, 1829. The Metropolitan Museum of Art, Purchase, Andrew Cohan Gift, in memory of Linda Cohan and Alfred and Mildred Podnek, 2025 (2024.625).",
+            "usage": "按馆方开放条款展示官方原图并保留署名。"
+          },
+          "observation": "左边的窄高建筑被一缕云带切开，前景有牵狗的人和树。右侧的大树压住更小的建筑，人物沿园路渐次缩小。",
+          "evidence": "馆方将它认作1829年透视画系列中的彩色木版印本，并释读画师与出版者签名。馆方确认画作借用了吉萨大金字塔题材，指出塔形与荷兰访客属于想象重构。馆方开放接口标注公有领域并提供原图。已核对开放许可并实际查看官方原图，未见水印、色卡或尺标。",
+          "analysis": {
+            "structure": "建筑的斜线和由近及远的人物把路径推向深处，塔尖却被画幅截断，显得比前景的人和树高出许多。",
+            "borrow": "画远景时可以分开处理定位线索与比例线索。已知的地标可以帮助辨认地点，透视和比例则需要标明依据。",
+            "application": "做历史想象图与测绘图的并排展板时，可以标出两幅图共用的地标，并为透视画写明它采用的资料和推测。"
+          },
+          "writing": {
+            "author": "codex",
+            "generatedAt": "2026-12-11T05:09:26.476Z",
+            "inputHash": "ad612613fbe36b3357978e31eced349552bc5ea2ac649edfdbccbe2deffc2802",
+            "referenceSources": [
+              "https://www.metmuseum.org/art/collection/search/910571",
+              "https://collectionapi.metmuseum.org/public/collection/v1/objects/910571",
+              "https://www.metmuseum.org/hubs/open-access",
+              "https://creativecommons.org/publicdomain/zero/1.0/"
+            ]
+          },
+          "addedAt": "2026-12-11T05:09:26.476Z"
+        }
+      ]
+    }
+  ]
 }
