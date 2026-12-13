@@ -234,6 +234,652 @@
           "addedAt": "2026-12-11T05:09:26.476Z"
         }
       ]
+    },
+    {
+      "id": "queue-coastal-lighthouses",
+      "notBefore": "2026-12-15",
+      "title": "海岸灯塔与航标",
+      "approvedBy": "codex",
+      "approvedAt": "2026-12-13T15:05:58.139Z",
+      "featuredIds": [
+        "loc-hatteras-lighthouse-section-1989",
+        "cma-hopper-lighthouse-village-1930-851",
+        "loc-dunkirk-lighthouse-photochrom-8097"
+      ],
+      "artworks": [
+        {
+          "id": "loc-hatteras-lighthouse-section-1989",
+          "title": "哈特拉斯角灯塔：东立面与纵剖面测绘图",
+          "titleOriginal": "1-2 East elevation and section - Cape Hatteras Lighthouse, Point of Cape Hatteras, access road from Route 12 (46379 Lighthouse Road), Buxton, Dare County, NC",
+          "creator": "朱迪思·E. 柯林斯（制图）；美国历史建筑普查（HABS）",
+          "year": "1989年",
+          "category": "time-space",
+          "methods": [
+            "立面剖面并置",
+            "标高刻度"
+          ],
+          "topics": [
+            "灯塔",
+            "垂直尺度"
+          ],
+          "sourceUrl": "https://www.loc.gov/pictures/item/nc0432.sheet.00002a/",
+          "locations": {
+            "collection": {
+              "id": "library-of-congress-prints-photographs",
+              "name": "美国国会图书馆版画与摄影部",
+              "region": "美国华盛顿哥伦比亚特区",
+              "note": "HABS NC,28-BUXT,1-（第2张，共13张），图签编号 Survey No. NC-357。",
+              "mapQuery": "Library of Congress Prints and Photographs Division, Washington, DC, USA",
+              "sourceUrl": "https://www.loc.gov/pictures/item/nc0432.sheet.00002a/",
+              "checkedAt": "2026-12-13",
+              "verification": "source"
+            },
+            "depicted": [
+              {
+                "id": "cape-hatteras-lighthouse",
+                "name": "哈特拉斯角灯塔",
+                "region": "美国北卡罗来纳州巴克斯顿",
+                "note": "图纸标题与图签指向北卡罗来纳州戴尔县巴克斯顿哈特拉斯角国家海岸的哈特拉斯角灯塔，记录1989年整体迁移前的实测尺度。",
+                "mapQuery": "Cape Hatteras Lighthouse, Buxton, North Carolina, USA",
+                "sourceUrl": "https://www.loc.gov/pictures/item/nc0432.sheet.00002a/",
+                "checkedAt": "2026-12-13",
+                "verification": "source"
+              }
+            ]
+          },
+          "imageKey": "loc-hatteras-lighthouse-section-1989.png",
+          "width": 9632,
+          "height": 14424,
+          "rights": {
+            "label": "Public Domain · LOC / HABS 政府测绘图",
+            "url": "https://guides.loc.gov/p-and-p-rights-and-restrictions/rights#114_habs.html",
+            "credit": "Judith E. Collins, delineator, 1989. Historic American Buildings Survey, Library of Congress, Prints and Photographs Division, HABS NC,28-BUXT,1- (sheet 2 of 13).",
+            "usage": "下载馆方最高分辨率母版TIFF，保持9632×14424原始像素与黑白线图无损转为PNG，未裁切或改色。美国政府制作的HABS原始测绘图属公有领域。"
+          },
+          "observation": "左侧纵剖面沿中心轴切开塔身，显示盘旋而上的九层铁梯与逐层加厚的砖墙；中栏自下而上标注从地面、一层至九层、瞭望室阳台、灯室走廊、原光心平面到塔顶避雷针的精确英尺标高；右侧东立面绘出八角砖石基座、微倾的圆锥形塔身与淡淡的螺旋彩带分界线。",
+          "evidence": "美国国会图书馆HABS条目确认本图由朱迪思·E. 柯林斯于1989年绘制，属北卡罗来纳州巴克斯顿哈特拉斯角灯塔13张实测图纸中的第2张（HABS NC,28-BUXT,1-；Survey No. NC-357）。馆方权利说明将美国政府制作的HABS原始测绘图归为公有领域。已核对原始记录并实际查看9632×14424全分辨率无损PNG，图面与标尺清晰，未见水印或色卡。",
+          "analysis": {
+            "structure": "纵剖面与东立面并排对齐在同一组水平标高线上，读者只需横向扫视，就能把塔外识别轮廓和塔内九层螺旋阶梯一一对上。",
+            "borrow": "展示高耸构筑物时，把外表皮立面与内部剖面共用一条中置标高轴，比两张分开的图更容易读出结构厚度与垂直动线。",
+            "application": "做建筑或塔台导览图解时，可以在外观与剖面之间设一列统一海拔／层高标尺，把关键观景台与设备层直接锚在对应高度。"
+          },
+          "writing": {
+            "author": "codex",
+            "generatedAt": "2026-12-13T15:05:58.139Z",
+            "inputHash": "1f9acb01214ab45d63aed95145bfd88ff90dce7edf40deb1a7ad9b1957ed781d",
+            "referenceSources": [
+              "https://www.loc.gov/pictures/item/nc0432.sheet.00002a/",
+              "https://www.loc.gov/pictures/item/nc0432.sheet.00002a/?fo=json",
+              "https://guides.loc.gov/p-and-p-rights-and-restrictions/rights#114_habs.html"
+            ]
+          },
+          "addedAt": "2026-12-13T15:05:58.139Z"
+        },
+        {
+          "id": "cma-hopper-lighthouse-village-1930-851",
+          "title": "灯塔村（伊丽莎白角）",
+          "titleOriginal": "Lighthouse Village (also known as Cape Elizabeth)",
+          "creator": "爱德华·霍珀",
+          "year": "1929年",
+          "category": "art",
+          "methods": [
+            "明暗切面",
+            "前景遮挡"
+          ],
+          "topics": [
+            "灯塔",
+            "聚落关系"
+          ],
+          "sourceUrl": "https://www.clevelandart.org/art/1930.851",
+          "locations": {
+            "collection": {
+              "id": "cleveland-museum-of-art",
+              "name": "克利夫兰艺术博物馆",
+              "region": "美国俄亥俄州克利夫兰",
+              "note": "馆藏编号 1930.851。",
+              "mapQuery": "Cleveland Museum of Art, 11150 East Boulevard, Cleveland, Ohio, USA",
+              "sourceUrl": "https://www.clevelandart.org/art/1930.851",
+              "checkedAt": "2026-12-13",
+              "verification": "source"
+            },
+            "depicted": [
+              {
+                "id": "cape-elizabeth-light",
+                "name": "伊丽莎白角灯塔及周边房舍",
+                "region": "美国缅因州伊丽莎白角",
+                "note": "馆方说明及画幅右下角“Cape Elizabeth”题字均指向缅因州伊丽莎白角灯塔与看守人、海岸警卫队家属房舍群。",
+                "mapQuery": "Cape Elizabeth Light, Cape Elizabeth, Maine, USA",
+                "sourceUrl": "https://www.clevelandart.org/art/1930.851",
+                "checkedAt": "2026-12-13",
+                "verification": "source"
+              }
+            ]
+          },
+          "imageKey": "cma-hopper-lighthouse-village-1930-851.jpg",
+          "width": 3400,
+          "height": 2198,
+          "rights": {
+            "label": "公有领域图像 · CC0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "credit": "Edward Hopper, Lighthouse Village (also known as Cape Elizabeth), 1929. The Cleveland Museum of Art, Hinman B. Hurlbut Collection (1930.851).",
+            "usage": "按馆方开放获取CC0条款展示官方原图并保留署名。"
+          },
+          "observation": "前景一片枯黄草地之后，白、淡黄、浅粉三座人字顶木屋自左向右排开，右侧屋前立着一根灰色木电杆，强烈侧光把每座房屋的右立面压进深蓝灰阴影；后方青绿坡地上，白色的伊丽莎白角灯塔紧邻看守人房舍挺立在淡云天空下，右下角签有“Edward Hopper / Cape Elizabeth”。",
+          "evidence": "克利夫兰艺术博物馆编目确认本作由爱德华·霍珀于1929年在缅因州伊丽莎白角作画，介质为纸本水彩、铅笔与刮擦技法，馆藏编号1930.851。馆方开放获取接口及作品页将其标为Public Domain / CC0，可自由复制与传播。已核对馆方页面并实际查看3400×2198官方原图，未见水印、色卡或裁切异常。",
+          "analysis": {
+            "structure": "画面没有直拍海浪与灯塔，而是用三座斜排的海岸警卫队住宅做前景台阶，靠不同浅色墙面与一致向右倾倒的阴影把视线引到坡顶白塔。",
+            "borrow": "表现一座地标时，先交代环绕它的日常附属建筑和地形起伏，反而能衬出主塔的位置层级与孤立感。",
+            "application": "做场地叙事或海岸聚落专题时，可用前景生活区与后景基础设施的体量对照，交代空间分工而非只给地标特写。"
+          },
+          "writing": {
+            "author": "codex",
+            "generatedAt": "2026-12-13T15:05:58.139Z",
+            "inputHash": "aa834187d6aee6ce0878b9ed22e8283bf07002b72d9b554c757229f3f4221dc1",
+            "referenceSources": [
+              "https://www.clevelandart.org/art/1930.851",
+              "https://openaccess-api.clevelandart.org/api/artworks/1930.851",
+              "https://creativecommons.org/publicdomain/zero/1.0/"
+            ]
+          },
+          "addedAt": "2026-12-13T15:05:58.139Z"
+        },
+        {
+          "id": "loc-dunkirk-lighthouse-photochrom-8097",
+          "title": "敦刻尔克灯塔",
+          "titleOriginal": "[The lighthouse, Dunkirk, France]",
+          "creator": "制作者未知（Photoglob Zürich 彩色光刻印本，编号 8097）",
+          "year": "约1890—1900年",
+          "category": "graphic",
+          "methods": [
+            "水平垂直对比",
+            "彩色光刻"
+          ],
+          "topics": [
+            "灯塔",
+            "港口防波堤"
+          ],
+          "sourceUrl": "https://www.loc.gov/pictures/item/2001698121/",
+          "locations": {
+            "collection": {
+              "id": "library-of-congress-prints-photographs",
+              "name": "美国国会图书馆版画与摄影部",
+              "region": "美国华盛顿哥伦比亚特区",
+              "note": "彩色光刻版画（Photochrom）印本，馆藏编号 LOT 13418, no. 125，印本编号 8097。",
+              "mapQuery": "Library of Congress Prints and Photographs Division, Washington, DC, USA",
+              "isImpression": true,
+              "sourceUrl": "https://www.loc.gov/pictures/item/2001698121/",
+              "checkedAt": "2026-12-13",
+              "verification": "source"
+            },
+            "depicted": [
+              {
+                "id": "dunkirk-risban-lighthouse",
+                "name": "敦刻尔克灯塔（里斯班灯塔）",
+                "region": "法国北部省敦刻尔克",
+                "note": "画面左下印字“DUNKERQUE LE PHARE”及敦刻尔克海事与港口博物馆资料确认此为1842年建于里斯班堡旧址上的敦刻尔克灯塔与防波堤。",
+                "mapQuery": "Phare de Dunkerque, Dunkirk, France",
+                "sourceUrl": "https://www.museemaritimeportuaire.com/en/discover/risban-lighthouse/",
+                "checkedAt": "2026-12-13",
+                "verification": "source"
+              }
+            ]
+          },
+          "imageKey": "loc-dunkirk-lighthouse-photochrom-8097.jpg",
+          "width": 3440,
+          "height": 2592,
+          "rights": {
+            "label": "无已知复制限制 · LOC Photochrom",
+            "url": "https://www.loc.gov/pictures/item/2001698121/?fo=json",
+            "credit": "Maker not identified, [The lighthouse, Dunkirk, France], between ca. 1890 and ca. 1900, photochrom print no. 8097. Library of Congress, Prints and Photographs Division, Photochrom Print Collection, LOT 13418, no. 125; LC-DIG-ppmsc-05031.",
+            "usage": "下载馆方最高分辨率母版TIFF，按原始像素3440×2592转为JPEG（quality 96、4:4:4），未裁切或改色，保留印本黑边与编号文字。权利依据为馆藏页“No known restrictions on reproduction.”。"
+          },
+          "observation": "一条平直的灰白石砌防波堤从左向右斜伸入青绿色港湾水面，堤脚留下清晰潮汐水痕；防波堤后方，细长圆筒形的砖砌灯塔从方形基座建筑正中直指蓝白晴空，左侧有绿色草坡，右侧远处隐约可见港湾入口与信号杆，左下角印有“8097. P. Z. - DUNKERQUE LE PHARE”。",
+          "evidence": "美国国会图书馆彩色光刻版画收藏（LOT 13418, no. 125）编目确认本印本编号8097，制于约1890—1900年，标注无已知复制限制。敦刻尔克海事与港口博物馆资料确认此塔为1842年建于里斯班堡旧址上的敦刻尔克灯塔（里斯班灯塔）。由馆方最高分辨率母版TIFF原尺寸转为3440×2592 JPEG并实际查验，未见水印或馆方色卡。",
+          "analysis": {
+            "structure": "石砌防波堤像一把横尺切开水面与天空，灯塔垂直立在偏左黄金位置，堤身底部暗色潮线又悄悄标出了每日水位涨落的刻度。",
+            "borrow": "用大面积低饱和度的平面色块（水、天）衬托一条横线与一根竖线，即便画面元素很少也能迅速建立方向感与距离感。",
+            "application": "做港口、堤岸或海岸线导视封面时，把水平边界线压低并让垂直航标穿过地平线，能一眼交代陆海交界。"
+          },
+          "writing": {
+            "author": "codex",
+            "generatedAt": "2026-12-13T15:05:58.139Z",
+            "inputHash": "1f9a330c54716bc1eb254829ae00b176f57998750ec2ea329c490a3ff112f6a0",
+            "referenceSources": [
+              "https://www.loc.gov/pictures/item/2001698121/",
+              "https://www.loc.gov/pictures/item/2001698121/?fo=json",
+              "https://www.museemaritimeportuaire.com/en/discover/risban-lighthouse/"
+            ]
+          },
+          "addedAt": "2026-12-13T15:05:58.139Z"
+        }
+      ]
+    },
+    {
+      "id": "queue-balloon-elevation",
+      "notBefore": "2026-12-16",
+      "title": "升空之后看大地",
+      "approvedBy": "codex",
+      "approvedAt": "2026-12-13T15:05:58.139Z",
+      "featuredIds": [
+        "loc-prevost-tuileries-balloon-1783",
+        "met-black-boston-balloon-283189",
+        "met-oberkampf-balloon-linen-221958"
+      ],
+      "artworks": [
+        {
+          "id": "loc-prevost-tuileries-balloon-1783",
+          "title": "杜乐丽花园氢气球升空与航迹图",
+          "titleOriginal": "Seconds voyageurs aëriens, ou expérience de MM. Charles et Robert faite a Paris dans le parterre du Jardin royal des Thuilleries le I. decembre 1783. Vue prise du Pont Royal",
+          "creator": "伯努瓦-路易·普雷沃（蚀刻）",
+          "year": "1783年",
+          "category": "time-space",
+          "methods": [
+            "实景与附图并置",
+            "事件编年"
+          ],
+          "topics": [
+            "气球升空",
+            "航迹地图"
+          ],
+          "sourceUrl": "https://www.loc.gov/pictures/item/2002721980/",
+          "locations": {
+            "collection": {
+              "id": "library-of-congress-prints-photographs",
+              "name": "美国国会图书馆版画与摄影部",
+              "region": "美国华盛顿哥伦比亚特区",
+              "note": "蒂桑迪耶收藏（Tissandier Collection），馆藏编号 LOT 13403, no. 2。",
+              "mapQuery": "Library of Congress Prints and Photographs Division, Washington, DC, USA",
+              "isImpression": true,
+              "sourceUrl": "https://www.loc.gov/pictures/item/2002721980/",
+              "checkedAt": "2026-12-13",
+              "verification": "source"
+            },
+            "depicted": [
+              {
+                "id": "jardin-des-tuileries-paris",
+                "name": "杜乐丽花园与皇家桥",
+                "region": "法国巴黎",
+                "note": "主画题名标明“从皇家桥望去”，记录1783年12月1日雅克·夏尔与玛丽-诺埃尔·罗贝尔在巴黎杜乐丽花园升空。",
+                "mapQuery": "Jardin des Tuileries, Paris, France",
+                "sourceUrl": "https://www.loc.gov/pictures/item/2002721980/",
+                "checkedAt": "2026-12-13",
+                "verification": "source"
+              },
+              {
+                "id": "paris-to-nesle-balloon-corridor",
+                "name": "巴黎至内勒气球航迹区域（附图范围）",
+                "region": "法国法兰西岛（巴黎西北塞纳河谷一带）",
+                "note": "底部圆图《气球航行图》标出巴黎、凡尔赛、圣但尼、戈内斯、阿让特伊、蓬图瓦兹、利勒阿当至内勒（Nesle）与图尔迪莱一带，属跨城镇历史航迹范围，不对应单一现代地点。",
+                "sourceUrl": "https://www.loc.gov/pictures/item/2002721980/",
+                "checkedAt": "2026-12-13",
+                "verification": "source"
+              }
+            ]
+          },
+          "imageKey": "loc-prevost-tuileries-balloon-1783.jpg",
+          "width": 5000,
+          "height": 4081,
+          "rights": {
+            "label": "无已知出版限制 · LOC Tissandier Collection",
+            "url": "https://www.loc.gov/pictures/item/2002721980/?fo=json",
+            "credit": "Benoît Louis Prévost, etcher, Seconds voyageurs aëriens, ou expérience de MM. Charles et Robert faite a Paris dans le parterre du Jardin royal des Thuilleries le I. decembre 1783, [1783]. Library of Congress, Prints and Photographs Division, Tissandier Collection, LOT 13403, no. 2; LC-DIG-ppmsca-02437.",
+            "usage": "下载馆方最高分辨率母版TIFF，按原始像素5000×4081转为JPEG（quality 95、4:4:4），未裁切或改色，保留纸边、地图与法文题注。权利依据为馆藏页“No known restrictions on publication.”。"
+          },
+          "observation": "上半幅从皇家桥高处俯望塞纳河岸与杜乐丽花园，密密麻麻的人群与马车沿堤岸和花坛围观，红黄条纹氢气球悬在左上天空；下半幅正中嵌入一张标有塞纳河弯曲河道与巴黎西北城镇的圆形《气球航行图》，左侧详记1783年12月1日航程时间与高度，右侧按一至五列出1783年五次主要气球升空年表并附十里格比例尺。",
+          "evidence": "美国国会图书馆蒂桑迪耶收藏（LOT 13403, no. 2）编目确认此1783年手工着色铜版蚀刻由伯努瓦-路易·普雷沃（Benoît Louis Prévost）刻版，画幅下缘署“Prevost Sculp.”与巴黎出版商Chereau地址，馆方标注无已知出版限制。由馆方最高分辨率母版TIFF原尺寸转为5000×4081 JPEG并实际查验，图面、地图注记与法文年表清晰，未见水印或色卡。",
+          "analysis": {
+            "structure": "一页版画同时承担三种叙事：上方给出现场视点与起飞瞬间，下方中央圆图把不可见的水平飘行轨迹落到塞纳河流域，左右两栏再补齐当日时序与1783年五次试飞编年。",
+            "borrow": "记录移动事件时，不要让单幅场景图孤立承载所有信息；把起止路线放进小幅俯视地图、把关键节点列成短表，信息密度会成倍提高。",
+            "application": "做历史考察或飞行／航行专题页时，可用“现场主图 + 路线圆图 + 编号年表”的三区版式，让读者同时看懂目击画面与地理跨度。"
+          },
+          "writing": {
+            "author": "codex",
+            "generatedAt": "2026-12-13T15:05:58.139Z",
+            "inputHash": "379139ecc0b161a9099c5fb8071129311fa5833062efde98942aea779722f470",
+            "referenceSources": [
+              "https://www.loc.gov/pictures/item/2002721980/",
+              "https://www.loc.gov/pictures/item/2002721980/?fo=json",
+              "https://www.loc.gov/item/2002721980/?fo=json"
+            ]
+          },
+          "addedAt": "2026-12-13T15:05:58.139Z"
+        },
+        {
+          "id": "met-black-boston-balloon-283189",
+          "title": "如鹰与野雁所见的波士顿",
+          "titleOriginal": "Boston, as the Eagle and the Wild Goose See It",
+          "creator": "詹姆斯·华莱士·布莱克",
+          "year": "1860年",
+          "category": "time-space",
+          "methods": [
+            "高空斜俯拍",
+            "街区肌理"
+          ],
+          "topics": [
+            "航拍摄影",
+            "城市空间"
+          ],
+          "sourceUrl": "https://www.metmuseum.org/art/collection/search/283189",
+          "locations": {
+            "collection": {
+              "id": "metropolitan-museum-of-art",
+              "name": "大都会艺术博物馆",
+              "region": "美国纽约州纽约市",
+              "note": "馆藏编号 2005.100.87（蛋白银盐相纸印相）。",
+              "mapQuery": "The Metropolitan Museum of Art, New York, USA",
+              "isImpression": true,
+              "sourceUrl": "https://www.metmuseum.org/art/collection/search/283189",
+              "checkedAt": "2026-12-13",
+              "verification": "source"
+            },
+            "depicted": [
+              {
+                "id": "downtown-boston",
+                "name": "波士顿市中心街区",
+                "region": "美国马萨诸塞州波士顿",
+                "note": "1860年10月13日乘系留热气球“空中女王号”高空拍摄；大都会艺术博物馆编目援引奥利弗·温德尔·霍姆斯记述，辨认出旧南聚会所、三一教堂、华盛顿街与牛奶街一带。",
+                "mapQuery": "Old South Meeting House, Boston, Massachusetts, USA",
+                "sourceUrl": "https://www.metmuseum.org/art/collection/search/283189",
+                "checkedAt": "2026-12-13",
+                "verification": "source"
+              }
+            ]
+          },
+          "imageKey": "met-black-boston-balloon-283189.jpg",
+          "width": 2845,
+          "height": 3354,
+          "rights": {
+            "label": "公有领域图像 · CC0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "credit": "James Wallace Black, Boston, as the Eagle and the Wild Goose See It, 1860. The Metropolitan Museum of Art, Gilman Collection, Purchase, Ann Tenenbaum and Thomas H. Lee Gift, 2005 (2005.100.87).",
+            "usage": "按馆方开放条款展示官方原图并保留署名与底衬手写题记。"
+          },
+          "observation": "斜俯视角下，成百上千栋带有烟囱与天窗的砖石屋顶密排成格网，街道在建筑之间切出细长缝隙，画面中左与右下可见尖顶教堂，上方远景显露港口码头、帆船桅杆与水面；不规则裁切的底衬下缘以墨水手写“Balloon View of Boston”，右下另以铅笔记明1860年10月13日及J. W. Black署名。",
+          "evidence": "大都会艺术博物馆编目（2005.100.87）确认本作由詹姆斯·华莱士·布莱克于1860年乘塞缪尔·金的热气球“空中女王号”拍摄，介质为玻璃底片蛋白银盐相纸印相，属美国最早留存的航拍影像之一；馆方援引1863年霍姆斯文章辨认出旧南聚会所、三一教堂、华盛顿街与牛奶街。馆方开放接口确认公有领域CC0，已实际查看2845×3354官方原图，未见水印或色卡。",
+          "analysis": {
+            "structure": "当镜头离开街道升高到屋顶之上，行人熟悉的立面几乎消失，城市突然显现为屋面坡度、天窗阵列与街道裂缝构成的实心拼图。",
+            "borrow": "斜俯视比正射航拍多保留了一层建筑侧面与高度差，既能让读者认出尖顶地标，又能直接读懂街区密度与港口边界。",
+            "application": "做城市历史演变展示时，可以把早期斜俯航拍与同期街道地图并排对照，标注仍存的地标建筑帮助读者建立空间锚点。"
+          },
+          "writing": {
+            "author": "codex",
+            "generatedAt": "2026-12-13T15:05:58.139Z",
+            "inputHash": "7b76b932ea823158a6248abae763991394d0ef092372279c78bd8eba2f8b583b",
+            "referenceSources": [
+              "https://www.metmuseum.org/art/collection/search/283189",
+              "https://collectionapi.metmuseum.org/public/collection/v1/objects/283189",
+              "https://creativecommons.org/publicdomain/zero/1.0/"
+            ]
+          },
+          "addedAt": "2026-12-13T15:05:58.139Z"
+        },
+        {
+          "id": "met-oberkampf-balloon-linen-221958",
+          "title": "气球升空纹样印花亚麻布",
+          "titleOriginal": "Pictorial print",
+          "creator": "奥伯坎普夫工坊",
+          "year": "1784—1785年",
+          "category": "graphic",
+          "methods": [
+            "单色铜版印花",
+            "叙事重复单元"
+          ],
+          "topics": [
+            "气球热潮",
+            "织物纹样"
+          ],
+          "sourceUrl": "https://www.metmuseum.org/art/collection/search/221958",
+          "locations": {
+            "collection": {
+              "id": "metropolitan-museum-of-art",
+              "name": "大都会艺术博物馆",
+              "region": "美国纽约州纽约市",
+              "note": "馆藏编号 26.265.55（法国茹伊昂若萨奥伯坎普夫工坊铜版印花亚麻布）。",
+              "mapQuery": "The Metropolitan Museum of Art, New York, USA",
+              "sourceUrl": "https://www.metmuseum.org/art/collection/search/221958",
+              "checkedAt": "2026-12-13",
+              "verification": "source"
+            }
+          },
+          "imageKey": "met-oberkampf-balloon-linen-221958.jpg",
+          "width": 1573,
+          "height": 2000,
+          "rights": {
+            "label": "公有领域图像 · CC0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "credit": "Oberkampf Manufactory, Pictorial print, 1784–85. The Metropolitan Museum of Art, Gift of William Sloane Coffin, 1926 (26.265.55).",
+            "usage": "按馆方开放条款展示官方原图并保留署名。"
+          },
+          "observation": "米白亚麻底布上以洋红单色铜版满幅印制重复纹样：中央上方一只覆网气球吊着船形吊篮载有两人升空，下方散布着树丛、风车、石亭与欢呼的农人，左下有马匹受惊扬蹄的骑手，右侧一名男子举起单筒望远镜仰望天空。",
+          "evidence": "大都会艺术博物馆编目（26.265.55）确认本作由法国茹伊昂若萨的奥伯坎普夫工坊于1784—1785年制作，材质为铜版印花亚麻布，尺寸162.6×144.8厘米。馆方记录未指认画中乡村场景对应的具体实景地点。馆方开放接口标注公有领域CC0，已实际查看1573×2000官方原图，未见水印或色卡。",
+          "analysis": {
+            "structure": "原本发生在具体日期的科技新闻，被拆解为“空中气球 + 地面仰望人群”的错落岛状插画，借单色排线和留白在布面上无缝循环。",
+            "borrow": "把时事或叙事元素转译成大面积底纹时，可以通过不同朝向的视线（望远镜、挥手、惊马）在留白里把分散的视觉岛悄悄连成一体。",
+            "application": "做专题封面、包装纸或展览衍生织物设计时，用单一高对比印色控制信息密度，既保留叙事细节又不会破坏整体平铺节奏。"
+          },
+          "writing": {
+            "author": "codex",
+            "generatedAt": "2026-12-13T15:05:58.139Z",
+            "inputHash": "2603a1e8a78579aecef70e390256dea3a49d152eb984053a1765b61b6c3c1f6f",
+            "referenceSources": [
+              "https://www.metmuseum.org/art/collection/search/221958",
+              "https://collectionapi.metmuseum.org/public/collection/v1/objects/221958",
+              "https://creativecommons.org/publicdomain/zero/1.0/"
+            ]
+          },
+          "addedAt": "2026-12-13T15:05:58.139Z"
+        }
+      ]
+    },
+    {
+      "id": "queue-rock-strata",
+      "notBefore": "2026-12-17",
+      "title": "岩层里的深时间",
+      "approvedBy": "codex",
+      "approvedAt": "2026-12-13T15:05:58.139Z",
+      "featuredIds": [
+        "nps-grand-canyon-stratigraphic-column-2021",
+        "cma-osullivan-iceberg-canyon-2002-46",
+        "saam-moran-upper-colorado-cliffs-1936-12-4"
+      ],
+      "artworks": [
+        {
+          "id": "nps-grand-canyon-stratigraphic-column-2021",
+          "title": "大峡谷地质地层柱状剖面图（2021年修订版）",
+          "titleOriginal": "2021 Revised NPS Geologic Stratigraphic Column of the Grand Canyon",
+          "creator": "美国国家公园管理局；K. Karlstrom、L. Crossey、A. Mathis、C. Bowman",
+          "year": "2021年",
+          "category": "time-space",
+          "methods": [
+            "地层剖面编码",
+            "分色图例"
+          ],
+          "topics": [
+            "地质年代",
+            "大峡谷"
+          ],
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021_Revised_NPS_Geologic_Stratigraphic_Column_of_the_Grand_Canyon.jpg",
+          "locations": {
+            "depicted": [
+              {
+                "id": "grand-canyon",
+                "name": "科罗拉多大峡谷地层剖面",
+                "region": "美国亚利桑那州",
+                "note": "美国国家公园管理局2021年报告图解，综合呈现大峡谷一带毗湿奴基底岩、大峡谷超群与古生代水平沉积岩三套地层及大不整合面。",
+                "mapQuery": "Grand Canyon National Park, Arizona, USA",
+                "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021_Revised_NPS_Geologic_Stratigraphic_Column_of_the_Grand_Canyon.jpg",
+                "checkedAt": "2026-12-13",
+                "verification": "source"
+              }
+            ]
+          },
+          "imageKey": "nps-grand-canyon-stratigraphic-column-2021.jpg",
+          "width": 1300,
+          "height": 867,
+          "rights": {
+            "label": "公有领域 · 美国联邦政府作品（17 U.S.C. § 105）",
+            "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "credit": "K. Karlstrom, L. Crossey, A. Mathis, and C. Bowman, 2021, Natural Resource Report NPS/GRCA/NRR—2021/2246, U.S. Department of the Interior, National Park Service (via Wikimedia Commons).",
+            "usage": "按美国联邦政府公有领域作品条款展示原图，保留完整图例、地层注记与原始版面。"
+          },
+          "observation": "剖面图以浅蓝、浅棕与浅灰三种色块区分三套地层：上方浅蓝色的古生代水平沉积岩层层叠成阶梯状峡壁并逐层标出凯巴布组、红壁灰岩与塔皮茨砂岩等名称，中段浅棕色的大峡谷超群向右下倾斜并被一道醒目红线截断，底层灰色的毗湿奴基底岩呈陡直变质褶皱，左侧科罗拉多河切入深谷。",
+          "evidence": "Wikimedia Commons文件页溯源至美国国家公园管理局2021年自然资源报告（NPS/GRCA/NRR—2021/2246，作者Karlstrom、Crossey、Mathis与Bowman，DOI 10.36967/nrr-2285173），明确标为美国联邦政府雇员职务作品，依美国版权法第105条属公有领域。本作系现代数字科学图解，无单一实体馆藏。已实际查看1300×867原图，注记清晰（原图“Suprise Canyon Fm.”拼写为原报告所有），未见水印。",
+          "analysis": {
+            "structure": "用三种低饱和色块把十几亿年的沉积史先归纳为三大岩套，再仅用一条亮红线强调“大角度不整合面”，让消失的时间断层在剖面中一眼跳出。",
+            "borrow": "画层叠时间或演化剖面时，先按宏观阶段做色彩分组，把唯一的高饱和警示色留给“断代／缺口”而非普通层级。",
+            "application": "做考古地层、系统架构演进或历史断层图解时，可以在保留局部纹理差异的同时，用一条高亮分界线标出结构突变节点。"
+          },
+          "writing": {
+            "author": "codex",
+            "generatedAt": "2026-12-13T15:05:58.139Z",
+            "inputHash": "91a1966c306d9b964cb808e234f371ba9a9f4bf8ccd5ff05f081263b83bdc4f3",
+            "referenceSources": [
+              "https://commons.wikimedia.org/wiki/File:2021_Revised_NPS_Geologic_Stratigraphic_Column_of_the_Grand_Canyon.jpg",
+              "https://doi.org/10.36967/nrr-2285173",
+              "https://creativecommons.org/publicdomain/mark/1.0/"
+            ]
+          },
+          "addedAt": "2026-12-13T15:05:58.139Z"
+        },
+        {
+          "id": "cma-osullivan-iceberg-canyon-2002-46",
+          "title": "冰山峡谷：科罗拉多河向上游望",
+          "titleOriginal": "Iceberg Canyon, Colorado River Looking Above",
+          "creator": "蒂莫西·H. 奥沙利文",
+          "year": "约1871年",
+          "category": "time-space",
+          "methods": [
+            "斜向岩层构图",
+            "人物尺度"
+          ],
+          "topics": [
+            "峡谷地貌",
+            "科考摄影"
+          ],
+          "sourceUrl": "https://www.clevelandart.org/art/2002.46",
+          "locations": {
+            "collection": {
+              "id": "cleveland-museum-of-art",
+              "name": "克利夫兰艺术博物馆",
+              "region": "美国俄亥俄州克利夫兰",
+              "note": "馆藏编号 2002.46（湿版火棉胶底片蛋白银盐印相）。",
+              "mapQuery": "Cleveland Museum of Art, 11150 East Boulevard, Cleveland, Ohio, USA",
+              "isImpression": true,
+              "sourceUrl": "https://www.clevelandart.org/art/2002.46",
+              "checkedAt": "2026-12-13",
+              "verification": "source"
+            },
+            "depicted": [
+              {
+                "id": "iceberg-canyon-colorado-river",
+                "name": "科罗拉多河冰山峡谷",
+                "region": "美国亚利桑那州与内华达州交界",
+                "note": "原印本衬纸题为“ICEBERG CAÑON, COLORADO RIVER, LOOKING ABOVE”，摄于1871年惠勒测绘考察；美国地质调查局（USGS OFR 03-320）记载冰山峡谷位于米德湖东段格雷格盆地东北侧，胡佛水坝蓄水后谷底已被水库局部淹没。",
+                "mapQuery": "Iceberg Canyon, Lake Mead, Arizona, USA",
+                "sourceUrl": "https://pubs.usgs.gov/of/2003/of03-320/htmldocs/morphology.htm",
+                "checkedAt": "2026-12-13",
+                "verification": "source"
+              }
+            ]
+          },
+          "imageKey": "cma-osullivan-iceberg-canyon-2002-46.jpg",
+          "width": 3400,
+          "height": 2734,
+          "rights": {
+            "label": "公有领域图像 · CC0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "credit": "Timothy H. O'Sullivan, Iceberg Canyon, Colorado River Looking Above, c. 1871. The Cleveland Museum of Art, John L. Severance Fund (2002.46).",
+            "usage": "按馆方开放获取CC0条款展示官方原图，保留原始衬纸与印制题名。"
+          },
+          "observation": "宽阔平静的河面沿峡谷底蜿蜒伸向远方浅白天空，左侧陡峭岩壁呈现出向河谷倾斜的密集层理与褶脊，右侧深色峭壁压出锐利暗影；正下方暗色乱石堆上，一名头戴帽子的男子独坐望向河谷，成为整幅岩壁尺度的参照。衬纸下方印有摄影者署名、编号No. 15及“ICEBERG CAÑON, COLORADO RIVER, LOOKING ABOVE”。",
+          "evidence": "克利夫兰艺术博物馆编目（2002.46）确认本作由蒂莫西·H. 奥沙利文于约1871年随惠勒西部测绘考察队在科罗拉多河冰山峡谷拍摄，介质为湿版火棉胶底片蛋白银盐印相，馆方标为Public Domain / CC0。美国地质调查局报告（USGS OFR 03-320）确认冰山峡谷地处今亚利桑那州与内华达州交界的米德湖东段。已实际查看3400×2734官方原图，未见水印或色卡。",
+          "analysis": {
+            "structure": "左右山坡切出一个不对称的V形谷口，左侧受光岩壁的倾斜节理一路把视线拽向河道尽头，前景剪影般的独坐人影让岩层的真实体量瞬间落了地。",
+            "borrow": "拍摄宏大地形或工程遗址时，把唯一的尺度参照物压在前景暗部剪影里，既不抢夺地貌细节，又能让观众立刻换算出山体高度。",
+            "application": "做水库蓄水前后的地貌变迁记录时，可把这类低机位河面历史照与现代等高线／水深图并置，直观呈现淹没高度。"
+          },
+          "writing": {
+            "author": "codex",
+            "generatedAt": "2026-12-13T15:05:58.139Z",
+            "inputHash": "a97c3812a4d059ee8b6b2d9da5ee016c69294038a7003f9a02a7bdd1209b082e",
+            "referenceSources": [
+              "https://www.clevelandart.org/art/2002.46",
+              "https://openaccess-api.clevelandart.org/api/artworks/2002.46",
+              "https://pubs.usgs.gov/of/2003/of03-320/htmldocs/morphology.htm",
+              "https://creativecommons.org/publicdomain/zero/1.0/"
+            ]
+          },
+          "addedAt": "2026-12-13T15:05:58.139Z"
+        },
+        {
+          "id": "saam-moran-upper-colorado-cliffs-1936-12-4",
+          "title": "怀俄明领地上科罗拉多河悬崖",
+          "titleOriginal": "Cliffs of the Upper Colorado River, Wyoming Territory",
+          "creator": "托马斯·莫兰",
+          "year": "1882年",
+          "category": "art",
+          "methods": [
+            "戏剧聚光",
+            "岩色分层"
+          ],
+          "topics": [
+            "砂岩峭壁",
+            "西部风景"
+          ],
+          "sourceUrl": "https://americanart.si.edu/artwork/cliffs-upper-colorado-river-wyoming-territory-17816",
+          "locations": {
+            "collection": {
+              "id": "smithsonian-american-art-museum",
+              "name": "史密森尼美国艺术博物馆",
+              "region": "美国华盛顿哥伦比亚特区",
+              "note": "馆藏编号 1936.12.4。",
+              "mapQuery": "Smithsonian American Art Museum, Washington, DC, USA",
+              "sourceUrl": "https://americanart.si.edu/artwork/cliffs-upper-colorado-river-wyoming-territory-17816",
+              "checkedAt": "2026-12-13",
+              "verification": "source"
+            },
+            "depicted": [
+              {
+                "id": "green-river-cliffs-wyoming",
+                "name": "格林河（上科罗拉多河）砂岩峭壁",
+                "region": "美国怀俄明州格林河市一带",
+                "note": "史密森尼美国艺术博物馆展签指出画中砂岩悬崖取材自当时怀俄明领地的格林河（又称上科罗拉多河）河谷，但画家隐去了1882年已建成的铁路市镇并改绘为荒野骑手景象。",
+                "mapQuery": "Green River, Wyoming, USA",
+                "sourceUrl": "https://americanart.si.edu/artwork/cliffs-upper-colorado-river-wyoming-territory-17816",
+                "checkedAt": "2026-12-13",
+                "verification": "source"
+              }
+            ]
+          },
+          "imageKey": "saam-moran-upper-colorado-cliffs-1936-12-4.jpg",
+          "width": 2999,
+          "height": 2018,
+          "rights": {
+            "label": "公有领域图像 · CC0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "credit": "Thomas Moran, Cliffs of the Upper Colorado River, Wyoming Territory, 1882. Smithsonian American Art Museum, Bequest of Henry Ward Ranger through the National Academy of Design (1936.12.4).",
+            "usage": "按史密森尼开放获取CC0条款展示官方原图并保留署名。"
+          },
+          "observation": "暗沉的雷雨云幕与斜织雨帘笼罩天空，一束强烈日光正巧打在河对岸几座拔地而起的方柱形砂岩峭壁上，照亮下部淡黄灰与上部铁锈红的水平岩层分界；前景亮坡上四名骑手背身望向青蓝河水，左岸绿地远处散落着几顶白色锥形帐篷，右下角签有“T. MORAN 1882”。",
+          "evidence": "史密森尼美国艺术博物馆编目（1936.12.4）确认本作由托马斯·莫兰于1882年以布面油画创作，展签注明画中砂岩悬崖取材自怀俄明领地的格林河（亦称上科罗拉多河）河谷，并指出画家刻意略去1882年已建成的铁路市镇。馆方网页标明“Free to use”（史密森尼开放获取CC0）。已实际查看2999×2018官方原图，未见水印、画框或色卡。",
+          "analysis": {
+            "structure": "乌云压暗了四周空气，却把一束斜阳单单投在悬崖中段，让不同矿物质形成的淡黄与铁红岩层像舞台布景一样从暗景里浮出来。",
+            "borrow": "想在复杂自然景观中突出层次结构，可以降低背景与前景的明度反差，把最高亮度和最高纯度集中留给要强调的岩层界面。",
+            "application": "做历史风景与实景地貌的对比解读时，既可以借画作的光色分层认识地质轮廓，也要注明画家在人文细节上的删改与重构。"
+          },
+          "writing": {
+            "author": "codex",
+            "generatedAt": "2026-12-13T15:05:58.139Z",
+            "inputHash": "fd6d9c23982cee5233f9156bb3b0aadb84ea452ea3705ea13f2108ba0d7923b3",
+            "referenceSources": [
+              "https://americanart.si.edu/artwork/cliffs-upper-colorado-river-wyoming-territory-17816",
+              "https://www.si.edu/openaccess",
+              "https://creativecommons.org/publicdomain/zero/1.0/"
+            ]
+          },
+          "addedAt": "2026-12-13T15:05:58.139Z"
+        }
+      ]
     }
   ]
 }
