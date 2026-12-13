@@ -1,6 +1,214 @@
 {
   "artworks": [
     {
+      "id": "met-niuzhong-1997-442-8",
+      "title": "东周青铜钮钟",
+      "titleOriginal": "Bell (niuzhong)",
+      "creator": "未知",
+      "year": "公元前5世纪",
+      "category": "art",
+      "methods": [
+        "器形观察",
+        "纹样分区"
+      ],
+      "topics": [
+        "声音",
+        "青铜器"
+      ],
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/39762",
+      "locations": {
+        "collection": {
+          "name": "大都会艺术博物馆",
+          "id": "metropolitan-museum-of-art",
+          "region": "美国纽约州纽约市",
+          "note": "馆藏编号 1997.442.8。",
+          "mapQuery": "The Metropolitan Museum of Art, New York, USA",
+          "sourceUrl": "https://www.metmuseum.org/art/collection/search/39762",
+          "checkedAt": "2026-12-11",
+          "verification": "source"
+        }
+      },
+      "imageKey": "met-niuzhong-1997-442-8.jpg",
+      "width": 3001,
+      "height": 4000,
+      "rights": {
+        "label": "公有领域图像 · CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "Bell (niuzhong), China, Eastern Zhou dynasty, 5th century BCE. The Metropolitan Museum of Art, Gift of Enid A. Haupt, 1997 (1997.442.8).",
+        "usage": "按馆方开放条款展示官方原图并保留署名。"
+      },
+      "observation": "拱状钮立在钟顶，钟身正面被一条竖带分为两半，两边各有三排凸起的乳钉。下缘中间微微上弯。",
+      "evidence": "馆方将此件编目为东周、公元前5世纪的青铜钮钟，未列制作者。图片是单件实物的器物照，纹饰未提供可定位的场景。已核对开放许可并实际查看官方原图，未见水印、色卡或尺标。",
+      "analysis": {
+        "structure": "顶部的钮、正面的凸点和下方成片的纹样各占一个区域，表面再密也能逐段读清。",
+        "borrow": "画器物图解时，可以先顺着实际的形体分界划分阅读区域，再给不同部位标注。",
+        "application": "制作钟类藏品的对照图时，统一呈现悬挂处、钟身和钟口，把声音资料附在有测量记录的器物下面。"
+      },
+      "writing": {
+        "author": "codex",
+        "generatedAt": "2026-12-11T05:09:26.476Z",
+        "inputHash": "e2592ca22cf23f5d42751533d27365c25eec609d6a6d865bac4472e7e90d2248",
+        "referenceSources": [
+          "https://www.metmuseum.org/art/collection/search/39762",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/39762",
+          "https://www.metmuseum.org/hubs/open-access",
+          "https://creativecommons.org/publicdomain/zero/1.0/"
+        ]
+      },
+      "addedAt": "2026-12-13T14:31:11.131Z"
+    },
+    {
+      "id": "met-hiroshige-miidera-49931",
+      "title": "近江八景：三井晚钟",
+      "titleOriginal": "Evening Bell at Miidera Temple, from the series Eight Views of Ōmi (Ōmi hakkei)",
+      "creator": "歌川广重",
+      "year": "约1834—1835年",
+      "category": "graphic",
+      "methods": [
+        "题记",
+        "留白"
+      ],
+      "topics": [
+        "声音",
+        "湖岸"
+      ],
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/49931",
+      "locations": {
+        "collection": {
+          "name": "大都会艺术博物馆",
+          "id": "metropolitan-museum-of-art",
+          "region": "美国纽约州纽约市",
+          "note": "馆藏编号 JP1192。",
+          "mapQuery": "The Metropolitan Museum of Art, New York, USA",
+          "isImpression": true,
+          "sourceUrl": "https://www.metmuseum.org/art/collection/search/49931",
+          "checkedAt": "2026-12-11",
+          "verification": "source"
+        },
+        "depicted": [
+          {
+            "id": "miidera",
+            "name": "三井寺（园城寺）",
+            "region": "日本滋贺县大津市",
+            "sourceUrl": "https://www.metmuseum.org/art/collection/search/49931",
+            "checkedAt": "2026-12-11",
+            "verification": "source",
+            "note": "馆方题名对应近江八景的三井晚钟。画面中的屋顶未逐栋辨认。",
+            "mapQuery": "Mii-dera Temple, Otsu, Shiga, Japan"
+          },
+          {
+            "id": "lake-biwa",
+            "name": "琵琶湖",
+            "region": "日本滋贺县",
+            "sourceUrl": "https://otsu.or.jp/en/thingstodo/spot75/",
+            "checkedAt": "2026-12-11",
+            "verification": "source",
+            "note": "三井寺所在的近江西南湖岸为这幅湖景的地理背景，版画里的远山和帆船位置未作精确定位。",
+            "mapQuery": "Lake Biwa, Shiga, Japan"
+          }
+        ]
+      },
+      "imageKey": "met-hiroshige-miidera-49931.jpg",
+      "width": 3798,
+      "height": 2797,
+      "rights": {
+        "label": "公有领域图像 · CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "Utagawa Hiroshige, Evening Bell at Miidera Temple, from the series Eight Views of Ōmi, ca. 1834–35. The Metropolitan Museum of Art, Rogers Fund, 1919 (JP1192).",
+        "usage": "按馆方开放条款展示官方原图并保留署名。"
+      },
+      "observation": "湖上的几片白帆散在左侧，右侧山坡上的屋顶露出松林。画幅上方写有「三井晚鐘」，画面上看不见一口清楚可辨的钟。",
+      "evidence": "馆方对象页以三井寺晚钟为题，确认彩色木版画的署名、年代和印本编号。大津当地资料确认三井寺地址及其与近江八景、琵琶湖的关系。已核对开放许可并实际查看官方原图，未见水印、色卡或尺标。",
+      "analysis": {
+        "structure": "题记指明声音的来处，坡上的屋顶给出方向，留在左半幅的水面把寺院与远山拉开。",
+        "borrow": "用简短题记交代看不见的感官信息，画面可以保留对象所在的环境。",
+        "application": "做声音地图的封面时，可把声源写在相应的景物旁，再用单独的数据层记录实际听见声音的位置。"
+      },
+      "writing": {
+        "author": "codex",
+        "generatedAt": "2026-12-11T05:09:26.476Z",
+        "inputHash": "e052ce6d56813f7dbb49af0b328615600279f7d6d0853df4bee99606ff673886",
+        "referenceSources": [
+          "https://www.metmuseum.org/art/collection/search/49931",
+          "https://collectionapi.metmuseum.org/public/collection/v1/objects/49931",
+          "https://www.metmuseum.org/hubs/open-access",
+          "https://creativecommons.org/publicdomain/zero/1.0/",
+          "https://otsu.or.jp/en/thingstodo/spot75/"
+        ]
+      },
+      "addedAt": "2026-12-13T14:31:11.131Z"
+    },
+    {
+      "id": "loc-liberty-bell-2016804777",
+      "title": "独立厅楼梯间里的自由钟",
+      "titleOriginal": "Liberty Bell and stairway, Independence Hall, Philadelphia, Pa.",
+      "creator": "摄影者未知，底特律出版公司（出版及版权登记）",
+      "year": "约1905年（国会图书馆编目）",
+      "category": "time-space",
+      "methods": [
+        "框中框",
+        "明暗对照"
+      ],
+      "topics": [
+        "声音",
+        "展陈空间"
+      ],
+      "sourceUrl": "https://www.loc.gov/item/2016804777/",
+      "locations": {
+        "collection": {
+          "id": "library-of-congress-prints-photographs",
+          "name": "美国国会图书馆版画与照片部",
+          "region": "美国华盛顿哥伦比亚特区",
+          "sourceUrl": "https://www.loc.gov/item/2016804777/",
+          "checkedAt": "2026-12-11",
+          "verification": "source",
+          "note": "此图扫描自该部所藏的玻璃底片 LC-D4-18507。",
+          "mapQuery": "Library of Congress, Washington, DC, USA"
+        },
+        "depicted": [
+          {
+            "id": "independence-hall",
+            "name": "独立厅",
+            "region": "美国宾夕法尼亚州费城",
+            "sourceUrl": "https://www.loc.gov/item/2016804777/",
+            "checkedAt": "2026-12-11",
+            "verification": "source",
+            "note": "馆方题名指向自由钟曾陈列的独立厅楼梯间。此地点记录的是照片里的历史展陈。",
+            "mapQuery": "Independence Hall, Philadelphia, PA, USA"
+          }
+        ]
+      },
+      "imageKey": "loc-liberty-bell-2016804777.jpg",
+      "width": 10330,
+      "height": 8139,
+      "rights": {
+        "label": "无已知出版限制",
+        "url": "https://www.loc.gov/item/2016804777/?fo=json",
+        "credit": "Unknown photographer. Detroit Publishing Co., publisher and copyright claimant. Library of Congress, Prints and Photographs Division, LC-D4-18507, digital ID LC-DIG-det-4a12588.",
+        "usage": "展示馆方原底片扫描的全分辨率JPEG，保留原扫描边缘和题名。"
+      },
+      "observation": "自由钟悬在玻璃展柜里，裂缝从钟身向下延伸。展柜居中，左侧扶手和右上方的楼梯底面夹出一条视觉通道。",
+      "evidence": "美国国会图书馆对象记录将年代列为约1905年，底特律出版公司为出版方及版权登记方，原件为玻璃底片。馆方注明无已知出版限制。已查看馆方最高分辨率扫描及转换后的JPEG，保留原扫描边框和历史题名。国家公园管理局的展陈史记载钟在不同年份多次移动，拍摄日期沿用档案馆的约数。",
+      "analysis": {
+        "structure": "楼梯与展柜先在画面里交代人的动线，再让视线落到展柜内的钟。照片同时记录器物和它在房间里的位置。",
+        "borrow": "记录一场展览时，可以在拍特写之前拍一张带入口、楼梯或通道的全景，给观看位置留一个参照。",
+        "application": "给同一件器物整理历史展陈图时，把每张照片的拍摄地点与当前展出地址分开标注。"
+      },
+      "writing": {
+        "author": "codex",
+        "generatedAt": "2026-12-11T05:09:26.476Z",
+        "inputHash": "46de0e2edd21b812a637dd1c5da95817c9b5dbbdce5d8545a3da5165671e75b6",
+        "referenceSources": [
+          "https://www.loc.gov/item/2016804777/",
+          "https://www.loc.gov/item/2016804777/?fo=json",
+          "https://www.loc.gov/resource/det.4a12588/",
+          "https://www.loc.gov/pictures/item/93845504/",
+          "https://www.nps.gov/articles/000/independence-displayingthebell.htm"
+        ]
+      },
+      "addedAt": "2026-12-13T14:31:11.131Z"
+    },
+    {
       "id": "met-dahl-vesuvius-2019-167-1",
       "title": "维苏威火山喷发",
       "titleOriginal": "An Eruption of Vesuvius",
@@ -9078,6 +9286,19 @@
   ],
   "batches": [
     {
+      "id": "daily-2026-12-13",
+      "date": "2026-12-13",
+      "featuredIds": [
+        "met-niuzhong-1997-442-8",
+        "met-hiroshige-miidera-49931",
+        "loc-liberty-bell-2016804777"
+      ],
+      "status": "published",
+      "count": 3,
+      "createdAt": "2026-12-13T14:31:11.131Z",
+      "queueId": "queue-bells-and-spaces"
+    },
+    {
       "id": "daily-2026-12-12",
       "date": "2026-12-12",
       "featuredIds": [
@@ -9695,5 +9916,5 @@
       "createdAt": "2026-10-22T04:49:27.635Z"
     }
   ],
-  "latestSuccess": "2026-12-12T00:06:50.150Z"
+  "latestSuccess": "2026-12-13T14:31:11.131Z"
 }
