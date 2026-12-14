@@ -20,7 +20,7 @@ function scan(dir) {
   for (const name of readdirSync(dir)) {
     if (['node_modules','dist','.git','.image-cache'].includes(name)) continue;
     const path = new URL(name,dir), stat = statSync(path);
-    assert(!/^\.env/.test(name) && !['.openai','.wrangler','wrangler.jsonc'].includes(name), `Private configuration: ${name}`);
+    assert(!/^\.env/.test(name) && !['.openai','.wrangler'].includes(name), `Private configuration: ${name}`);
     if (stat.isDirectory()) { scan(new URL(name+'/',dir)); continue; }
     if (/\.(png|jpe?g)$/.test(name)) continue;
     const body = readFileSync(path,'utf8');

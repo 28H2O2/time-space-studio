@@ -1,6 +1,5 @@
 {
   "name": "time-space-studio",
-  "account_id": "cc068ca56f4bf57a562bac17418cb44c",
   // Keep workers.dev alongside any custom domains. If workers_dev is omitted
   // while routes are set, Wrangler defaults it to false and drops the workers.dev URL.
   "compatibility_date": "2026-12-04",
