@@ -12,15 +12,14 @@
 
 图像库规模和最新期刊以网站首页为准。每张图保留作者、年代、原始出处、使用说明和中文短拆解（另有英文版）。此仓库不包含个人生成图片、个人图像记录、个人笔记或旧站的服务端配置。
 
-### 部署到 Vercel
+### 部署到 Cloudflare Workers
 
-1. 在 Vercel 中选择 **Add New → Project**，导入 `28H2O2/time-space-studio`。
-2. Framework 选 **Vite**；Root Directory 留空或 `.`。
-3. Build Command：`npm run build`；Output Directory：`dist`；Node.js：**22.x**。
-4. 无需环境变量、数据库、对象存储或登录密钥。点击 Deploy。
-5. 用退出登录的浏览器检查生产域名。本站没有登录门槛；如果 Vercel 自己显示身份验证，请检查项目的 Deployment Protection 设置及正在访问的是否为生产域名。
+网站部署在 Cloudflare Workers 静态资源上，正式地址是 https://timespace.28h2o2.com/ 。配置见 `wrangler.jsonc`，缓存头见 `public/_headers`。
 
-仓库包含 `vercel.json`，通常无需修改默认配置。连接 GitHub 后，推送到 `main` 会触发新的生产构建。详见 [Vercel Git 集成](https://vercel.com/docs/git) 与 [Vite 部署说明](https://vite.dev/guide/static-deploy.html#vercel)。
+1. 推送到 `main` 时，GitHub Actions 工作流 `.github/workflows/deploy-cloudflare.yml` 运行 `npm run build`，再用 Wrangler 发布 `dist/`。
+2. 每日发布工作流用 `GITHUB_TOKEN` 提交，不会触发 `push` 工作流，所以它在推送后自己部署到 Cloudflare，再核验正式站。
+3. 无需环境变量、数据库或登录密钥。仓库 Secret `CLOUDFLARE_API_TOKEN` 和 `CLOUDFLARE_ACCOUNT_ID` 供部署使用。
+4. 也可以本地运行 `npm run build && npx wrangler deploy` 手动发布。
 
 ### 日常更新
 
@@ -76,15 +75,14 @@ The site comes in Chinese and English. Use the language button at the top right 
 
 The library size and the latest issue are shown on the home page. Every image keeps its creator, date, original source, usage note and a short reading (in Chinese, with an English version). This repository contains no personally generated images, personal image records, personal notes or server configuration from the old site.
 
-### Deploying to Vercel
+### Deploying to Cloudflare Workers
 
-1. In Vercel, choose **Add New → Project** and import `28H2O2/time-space-studio`.
-2. Set Framework to **Vite** and leave Root Directory empty or `.`.
-3. Build Command: `npm run build`. Output Directory: `dist`. Node.js: **22.x**.
-4. No environment variables, database, object storage or login secrets are needed. Click Deploy.
-5. Check the production domain in a signed-out browser. The site has no login. If Vercel itself asks for authentication, check the project's Deployment Protection settings and make sure you are visiting the production domain.
+The site runs on Cloudflare Workers static assets at https://timespace.28h2o2.com/ . See `wrangler.jsonc` for the configuration and `public/_headers` for cache headers.
 
-The repository includes `vercel.json`, so the default settings usually need no change. Once GitHub is connected, a push to `main` triggers a new production build. See [Vercel Git integration](https://vercel.com/docs/git) and the [Vite deployment guide](https://vite.dev/guide/static-deploy.html#vercel).
+1. On a push to `main`, the GitHub Actions workflow `.github/workflows/deploy-cloudflare.yml` runs `npm run build` and publishes `dist/` with Wrangler.
+2. The daily publishing workflow commits with `GITHUB_TOKEN`, which does not trigger `push` workflows, so it deploys to Cloudflare itself after pushing and then verifies the live site.
+3. No environment variables, database or login secrets are needed. The repository secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` are used for deployment.
+4. You can also publish manually with `npm run build && npx wrangler deploy`.
 
 ### Updating content
 

@@ -11,3 +11,4 @@ backups/
 time-space-notes-*
 public/media/personal-*
 content/personal*
+.wrangler/

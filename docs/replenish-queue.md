@@ -14,7 +14,7 @@
 1. 定时任务使用 Paseo 的 worktree 隔离：每次运行都在一个全新的 worktree 中开始，结束后由 Paseo 归档丢弃，所以不会积累上一次遗留的状态。只在当前 worktree 里工作，不要进入或修改主工作目录 `E:\AISec\time-space-studio`。
 2. 新 worktree 的起点可能落后于远端，先执行 `git fetch origin` 和 `git checkout -B replenish origin/main`，再执行 `npm ci`（新 worktree 没有 `node_modules`）。这个分支是一次性的，推送时用 `git push origin HEAD:main`，不要推 `replenish` 分支。
 3. 用 `gh run list --workflow daily-publish.yml --limit 3` 确认没有 `queued` 或 `in_progress` 的发布运行。有就稍等（每次不超过 60 秒，总计不超过 10 分钟），仍未结束则停止汇报。
-4. 读取 `https://time-space-studio.vercel.app/publication.json` 和本地 `content/library.json`，了解近期各期的主题、媒介、作者、年代，避免重复。
+4. 读取 `https://timespace.28h2o2.com/publication.json` 和本地 `content/library.json`，了解近期各期的主题、媒介、作者、年代，避免重复。
 
 ## 每一期要做的事
 

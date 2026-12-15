@@ -67,15 +67,14 @@ jobs:
           git commit -m "content: publish ${{ steps.prepare.outputs.batch_id }}"
           # A concurrent main update must fail this push; the next run checks out main again.
           git push origin HEAD:main
-      - name: Optional explicit Vercel deployment
+      - name: Deploy to Cloudflare Workers
         if: env.MODE == 'publish'
-        env:
-          DEPLOY_HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK }}
-        shell: bash
-        run: |
-          if [ -n "$DEPLOY_HOOK" ]; then
-            curl --fail --silent --show-error --request POST "$DEPLOY_HOOK" > /dev/null
-          fi
+        uses: cloudflare/wrangler-action@v4
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          wranglerVersion: "4.171.0"
+          command: deploy
       - name: Verify production content and images
         if: env.MODE == 'publish'
         run: node scripts/verify-publication.mjs

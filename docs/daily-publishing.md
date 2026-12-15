@@ -55,11 +55,11 @@
 
 工作流会先校验原始库和队列，准备一期开刊，再次检查并构建；只有这些步骤全部成功后，才暂存内容库、队列及相关图片，使用 `GITHUB_TOKEN` 提交并推送 `main`。不强制推送；遇到其他提交导致推送冲突时，本次失败，下一次重新读取 `main`。
 
-GitHub 自带令牌推送不会再次触发普通 `push` 工作流，因此本工作流自行执行完整检查。Vercel 使用仓库已连接的 Git 集成部署。可选的仓库 Secret `VERCEL_DEPLOY_HOOK` 支持显式触发部署；未配置时不会调用 Hook，也不要求添加个人 GitHub 令牌。
+GitHub 自带令牌推送不会再次触发普通 `push` 工作流，因此本工作流自行执行完整检查。推送之后，本工作流用 Cloudflare Workers 部署构建结果（仓库 Secret `CLOUDFLARE_API_TOKEN` 和 `CLOUDFLARE_ACCOUNT_ID`），再核验正式站。
 
-构建额外生成 `dist/publication.json`，包含内容库 SHA-256、最新期刊和三张图片的 SHA-256。发布任务最多等待 10 分钟，对照正式站 `https://time-space-studio.vercel.app/publication.json` 和实际图片字节；仅有提交或部署 API 接受请求不足以通过核验。
+构建额外生成 `dist/publication.json`，包含内容库 SHA-256、最新期刊和三张图片的 SHA-256。发布任务最多等待 10 分钟，对照正式站 `https://timespace.28h2o2.com/publication.json` 和实际图片字节；仅有提交或部署 API 接受请求不足以通过核验。
 
-若推送成功但部署未完成，后续运行不会重复发刊，会继续核验相同内容。若 Vercel 构建失败，需要先查看 Vercel 日志、修复或重新部署；配置了 Deploy Hook 时，重试会重新请求部署。工作流失败与库存状态显示在 Actions 日志和运行摘要中。
+若推送成功但部署未完成，后续运行不会重复发刊，会继续核验相同内容。若 Cloudflare 部署失败，需要先查看 Actions 日志、修复后重新运行。工作流失败与库存状态显示在 Actions 日志和运行摘要中。
 
 停用方式：在 Paseo 中暂停上述定时任务；如需同时禁止手动发布，在 Actions 页面选择此工作流并点击 **Disable workflow**。重新启用后只处理当前日期的一期，不补发全部遗漏日期。
 
@@ -90,5 +90,3 @@ GitHub 自带令牌推送不会再次触发普通 `push` 工作流，因此本�
 ## 官方参考
 
 - [GITHUB_TOKEN 对后续工作流触发的影响](https://docs.github.com/en/actions/how-tos/write-workflows/choose-when-workflows-run/trigger-a-workflow)
-- [Vercel GitHub 集成](https://vercel.com/docs/git/vercel-for-github)
-- [可选 Vercel Deploy Hook](https://vercel.com/docs/deploy-hooks)

@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const SITE = 'https://time-space-studio.vercel.app';
+const SITE = 'https://timespace.28h2o2.com';
 const REPO = 'https://github.com/28H2O2/time-space-studio';
 const API = 'https://open.feishu.cn';
 

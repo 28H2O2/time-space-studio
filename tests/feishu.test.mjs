@@ -76,14 +76,14 @@ test('an overview card is followed by one card per work, in order', () => {
   const overview = JSON.stringify(cards[0]);
   for (const word of ['2026-11-04', '主题', '作品甲', '作品乙', '作品丙', '作者丙 · 2000']) assert(overview.includes(word), word);
   assert(!overview.includes('旧作'));
-  assert.deepEqual(urls(cards[0]), ['https://time-space-studio.vercel.app', 'https://github.com/28H2O2/time-space-studio']);
+  assert.deepEqual(urls(cards[0]), ['https://timespace.28h2o2.com', 'https://github.com/28H2O2/time-space-studio']);
 
   const second = JSON.stringify(cards[2]);
   for (const word of ['今日选图 2 / 3', '平面设计', '作品乙', '作者乙 · 1900', '看点', '作品乙的结构。', '作者乙 / 某馆藏']) assert(second.includes(word), word);
   assert(!second.includes('第二句'));
   for (const [index, id] of ['a', 'b', 'c'].entries()) {
     assert.deepEqual(urls(cards[index + 1]), [
-      `https://time-space-studio.vercel.app/?view=today&work=${id}`, `https://museum.example/${id}`, `https://museum.example/rights/${id}`,
+      `https://timespace.28h2o2.com/?view=today&work=${id}`, `https://museum.example/${id}`, `https://museum.example/rights/${id}`,
     ]);
   }
 });

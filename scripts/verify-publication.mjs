@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { sha256 } from './content-validation.mjs';
 const expected = JSON.parse(readFileSync(new URL('../dist/publication.json', import.meta.url)));
-const site = new URL(process.env.SITE_URL || 'https://time-space-studio.vercel.app');
+const site = new URL(process.env.SITE_URL || 'https://timespace.28h2o2.com');
 assert(site.protocol === 'https:', 'Production verification requires HTTPS');
 const timeout = Number(process.env.VERIFY_TIMEOUT_SECONDS || '600');
 assert(Number.isFinite(timeout) && timeout >= 0 && timeout <= 900, 'Invalid verification timeout');

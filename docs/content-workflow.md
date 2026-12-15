@@ -2,7 +2,7 @@
 
 ## 文件约定
 
-- `content/library.json`：`artworks` 是作品全集，`batches` 是往期选图（最新在前），`latestSuccess` 等于最新期的 `createdAt`。该时间表示内容入库时间，实际部署成功时间以 Vercel 为准。
+- `content/library.json`：`artworks` 是作品全集，`batches` 是往期选图（最新在前），`latestSuccess` 等于最新期的 `createdAt`。该时间表示内容入库时间，实际部署成功时间以 Cloudflare 正式站为准。
 - `public/media/`：只放 `artworks.imageKey` 引用的 JPG / PNG。单张小于 20 MB，长边不超过 16000 像素，总像素不超过 1.5 亿；记录里的 `width` / `height` 必须与文件的像素一致（含方向）。避免覆盖旧图；新图用新的稳定文件名。图像会进入公开仓库历史。首页、列表和缩放查看器不使用这些原图：`npm run build` 用 sharp 生成缩略图（长边最多 1280）和查看图（长边最多 2400），只写入构建产物，不提交进 Git。原图仍留在 `/media/{imageKey}`，供归档和发布校验。
 - `src/lib/contemporary-references.json`：只提供原站阅读入口的作品，不计入每日三张图。
 - `content/library.en.json`：英文版文字，以作品 ID 为键，只放需要翻译的字段：`title`、`creator`、`year`、`methods`、`topics`、`evidence`、`analysis`，以及含中文的 `rights` 字段（`label`、`credit`、`usage`）。缺少某个字段或整条记录时，英文界面回退到中文原文，所以新作品不翻译也不会出错；`npm run check` 会列出尚无英文的作品。`methods` 与 `topics` 的数量必须与中文记录一致，筛选才不会混用两种语言。每日自动发布只写入中文记录，英文需随后补充。
@@ -45,7 +45,7 @@
 
 7. `date` 使用 Asia/Taipei 日期；`createdAt` 使用实际 ISO 时间，并同步 `latestSuccess`。不因遗漏日期而集中补发。
 8. 执行 `npm run check && npm run build`，在本地检查三张图、详情来源和手机布局。检查 Git diff 仅含本期内容、图片和必要的专题变动。提交并推送到 `main`。
-9. 分别确认 GitHub Actions 和 Vercel 部署结果。构建失败时修复后提交；离线或权限不足时保留未提交文件并报告，不把准备完成称为已发布。
+9. 分别确认 GitHub Actions 和 Cloudflare 部署结果。构建失败时修复后提交；离线或权限不足时保留未提交文件并报告，不把准备完成称为已发布。
 
 ## 公开范围
 
