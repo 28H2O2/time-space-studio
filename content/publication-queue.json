@@ -45,10 +45,10 @@
                 "id": "cape-hatteras-lighthouse",
                 "name": "哈特拉斯角灯塔",
                 "region": "美国北卡罗来纳州巴克斯顿",
-                "note": "图纸标题与图签指向北卡罗来纳州戴尔县巴克斯顿哈特拉斯角国家海岸的哈特拉斯角灯塔，记录1989年整体迁移前的实测尺度。",
-                "mapQuery": "Cape Hatteras Lighthouse, Buxton, North Carolina, USA",
-                "sourceUrl": "https://www.loc.gov/pictures/item/nc0432.sheet.00002a/",
-                "checkedAt": "2026-12-13",
+                "note": "图纸记录了1989年灯塔在戴尔县巴克斯顿的实测尺寸。1999年，灯塔和附属建筑从海边向内陆迁移了约884米。地图查询指向哈特拉斯角国家海岸内的灯塔旧址。",
+                "mapQuery": "Historic Cape Hatteras Lighthouse Site, Buxton, North Carolina, USA",
+                "sourceUrl": "https://www.nps.gov/places/000/historic-cape-hatteras-lighthouse-site.htm",
+                "checkedAt": "2026-12-15",
                 "verification": "source"
               }
             ]
