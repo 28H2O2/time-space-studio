@@ -1275,6 +1275,255 @@
         }
       ],
       "approvedAt": "2026-12-15T02:38:34.466Z"
+    },
+    {
+      "id": "queue-rome-colosseum-views",
+      "notBefore": "2026-12-22",
+      "title": "罗马斗兽场内外",
+      "approvedBy": "codex",
+      "approvedAt": "2026-12-16T05:10:07.886Z",
+      "featuredIds": [
+        "met-goeree-colosseum-section-336156",
+        "met-remond-colosseum-palatine-438670",
+        "loc-underwood-colosseum-stereo-1904"
+      ],
+      "artworks": [
+        {
+          "id": "met-goeree-colosseum-section-336156",
+          "title": "罗马斗兽场复原剖面图",
+          "titleOriginal": "A Reconstruction of the Colosseum in Cross-Section",
+          "creator": "扬·胡雷（Jan Goeree）",
+          "year": "1704年以前",
+          "category": "time-space",
+          "methods": [
+            "剖面复原",
+            "墨线淡彩"
+          ],
+          "topics": [
+            "斗兽场",
+            "看台结构"
+          ],
+          "sourceUrl": "https://www.metmuseum.org/art/collection/search/336156",
+          "locations": {
+            "collection": {
+              "id": "metropolitan-museum-of-art",
+              "name": "大都会艺术博物馆",
+              "region": "美国纽约州纽约市",
+              "note": "黑、褐墨水笔绘，棕色淡彩，留有红粉笔痕迹和刻痕。馆藏编号 58.648.2(53)。",
+              "mapQuery": "The Metropolitan Museum of Art, New York, USA",
+              "sourceUrl": "https://www.metmuseum.org/art/collection/search/336156",
+              "checkedAt": "2026-12-16",
+              "verification": "source"
+            },
+            "depicted": [
+              {
+                "id": "colosseum-rome",
+                "name": "罗马斗兽场",
+                "region": "意大利罗马",
+                "note": "图中复原了弗拉维圆形剧场的看台和通道。地图指向遗址，图上的建筑形态属于历史复原。",
+                "mapQuery": "Colosseum, Rome, Italy",
+                "sourceUrl": "https://www.metmuseum.org/art/collection/search/336156",
+                "checkedAt": "2026-12-16",
+                "verification": "source"
+              }
+            ]
+          },
+          "imageKey": "met-goeree-colosseum-section-336156.jpg",
+          "width": 2935,
+          "height": 3040,
+          "rights": {
+            "label": "公有领域图像 · CC0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "credit": "Jan Goeree, A Reconstruction of the Colosseum in Cross-Section, before 1704. The Metropolitan Museum of Art, Gift of Helen and János Scholz, 1958, 58.648.2(53).",
+            "usage": "采用大都会艺术博物馆开放获取接口提供的原始 JPEG，保留全图及馆藏署名。"
+          },
+          "observation": "正中一列拱门从底层一直叠到方窗下方。两侧看台向场地倾斜，到了画面边缘，斜坡下露出一层层拱顶和几段楼梯。",
+          "evidence": "大都会艺术博物馆将这件作品著录为扬·胡雷在1704年以前所作的复原图。馆藏实物为墨笔淡彩画稿，纸面留有刻痕。",
+          "analysis": {
+            "structure": "沿着最上层座席向右看，视线越过一道矮墙，就能看见座席背后的楼梯。画家把看台从侧面切开，只在正中留下一列完整的外墙。",
+            "borrow": "剖开建筑时留一段外立面，让读者拿窗洞的高度去对照里面的楼层。",
+            "application": "画剧院选座图，可在座区旁加一小段剖面，把入口和它通往的那排座位标成同色。"
+          },
+          "writing": {
+            "author": "codex",
+            "referenceSources": [
+              "https://www.metmuseum.org/art/collection/search/336156",
+              "https://collectionapi.metmuseum.org/public/collection/v1/objects/336156",
+              "https://www.metmuseum.org/about-the-met/policies-and-documents/open-access",
+              "https://creativecommons.org/publicdomain/zero/1.0/",
+              "https://images.metmuseum.org/CRDImages/dp/original/DP800268.jpg",
+              "https://www.turismoroma.it/en/places/flavian-amphitheatre-colosseum"
+            ],
+            "generatedAt": "2026-12-16T05:10:07.886Z",
+            "inputHash": "977f14116f7c8cd398f4c4bef32e1694568c66ea8676616a892350f70a690a11"
+          },
+          "addedAt": "2026-12-16T05:10:07.886Z"
+        },
+        {
+          "id": "met-remond-colosseum-palatine-438670",
+          "title": "从帕拉蒂尼山望斗兽场和君士坦丁凯旋门",
+          "titleOriginal": "View of the Colosseum and the Arch of Constantine from the Palatine",
+          "creator": "夏尔·雷蒙",
+          "year": "约1822至1824年",
+          "category": "art",
+          "methods": [
+            "纸本油画",
+            "前景遮挡"
+          ],
+          "topics": [
+            "罗马遗迹",
+            "修缮"
+          ],
+          "sourceUrl": "https://www.metmuseum.org/art/collection/search/438670",
+          "locations": {
+            "collection": {
+              "id": "metropolitan-museum-of-art",
+              "name": "大都会艺术博物馆",
+              "region": "美国纽约州纽约市",
+              "note": "纸本油画，裱于画布上。馆藏编号 2003.42.48。",
+              "mapQuery": "The Metropolitan Museum of Art, New York, USA",
+              "sourceUrl": "https://www.metmuseum.org/art/collection/search/438670",
+              "checkedAt": "2026-12-16",
+              "verification": "source"
+            },
+            "depicted": [
+              {
+                "id": "colosseum-rome",
+                "name": "罗马斗兽场",
+                "region": "意大利罗马",
+                "note": "右边只画出斗兽场外墙的一段，墙边还搭着修缮用的脚手架。",
+                "mapQuery": "Colosseum, Rome, Italy",
+                "sourceUrl": "https://www.metmuseum.org/art/collection/search/438670",
+                "checkedAt": "2026-12-16",
+                "verification": "source"
+              },
+              {
+                "id": "arch-of-constantine-rome",
+                "name": "君士坦丁凯旋门",
+                "region": "意大利罗马",
+                "note": "馆方题名所指的凯旋门位于画面右下方，树丛遮住了门脚。",
+                "mapQuery": "Arch of Constantine, Rome, Italy",
+                "sourceUrl": "https://www.metmuseum.org/art/collection/search/438670",
+                "checkedAt": "2026-12-16",
+                "verification": "source"
+              },
+              {
+                "id": "palatine-hill-rome",
+                "name": "帕拉蒂尼山",
+                "region": "意大利罗马",
+                "note": "题名指明画家从山上远望。地图只标示山丘，具体写生位置未知。",
+                "mapQuery": "Palatine Hill, Rome, Italy",
+                "sourceUrl": "https://www.metmuseum.org/art/collection/search/438670",
+                "checkedAt": "2026-12-16",
+                "verification": "source"
+              }
+            ]
+          },
+          "imageKey": "met-remond-colosseum-palatine-438670.jpg",
+          "width": 1943,
+          "height": 1441,
+          "rights": {
+            "label": "公有领域图像 · CC0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "credit": "Charles Rémond, View of the Colosseum and the Arch of Constantine from the Palatine, ca. 1822–24. The Metropolitan Museum of Art, The Whitney Collection, Gift of Wheelock Whitney III, and Purchase, Gift of Mr. and Mrs. Charles S. McVeigh, by exchange, 2003, 2003.42.48.",
+            "usage": "采用大都会艺术博物馆开放获取接口提供的原始 JPEG，保留全图及馆藏署名。"
+          },
+          "observation": "画面下沿一片深褐，草丛下隐约能看见拱洞。右边一座方正的拱门挡住了后方的一排小拱门，墙头参差不齐，墙边竖着细细的架子。",
+          "evidence": "大都会艺术博物馆的题名指明画家从帕拉蒂尼山望向两座古迹。馆方说明，朱塞佩·瓦拉迪耶约在1822至1823年搭起脚手架，加固斗兽场外墙。",
+          "analysis": {
+            "structure": "斗兽场挤在画面最右边。沿着前景长草的残拱看过去，先碰到凯旋门的大拱洞，再往后才是斗兽场的一排小拱。三处相似的轮廓隔出了远近。",
+            "borrow": "远处的地标只露出一角也能辨认。让近景先出现一次相似的形状，读者就有了往远处看的线索。",
+            "application": "为步行导览画路口插图，保留转弯前挡住视线的门楼，在旁边露出下一站的一截屋顶，方便行人对照街景。"
+          },
+          "writing": {
+            "author": "codex",
+            "referenceSources": [
+              "https://www.metmuseum.org/art/collection/search/438670",
+              "https://collectionapi.metmuseum.org/public/collection/v1/objects/438670",
+              "https://www.metmuseum.org/about-the-met/policies-and-documents/open-access",
+              "https://creativecommons.org/publicdomain/zero/1.0/",
+              "https://images.metmuseum.org/CRDImages/ep/original/DP150998.jpg",
+              "https://www.turismoroma.it/en/places/flavian-amphitheatre-colosseum",
+              "https://turismoroma.it/en/places/arch-costantine",
+              "https://www.turismoroma.it/en/places/roman-forum-and-palatine"
+            ],
+            "generatedAt": "2026-12-16T05:10:07.886Z",
+            "inputHash": "c373b74682f7d809f1b7d12ec0ab8e941b6aa729d058c70fc027d861c7308064"
+          },
+          "addedAt": "2026-12-16T05:10:07.886Z"
+        },
+        {
+          "id": "loc-underwood-colosseum-stereo-1904",
+          "title": "罗马斗兽场内景：场地下方的隔间与弧形拱廊",
+          "titleOriginal": "Stupendous interior of the Colosseum - Dens beneath the arena and sweep of arcades - Rome, Italy",
+          "creator": "安德伍德与安德伍德公司（出版，摄影者未知）",
+          "year": "馆方著录1904年，卡纸标注版权年份1903年",
+          "category": "time-space",
+          "methods": [
+            "立体摄影",
+            "双幅并置"
+          ],
+          "topics": [
+            "斗兽场",
+            "视差"
+          ],
+          "sourceUrl": "https://www.loc.gov/item/97507300/",
+          "locations": {
+            "collection": {
+              "id": "library-of-congress-prints-photographs",
+              "name": "美国国会图书馆版画与摄影部",
+              "region": "美国华盛顿哥伦比亚特区",
+              "note": "立体照片卡第31号，馆藏控制号 97507300。图像 LC-DIG-stereo-1s28639 由整张原卡扫描。",
+              "mapQuery": "Library of Congress Prints and Photographs Division, Washington, DC, USA",
+              "isImpression": true,
+              "sourceUrl": "https://www.loc.gov/item/97507300/?fo=json",
+              "checkedAt": "2026-12-16",
+              "verification": "source"
+            },
+            "depicted": [
+              {
+                "id": "colosseum-rome",
+                "name": "罗马斗兽场",
+                "region": "意大利罗马",
+                "note": "题名指明拍摄的是斗兽场内部，近处为竞技场地面下方的隔间，远处为弧形拱廊。地图指向遗址，具体机位未知。",
+                "mapQuery": "Colosseum, Rome, Italy",
+                "sourceUrl": "https://www.loc.gov/item/97507300/?fo=json",
+                "checkedAt": "2026-12-16",
+                "verification": "source"
+              }
+            ]
+          },
+          "imageKey": "loc-underwood-colosseum-stereo-1904.jpg",
+          "width": 5893,
+          "height": 3092,
+          "rights": {
+            "label": "美国国会图书馆标注无已知出版限制",
+            "url": "https://www.loc.gov/pictures/item/97507300/?fo=json",
+            "credit": "Underwood & Underwood, Stupendous interior of the Colosseum - Dens beneath the arena and sweep of arcades - Rome, Italy, no. 31. New York, c1904 (catalogue), copyright 1903 on mount. Library of Congress, Prints and Photographs Division, LCCN 97507300, LC-DIG-stereo-1s28639.",
+            "usage": "采用馆方从原卡扫描的最高分辨率 TIFF，按原尺寸转为 JPEG（质量 96，4:4:4），保留双幅、卡纸和题字。馆方权利说明为“No known restrictions on publication.”。"
+          },
+          "observation": "棕灰色卡纸上并排印着两个上缘呈弧形的画面。左下角的栏杆折向画面下沿，后面是成排的矮墙和拱洞。左右两幅里，栏杆的转角与远墙上的洞口略有错位。",
+          "evidence": "美国国会图书馆把这张立体照片卡著录为安德伍德与安德伍德公司在纽约出版，年份记作 c1904。卡纸右下却印着 Copyright 1903，拍摄日期未知。馆方列出两种复制件，这里采用原卡全幅扫描。",
+          "analysis": {
+            "structure": "先在两幅里找同一扇远窗，再往下看栏杆的折角。远窗几乎在原位，折角却挪了一点。近景和远景错开的幅度不同，双眼分看这对照片时就能感到纵深。",
+            "borrow": "并排放两幅相似的画面，给读者一个容易认出的远处标记，再比较近物的位置。",
+            "application": "做视差演示时，从相邻的两个位置拍同一段走廊。让观众拖动滑块对齐尽头的窗，再看手边的扶手还差多远。"
+          },
+          "writing": {
+            "author": "codex",
+            "referenceSources": [
+              "https://www.loc.gov/item/97507300/",
+              "https://www.loc.gov/item/97507300/?fo=json",
+              "https://www.loc.gov/pictures/item/97507300/?fo=json",
+              "https://tile.loc.gov/storage-services/master/pnp/stereo/1s20000/1s28000/1s28600/1s28639u.tif",
+              "https://www.turismoroma.it/en/places/flavian-amphitheatre-colosseum"
+            ],
+            "generatedAt": "2026-12-16T05:10:07.886Z",
+            "inputHash": "8cd1c17f339353d5e2b686471914033572ec3a142f79aceabfd2742b94d904f8"
+          },
+          "addedAt": "2026-12-16T05:10:07.886Z"
+        }
+      ]
     }
   ]
 }
