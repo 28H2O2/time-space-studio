@@ -1,6 +1,211 @@
 {
   "artworks": [
     {
+      "id": "loc-hatteras-lighthouse-section-1989",
+      "title": "哈特拉斯角灯塔：东立面与纵剖面测绘图",
+      "titleOriginal": "1-2 East elevation and section - Cape Hatteras Lighthouse, Point of Cape Hatteras, access road from Route 12 (46379 Lighthouse Road), Buxton, Dare County, NC",
+      "creator": "朱迪思·E. 柯林斯（制图）；美国历史建筑普查（HABS）",
+      "year": "1989年",
+      "category": "time-space",
+      "methods": [
+        "立面剖面并置",
+        "标高刻度"
+      ],
+      "topics": [
+        "灯塔",
+        "垂直尺度"
+      ],
+      "sourceUrl": "https://www.loc.gov/pictures/item/nc0432.sheet.00002a/",
+      "locations": {
+        "collection": {
+          "id": "library-of-congress-prints-photographs",
+          "name": "美国国会图书馆版画与摄影部",
+          "region": "美国华盛顿哥伦比亚特区",
+          "note": "HABS NC,28-BUXT,1-（第2张，共13张），图签编号 Survey No. NC-357。",
+          "mapQuery": "Library of Congress Prints and Photographs Division, Washington, DC, USA",
+          "sourceUrl": "https://www.loc.gov/pictures/item/nc0432.sheet.00002a/",
+          "checkedAt": "2026-12-13",
+          "verification": "source"
+        },
+        "depicted": [
+          {
+            "id": "cape-hatteras-lighthouse",
+            "name": "哈特拉斯角灯塔",
+            "region": "美国北卡罗来纳州巴克斯顿",
+            "note": "图纸记录了1989年灯塔在戴尔县巴克斯顿的实测尺寸。1999年，灯塔和附属建筑从海边向内陆迁移了约884米。地图查询指向哈特拉斯角国家海岸内的灯塔旧址。",
+            "mapQuery": "Historic Cape Hatteras Lighthouse Site, Buxton, North Carolina, USA",
+            "sourceUrl": "https://www.nps.gov/places/000/historic-cape-hatteras-lighthouse-site.htm",
+            "checkedAt": "2026-12-15",
+            "verification": "source"
+          }
+        ]
+      },
+      "imageKey": "loc-hatteras-lighthouse-section-1989.png",
+      "width": 9632,
+      "height": 14424,
+      "rights": {
+        "label": "Public Domain · LOC / HABS 政府测绘图",
+        "url": "https://guides.loc.gov/p-and-p-rights-and-restrictions/rights#114_habs.html",
+        "credit": "Judith E. Collins, delineator, 1989. Historic American Buildings Survey, Library of Congress, Prints and Photographs Division, HABS NC,28-BUXT,1- (sheet 2 of 13).",
+        "usage": "下载馆方最高分辨率母版TIFF，保持9632×14424原始像素与黑白线图无损转为PNG，未裁切或改色。美国政府制作的HABS原始测绘图属公有领域。"
+      },
+      "observation": "左侧纵剖面沿中心轴切开塔身，显示盘旋而上的九层铁梯与逐层加厚的砖墙；中栏自下而上标注从地面、一层至九层、瞭望室阳台、灯室走廊、原光心平面到塔顶避雷针的精确英尺标高；右侧东立面绘出八角砖石基座、微倾的圆锥形塔身与淡淡的螺旋彩带分界线。",
+      "evidence": "美国国会图书馆HABS条目确认本图由朱迪思·E. 柯林斯于1989年绘制，属北卡罗来纳州巴克斯顿哈特拉斯角灯塔13张实测图纸中的第2张（HABS NC,28-BUXT,1-；Survey No. NC-357）。馆方权利说明将美国政府制作的HABS原始测绘图归为公有领域。已核对原始记录并实际查看9632×14424全分辨率无损PNG，图面与标尺清晰，未见水印或色卡。",
+      "analysis": {
+        "structure": "纵剖面与东立面并排对齐在同一组水平标高线上，读者只需横向扫视，就能把塔外识别轮廓和塔内九层螺旋阶梯一一对上。",
+        "borrow": "展示高耸构筑物时，把外表皮立面与内部剖面共用一条中置标高轴，比两张分开的图更容易读出结构厚度与垂直动线。",
+        "application": "做建筑或塔台导览图解时，可以在外观与剖面之间设一列统一海拔／层高标尺，把关键观景台与设备层直接锚在对应高度。"
+      },
+      "writing": {
+        "author": "codex",
+        "generatedAt": "2026-12-13T15:05:58.139Z",
+        "inputHash": "1f9acb01214ab45d63aed95145bfd88ff90dce7edf40deb1a7ad9b1957ed781d",
+        "referenceSources": [
+          "https://www.loc.gov/pictures/item/nc0432.sheet.00002a/",
+          "https://www.loc.gov/pictures/item/nc0432.sheet.00002a/?fo=json",
+          "https://guides.loc.gov/p-and-p-rights-and-restrictions/rights#114_habs.html"
+        ]
+      },
+      "addedAt": "2026-12-16T00:05:56.675Z"
+    },
+    {
+      "id": "cma-hopper-lighthouse-village-1930-851",
+      "title": "灯塔村（伊丽莎白角）",
+      "titleOriginal": "Lighthouse Village (also known as Cape Elizabeth)",
+      "creator": "爱德华·霍珀",
+      "year": "1929年",
+      "category": "art",
+      "methods": [
+        "明暗切面",
+        "前景遮挡"
+      ],
+      "topics": [
+        "灯塔",
+        "聚落关系"
+      ],
+      "sourceUrl": "https://www.clevelandart.org/art/1930.851",
+      "locations": {
+        "collection": {
+          "id": "cleveland-museum-of-art",
+          "name": "克利夫兰艺术博物馆",
+          "region": "美国俄亥俄州克利夫兰",
+          "note": "馆藏编号 1930.851。",
+          "mapQuery": "Cleveland Museum of Art, 11150 East Boulevard, Cleveland, Ohio, USA",
+          "sourceUrl": "https://www.clevelandart.org/art/1930.851",
+          "checkedAt": "2026-12-13",
+          "verification": "source"
+        },
+        "depicted": [
+          {
+            "id": "cape-elizabeth-light",
+            "name": "伊丽莎白角灯塔及周边房舍",
+            "region": "美国缅因州伊丽莎白角",
+            "note": "馆方说明及画幅右下角“Cape Elizabeth”题字均指向缅因州伊丽莎白角灯塔与看守人、海岸警卫队家属房舍群。",
+            "mapQuery": "Cape Elizabeth Light, Cape Elizabeth, Maine, USA",
+            "sourceUrl": "https://www.clevelandart.org/art/1930.851",
+            "checkedAt": "2026-12-13",
+            "verification": "source"
+          }
+        ]
+      },
+      "imageKey": "cma-hopper-lighthouse-village-1930-851.jpg",
+      "width": 3400,
+      "height": 2198,
+      "rights": {
+        "label": "公有领域图像 · CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "Edward Hopper, Lighthouse Village (also known as Cape Elizabeth), 1929. The Cleveland Museum of Art, Hinman B. Hurlbut Collection (1930.851).",
+        "usage": "按馆方开放获取CC0条款展示官方原图并保留署名。"
+      },
+      "observation": "前景一片枯黄草地之后，白、淡黄、浅粉三座人字顶木屋自左向右排开，右侧屋前立着一根灰色木电杆，强烈侧光把每座房屋的右立面压进深蓝灰阴影；后方青绿坡地上，白色的伊丽莎白角灯塔紧邻看守人房舍挺立在淡云天空下，右下角签有“Edward Hopper / Cape Elizabeth”。",
+      "evidence": "克利夫兰艺术博物馆编目确认本作由爱德华·霍珀于1929年在缅因州伊丽莎白角作画，介质为纸本水彩、铅笔与刮擦技法，馆藏编号1930.851。馆方开放获取接口及作品页将其标为Public Domain / CC0，可自由复制与传播。已核对馆方页面并实际查看3400×2198官方原图，未见水印、色卡或裁切异常。",
+      "analysis": {
+        "structure": "画面没有直拍海浪与灯塔，而是用三座斜排的海岸警卫队住宅做前景台阶，靠不同浅色墙面与一致向右倾倒的阴影把视线引到坡顶白塔。",
+        "borrow": "表现一座地标时，先交代环绕它的日常附属建筑和地形起伏，反而能衬出主塔的位置层级与孤立感。",
+        "application": "做场地叙事或海岸聚落专题时，可用前景生活区与后景基础设施的体量对照，交代空间分工而非只给地标特写。"
+      },
+      "writing": {
+        "author": "codex",
+        "generatedAt": "2026-12-13T15:05:58.139Z",
+        "inputHash": "aa834187d6aee6ce0878b9ed22e8283bf07002b72d9b554c757229f3f4221dc1",
+        "referenceSources": [
+          "https://www.clevelandart.org/art/1930.851",
+          "https://openaccess-api.clevelandart.org/api/artworks/1930.851",
+          "https://creativecommons.org/publicdomain/zero/1.0/"
+        ]
+      },
+      "addedAt": "2026-12-16T00:05:56.675Z"
+    },
+    {
+      "id": "loc-dunkirk-lighthouse-photochrom-8097",
+      "title": "敦刻尔克灯塔",
+      "titleOriginal": "[The lighthouse, Dunkirk, France]",
+      "creator": "制作者未知（Photoglob Zürich 彩色光刻印本，编号 8097）",
+      "year": "约1890—1900年",
+      "category": "graphic",
+      "methods": [
+        "水平垂直对比",
+        "彩色光刻"
+      ],
+      "topics": [
+        "灯塔",
+        "港口防波堤"
+      ],
+      "sourceUrl": "https://www.loc.gov/pictures/item/2001698121/",
+      "locations": {
+        "collection": {
+          "id": "library-of-congress-prints-photographs",
+          "name": "美国国会图书馆版画与摄影部",
+          "region": "美国华盛顿哥伦比亚特区",
+          "note": "彩色光刻版画（Photochrom）印本，馆藏编号 LOT 13418, no. 125，印本编号 8097。",
+          "mapQuery": "Library of Congress Prints and Photographs Division, Washington, DC, USA",
+          "isImpression": true,
+          "sourceUrl": "https://www.loc.gov/pictures/item/2001698121/",
+          "checkedAt": "2026-12-13",
+          "verification": "source"
+        },
+        "depicted": [
+          {
+            "id": "dunkirk-risban-lighthouse",
+            "name": "敦刻尔克灯塔（里斯班灯塔）",
+            "region": "法国北部省敦刻尔克",
+            "note": "画面左下印字“DUNKERQUE LE PHARE”及敦刻尔克海事与港口博物馆资料确认此为1842年建于里斯班堡旧址上的敦刻尔克灯塔与防波堤。",
+            "mapQuery": "Phare de Dunkerque, Dunkirk, France",
+            "sourceUrl": "https://www.museemaritimeportuaire.com/en/discover/risban-lighthouse/",
+            "checkedAt": "2026-12-13",
+            "verification": "source"
+          }
+        ]
+      },
+      "imageKey": "loc-dunkirk-lighthouse-photochrom-8097.jpg",
+      "width": 3440,
+      "height": 2592,
+      "rights": {
+        "label": "无已知复制限制 · LOC Photochrom",
+        "url": "https://www.loc.gov/pictures/item/2001698121/?fo=json",
+        "credit": "Maker not identified, [The lighthouse, Dunkirk, France], between ca. 1890 and ca. 1900, photochrom print no. 8097. Library of Congress, Prints and Photographs Division, Photochrom Print Collection, LOT 13418, no. 125; LC-DIG-ppmsc-05031.",
+        "usage": "下载馆方最高分辨率母版TIFF，按原始像素3440×2592转为JPEG（quality 96、4:4:4），未裁切或改色，保留印本黑边与编号文字。权利依据为馆藏页“No known restrictions on reproduction.”。"
+      },
+      "observation": "一条平直的灰白石砌防波堤从左向右斜伸入青绿色港湾水面，堤脚留下清晰潮汐水痕；防波堤后方，细长圆筒形的砖砌灯塔从方形基座建筑正中直指蓝白晴空，左侧有绿色草坡，右侧远处隐约可见港湾入口与信号杆，左下角印有“8097. P. Z. - DUNKERQUE LE PHARE”。",
+      "evidence": "美国国会图书馆彩色光刻版画收藏（LOT 13418, no. 125）编目确认本印本编号8097，制于约1890—1900年，标注无已知复制限制。敦刻尔克海事与港口博物馆资料确认此塔为1842年建于里斯班堡旧址上的敦刻尔克灯塔（里斯班灯塔）。由馆方最高分辨率母版TIFF原尺寸转为3440×2592 JPEG并实际查验，未见水印或馆方色卡。",
+      "analysis": {
+        "structure": "石砌防波堤像一把横尺切开水面与天空，灯塔垂直立在偏左黄金位置，堤身底部暗色潮线又悄悄标出了每日水位涨落的刻度。",
+        "borrow": "用大面积低饱和度的平面色块（水、天）衬托一条横线与一根竖线，即便画面元素很少也能迅速建立方向感与距离感。",
+        "application": "做港口、堤岸或海岸线导视封面时，把水平边界线压低并让垂直航标穿过地平线，能一眼交代陆海交界。"
+      },
+      "writing": {
+        "author": "codex",
+        "generatedAt": "2026-12-13T15:05:58.139Z",
+        "inputHash": "1f9a330c54716bc1eb254829ae00b176f57998750ec2ea329c490a3ff112f6a0",
+        "referenceSources": [
+          "https://www.loc.gov/pictures/item/2001698121/",
+          "https://www.loc.gov/pictures/item/2001698121/?fo=json",
+          "https://www.museemaritimeportuaire.com/en/discover/risban-lighthouse/"
+        ]
+      },
+      "addedAt": "2026-12-16T00:05:56.675Z"
+    },
+    {
       "id": "met-dauzats-giza-2015-506-1",
       "title": "攀登吉萨大金字塔",
       "titleOriginal": "The Great Pyramid, Giza",
@@ -9506,6 +9711,19 @@
   ],
   "batches": [
     {
+      "id": "daily-2026-12-16",
+      "date": "2026-12-16",
+      "featuredIds": [
+        "loc-hatteras-lighthouse-section-1989",
+        "cma-hopper-lighthouse-village-1930-851",
+        "loc-dunkirk-lighthouse-photochrom-8097"
+      ],
+      "status": "published",
+      "count": 3,
+      "createdAt": "2026-12-16T00:05:56.675Z",
+      "queueId": "queue-coastal-lighthouses"
+    },
+    {
       "id": "daily-2026-12-15",
       "date": "2026-12-15",
       "featuredIds": [
@@ -10149,5 +10367,5 @@
       "createdAt": "2026-10-22T04:49:27.635Z"
     }
   ],
-  "latestSuccess": "2026-12-15T02:21:39.996Z"
+  "latestSuccess": "2026-12-16T00:05:56.675Z"
 }
