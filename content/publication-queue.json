@@ -40,6 +40,16 @@
                 "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021_Revised_NPS_Geologic_Stratigraphic_Column_of_the_Grand_Canyon.jpg",
                 "checkedAt": "2026-12-13",
                 "verification": "source"
+              },
+              {
+                "id": "colorado-river-grand-canyon",
+                "name": "科罗拉多河大峡谷段",
+                "region": "美国亚利桑那州",
+                "note": "图中左侧标有科罗拉多河。剖面综合了大峡谷一带的地层，河道位置仅作示意。",
+                "mapQuery": "Colorado River, Grand Canyon National Park, Arizona, USA",
+                "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021_Revised_NPS_Geologic_Stratigraphic_Column_of_the_Grand_Canyon.jpg",
+                "checkedAt": "2026-12-17",
+                "verification": "source"
               }
             ]
           },
@@ -340,6 +350,16 @@
                 "sourceUrl": "https://www.clevelandart.org/art/1985.56",
                 "verification": "source",
                 "checkedAt": "2026-12-15"
+              },
+              {
+                "id": "venetian-lagoon",
+                "name": "威尼斯潟湖",
+                "region": "意大利威尼斯",
+                "note": "馆方记载博宁顿从潟湖里停泊的小船上写生。画面近处是总督宫前的水面，具体船位未知。",
+                "mapQuery": "Laguna di Venezia, Venezia, Italia",
+                "sourceUrl": "https://www.clevelandart.org/art/1985.56",
+                "checkedAt": "2026-12-17",
+                "verification": "source"
               }
             ]
           },
@@ -421,6 +441,16 @@
                 "sourceUrl": "https://www.clevelandart.org/art/2009.350",
                 "verification": "source",
                 "checkedAt": "2026-12-15"
+              },
+              {
+                "id": "doges-palace-venice",
+                "name": "总督宫",
+                "region": "意大利威尼斯",
+                "note": "馆方图像说明将左侧带有拱廊和菱形花纹的建筑辨认为总督宫。",
+                "mapQuery": "Palazzo Ducale, Venice, Italy",
+                "sourceUrl": "https://www.clevelandart.org/art/2009.350",
+                "checkedAt": "2026-12-17",
+                "verification": "source"
               }
             ]
           },
@@ -1305,6 +1335,207 @@
             "inputHash": "8cd1c17f339353d5e2b686471914033572ec3a142f79aceabfd2742b94d904f8"
           },
           "addedAt": "2026-12-16T05:10:07.886Z"
+        }
+      ]
+    },
+    {
+      "id": "queue-galloping-horse",
+      "notBefore": "2026-12-23",
+      "title": "奔马的四蹄",
+      "approvedBy": "codex",
+      "approvedAt": "2026-12-17T05:09:41.725Z",
+      "featuredIds": [
+        "cma-galloping-horse-curtain-1948-27",
+        "met-galloping-horse-padlock-39445",
+        "loc-muybridge-sallie-gardner-1878"
+      ],
+      "artworks": [
+        {
+          "id": "cma-galloping-horse-curtain-1948-27",
+          "title": "奔马纹帷幔残片",
+          "titleOriginal": "Curtain Fragment with Galloping Horse",
+          "creator": "未知",
+          "year": "公元6世纪",
+          "category": "graphic",
+          "methods": [
+            "羊毛缂织",
+            "团花构图"
+          ],
+          "topics": [
+            "奔马",
+            "帷幔纹样"
+          ],
+          "sourceUrl": "https://www.clevelandart.org/art/1948.27",
+          "locations": {
+            "collection": {
+              "id": "cleveland-museum-of-art",
+              "name": "克利夫兰艺术博物馆",
+              "region": "美国俄亥俄州克利夫兰市",
+              "note": "羊毛帷幔残片，馆藏编号 1948.27。",
+              "mapQuery": "Cleveland Museum of Art, 11150 East Boulevard, Cleveland, Ohio, USA",
+              "sourceUrl": "https://www.clevelandart.org/art/1948.27",
+              "verification": "source",
+              "checkedAt": "2026-12-17"
+            }
+          },
+          "rights": {
+            "label": "公有领域图像 · CC0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "credit": "Curtain Fragment with Galloping Horse, 500s CE. The Cleveland Museum of Art, Purchase from the J. H. Wade Fund, 1948.27.",
+            "usage": "采用克利夫兰艺术博物馆开放的全尺寸 TIFF，按原尺寸转为 JPEG（质量 93，4:4:4），保留残片全貌。"
+          },
+          "observation": "浅色的马朝左，前蹄抬起。马背上方露出一丛绿叶，腹下的绿枝伸进马腿之间。红底外绕着一圈深蓝色的边，边上排满黄色心形。",
+          "evidence": "克利夫兰艺术博物馆把这件羊毛织物定为公元6世纪。馆方说明，帷幔上原有反复排列的圆纹和鸟纹。树木只示意周围的景物，编目中的埃及安提诺埃不能据此认作画中地点。",
+          "analysis": {
+            "structure": "把马背上的绿叶和腹下的树干接起来，树就站到了马身后面。枝梢向两侧展开，恰好填进四条腿和圆边之间的空隙。",
+            "borrow": "要在圆框里安放横长的动物，可以在它背后加一株竖直的植物。让枝叶从轮廓的空隙里露出来，动物就有了经过树前的动势。",
+            "application": "给越野赛设计圆形布章，可把跑者放在中间，让树冠从肩后探出，树根在两脚之间露出一截。"
+          },
+          "imageKey": "cma-galloping-horse-curtain-1948-27.jpg",
+          "width": 4595,
+          "height": 6208,
+          "writing": {
+            "author": "codex",
+            "referenceSources": [
+              "https://www.clevelandart.org/art/1948.27",
+              "https://openaccess-api.clevelandart.org/api/artworks/1948.27",
+              "https://www.clevelandart.org/open-access",
+              "https://creativecommons.org/publicdomain/zero/1.0/",
+              "https://openaccess-cdn.clevelandart.org/1948.27/1948.27_full.tif"
+            ],
+            "generatedAt": "2026-12-17T05:09:41.709Z",
+            "inputHash": "26a1105c9749021cb68a806f329a6ebc652b5acba98ce975275c99f4c9c9b9b4"
+          },
+          "addedAt": "2026-12-17T05:09:41.709Z"
+        },
+        {
+          "id": "met-galloping-horse-padlock-39445",
+          "title": "奔马形挂锁",
+          "titleOriginal": "Padlock in the Shape of a Galloping Horse",
+          "creator": "未知",
+          "year": "18世纪或更晚",
+          "category": "art",
+          "methods": [
+            "青铜造型",
+            "轮廓简化"
+          ],
+          "topics": [
+            "奔马",
+            "挂锁"
+          ],
+          "sourceUrl": "https://www.metmuseum.org/art/collection/search/39445",
+          "locations": {
+            "collection": {
+              "id": "metropolitan-museum-of-art",
+              "name": "大都会艺术博物馆",
+              "region": "美国纽约州纽约市",
+              "note": "印度青铜挂锁，馆藏编号 10.100.186a, b。",
+              "mapQuery": "The Metropolitan Museum of Art, New York, USA",
+              "sourceUrl": "https://www.metmuseum.org/art/collection/search/39445",
+              "checkedAt": "2026-12-17",
+              "verification": "source"
+            }
+          },
+          "rights": {
+            "label": "公有领域图像 · CC0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "credit": "Padlock in the Shape of a Galloping Horse, India, 18th century or later. The Metropolitan Museum of Art, Rogers Fund, 1910, 10.100.186a, b.",
+            "usage": "采用大都会艺术博物馆提供的原始 JPEG，保留完整画面及馆藏署名。"
+          },
+          "observation": "马头朝左，背上拱起一道金属环。一根直杆从胸前向左伸出，紧挨着下方的前腿。侧面只见两只蹄子，分在长长的腹部两端。",
+          "evidence": "大都会艺术博物馆将这把青铜锁定为18世纪或更晚，未列制作者。馆方把印度列在文化归属栏，锁身没有描绘具体场所。",
+          "analysis": {
+            "structure": "沿着直杆往右看，杆子没入马胸，下面那条前腿却拐了个弯，露出蹄子。只看这两条挨得很近的线，就能分清哪一条是锁的零件，哪一条是马腿。",
+            "borrow": "器物上有一条必须保留的直边，可以让图案贴着它走一段，再在末端分开。",
+            "application": "给长柄鞋拔设计马形握把，可让马颈顺着柄身延伸，到了挂孔旁再折出下颌和耳尖。"
+          },
+          "imageKey": "met-galloping-horse-padlock-39445.jpg",
+          "width": 1045,
+          "height": 658,
+          "writing": {
+            "author": "codex",
+            "referenceSources": [
+              "https://www.metmuseum.org/art/collection/search/39445",
+              "https://collectionapi.metmuseum.org/public/collection/v1/objects/39445",
+              "https://www.metmuseum.org/about-the-met/policies-and-documents/open-access",
+              "https://creativecommons.org/publicdomain/zero/1.0/",
+              "https://images.metmuseum.org/CRDImages/as/original/10_100_186ab.jpg"
+            ],
+            "generatedAt": "2026-12-17T05:09:41.712Z",
+            "inputHash": "ad9e85d953055dd4752c7121a8196d771ebe2894afcc9edabd170e5fd19be65c"
+          },
+          "addedAt": "2026-12-17T05:09:41.712Z"
+        },
+        {
+          "id": "loc-muybridge-sallie-gardner-1878",
+          "title": "运动中的马：萨莉·加德纳",
+          "titleOriginal": "The Horse in motion. \"Sallie Gardner,\" owned by Leland Stanford; running at a 1:40 gait over the Palo Alto track, 19th June 1878",
+          "creator": "埃德沃德·迈布里奇",
+          "year": "1878年",
+          "category": "time-space",
+          "methods": [
+            "连续摄影",
+            "分格对照"
+          ],
+          "topics": [
+            "马的步态",
+            "时间间隔"
+          ],
+          "sourceUrl": "https://www.loc.gov/item/97502309/",
+          "locations": {
+            "collection": {
+              "id": "library-of-congress-prints-photographs",
+              "name": "美国国会图书馆版画与摄影部",
+              "region": "美国华盛顿哥伦比亚特区",
+              "note": "卡纸蛋白印相，第2份（copy 2）。馆藏控制号 97502309，原件扫描编号 LC-DIG-ppmsca-06607。",
+              "mapQuery": "Library of Congress Prints and Photographs Division, Washington, DC, USA",
+              "isImpression": true,
+              "sourceUrl": "https://www.loc.gov/item/97502309/?fo=json",
+              "checkedAt": "2026-12-17",
+              "verification": "source"
+            },
+            "depicted": [
+              {
+                "id": "palo-alto-stock-farm-track",
+                "name": "帕洛阿尔托牧场跑道",
+                "region": "美国加利福尼亚州帕洛阿尔托一带",
+                "note": "卡纸注明1878年6月19日摄于帕洛阿尔托跑道。斯坦福大学记载牧场曾有多条跑道，地图仅指向帕洛阿尔托一带，具体机位未核实。",
+                "mapQuery": "Palo Alto, California, USA",
+                "sourceUrl": "https://www.loc.gov/pictures/item/97502309/?fo=json",
+                "checkedAt": "2026-12-17",
+                "verification": "source"
+              }
+            ]
+          },
+          "rights": {
+            "label": "美国国会图书馆标注无已知出版限制",
+            "url": "https://www.loc.gov/pictures/item/97502309/?fo=json",
+            "credit": "Eadweard Muybridge, The Horse in motion, “Sallie Gardner,” June 19, 1878. Library of Congress, Prints and Photographs Division, LOT 3081, copy 2, LC-DIG-ppmsca-06607.",
+            "usage": "采用馆方第2份原卡的全幅 TIFF 扫描，按原尺寸转为 JPEG（质量 99，4:4:4），保留卡纸和题字。"
+          },
+          "observation": "十二格照片排成三行，每行四格。第三格里，马的四蹄都收在腹下，与地面之间留着一线白。第八格的腿向前后伸开，一只前蹄抵着地面。末格里，马站定，骑手直起了身。",
+          "evidence": "美国国会图书馆将这张卡纸蛋白印相著录为迈布里奇的作品。卡纸下沿注明相邻底片的拍摄距离为27英寸，时间间隔约为1/25秒。末格另示站姿。",
+          "analysis": {
+            "structure": "对照第三格和第八格，四蹄离地的一刻，马腿反倒收得很紧。再看上沿，背景的数字一格格往左移，马身却始终留在每格中央。",
+            "borrow": "把移动的主体放在相近的位置，保留背景刻度。读者能对照肢体的变化，也能看出主体走了多远。",
+            "application": "做跳远起跳的分解图，逐格对齐运动员的髋部，保留脚下的起跳板和距离标记。另拍的示范站姿单独标注，免得读者把它算进连续动作。"
+          },
+          "imageKey": "loc-muybridge-sallie-gardner-1878.jpg",
+          "width": 4352,
+          "height": 2713,
+          "writing": {
+            "author": "codex",
+            "referenceSources": [
+              "https://www.loc.gov/item/97502309/",
+              "https://www.loc.gov/item/97502309/?fo=json",
+              "https://www.loc.gov/pictures/item/97502309/?fo=json",
+              "https://redbarn.stanford.edu/history",
+              "https://tile.loc.gov/storage-services/master/pnp/ppmsca/06600/06607u.tif"
+            ],
+            "generatedAt": "2026-12-17T05:09:41.725Z",
+            "inputHash": "1b2e61a25d126cbc7ec7aa88a2025bdd200ad69e5d7a997df1863d651b43fd84"
+          },
+          "addedAt": "2026-12-17T05:09:41.725Z"
         }
       ]
     }
