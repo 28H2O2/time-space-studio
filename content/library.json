@@ -1,6 +1,212 @@
 {
   "artworks": [
     {
+      "id": "nps-grand-canyon-stratigraphic-column-2021",
+      "title": "大峡谷地质地层柱状剖面图（2021年修订版）",
+      "titleOriginal": "2021 Revised NPS Geologic Stratigraphic Column of the Grand Canyon",
+      "creator": "美国国家公园管理局；K. Karlstrom、L. Crossey、A. Mathis、C. Bowman",
+      "year": "2021年",
+      "category": "time-space",
+      "methods": [
+        "地层剖面编码",
+        "分色图例"
+      ],
+      "topics": [
+        "地质年代",
+        "大峡谷"
+      ],
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021_Revised_NPS_Geologic_Stratigraphic_Column_of_the_Grand_Canyon.jpg",
+      "locations": {
+        "depicted": [
+          {
+            "id": "grand-canyon",
+            "name": "科罗拉多大峡谷地层剖面",
+            "region": "美国亚利桑那州",
+            "note": "美国国家公园管理局2021年报告图解，综合呈现大峡谷一带毗湿奴基底岩、大峡谷超群与古生代水平沉积岩三套地层及大不整合面。",
+            "mapQuery": "Grand Canyon National Park, Arizona, USA",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021_Revised_NPS_Geologic_Stratigraphic_Column_of_the_Grand_Canyon.jpg",
+            "checkedAt": "2026-12-13",
+            "verification": "source"
+          },
+          {
+            "id": "colorado-river-grand-canyon",
+            "name": "科罗拉多河大峡谷段",
+            "region": "美国亚利桑那州",
+            "note": "图中左侧标有科罗拉多河。剖面综合了大峡谷一带的地层，河道位置仅作示意。",
+            "mapQuery": "Colorado River, Grand Canyon National Park, Arizona, USA",
+            "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021_Revised_NPS_Geologic_Stratigraphic_Column_of_the_Grand_Canyon.jpg",
+            "checkedAt": "2026-12-17",
+            "verification": "source"
+          }
+        ]
+      },
+      "imageKey": "nps-grand-canyon-stratigraphic-column-2021.jpg",
+      "width": 1300,
+      "height": 867,
+      "rights": {
+        "label": "公有领域 · 美国联邦政府作品（17 U.S.C. § 105）",
+        "url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "credit": "K. Karlstrom, L. Crossey, A. Mathis, and C. Bowman, 2021, Natural Resource Report NPS/GRCA/NRR—2021/2246, U.S. Department of the Interior, National Park Service (via Wikimedia Commons).",
+        "usage": "按美国联邦政府公有领域作品条款展示原图，保留完整图例、地层注记与原始版面。"
+      },
+      "observation": "剖面图以浅蓝、浅棕与浅灰三种色块区分三套地层：上方浅蓝色的古生代水平沉积岩层层叠成阶梯状峡壁并逐层标出凯巴布组、红壁灰岩与塔皮茨砂岩等名称，中段浅棕色的大峡谷超群向右下倾斜并被一道醒目红线截断，底层灰色的毗湿奴基底岩呈陡直变质褶皱，左侧科罗拉多河切入深谷。",
+      "evidence": "Wikimedia Commons文件页溯源至美国国家公园管理局2021年自然资源报告（NPS/GRCA/NRR—2021/2246，作者Karlstrom、Crossey、Mathis与Bowman，DOI 10.36967/nrr-2285173），明确标为美国联邦政府雇员职务作品，依美国版权法第105条属公有领域。本作系现代数字科学图解，无单一实体馆藏。已实际查看1300×867原图，注记清晰（原图“Suprise Canyon Fm.”拼写为原报告所有），未见水印。",
+      "analysis": {
+        "structure": "用三种低饱和色块把十几亿年的沉积史先归纳为三大岩套，再仅用一条亮红线强调“大角度不整合面”，让消失的时间断层在剖面中一眼跳出。",
+        "borrow": "画层叠时间或演化剖面时，先按宏观阶段做色彩分组，把唯一的高饱和警示色留给“断代／缺口”而非普通层级。",
+        "application": "做考古地层、系统架构演进或历史断层图解时，可以在保留局部纹理差异的同时，用一条高亮分界线标出结构突变节点。"
+      },
+      "writing": {
+        "author": "codex",
+        "generatedAt": "2026-12-13T15:05:58.139Z",
+        "inputHash": "91a1966c306d9b964cb808e234f371ba9a9f4bf8ccd5ff05f081263b83bdc4f3",
+        "referenceSources": [
+          "https://commons.wikimedia.org/wiki/File:2021_Revised_NPS_Geologic_Stratigraphic_Column_of_the_Grand_Canyon.jpg",
+          "https://doi.org/10.36967/nrr-2285173",
+          "https://creativecommons.org/publicdomain/mark/1.0/"
+        ]
+      },
+      "addedAt": "2026-12-18T00:06:33.981Z"
+    },
+    {
+      "id": "cma-osullivan-iceberg-canyon-2002-46",
+      "title": "冰山峡谷：科罗拉多河向上游望",
+      "titleOriginal": "Iceberg Canyon, Colorado River Looking Above",
+      "creator": "蒂莫西·H. 奥沙利文",
+      "year": "约1871年",
+      "category": "time-space",
+      "methods": [
+        "斜向岩层构图",
+        "人物尺度"
+      ],
+      "topics": [
+        "峡谷地貌",
+        "科考摄影"
+      ],
+      "sourceUrl": "https://www.clevelandart.org/art/2002.46",
+      "locations": {
+        "collection": {
+          "id": "cleveland-museum-of-art",
+          "name": "克利夫兰艺术博物馆",
+          "region": "美国俄亥俄州克利夫兰",
+          "note": "馆藏编号 2002.46（湿版火棉胶底片蛋白银盐印相）。",
+          "mapQuery": "Cleveland Museum of Art, 11150 East Boulevard, Cleveland, Ohio, USA",
+          "isImpression": true,
+          "sourceUrl": "https://www.clevelandart.org/art/2002.46",
+          "checkedAt": "2026-12-13",
+          "verification": "source"
+        },
+        "depicted": [
+          {
+            "id": "iceberg-canyon-colorado-river",
+            "name": "科罗拉多河冰山峡谷",
+            "region": "美国亚利桑那州与内华达州交界",
+            "note": "原印本衬纸题为“ICEBERG CAÑON, COLORADO RIVER, LOOKING ABOVE”，摄于1871年惠勒测绘考察；美国地质调查局（USGS OFR 03-320）记载冰山峡谷位于米德湖东段格雷格盆地东北侧，胡佛水坝蓄水后谷底已被水库局部淹没。",
+            "mapQuery": "Iceberg Canyon, Lake Mead, Arizona, USA",
+            "sourceUrl": "https://pubs.usgs.gov/of/2003/of03-320/htmldocs/morphology.htm",
+            "checkedAt": "2026-12-13",
+            "verification": "source"
+          }
+        ]
+      },
+      "imageKey": "cma-osullivan-iceberg-canyon-2002-46.jpg",
+      "width": 3400,
+      "height": 2734,
+      "rights": {
+        "label": "公有领域图像 · CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "Timothy H. O'Sullivan, Iceberg Canyon, Colorado River Looking Above, c. 1871. The Cleveland Museum of Art, John L. Severance Fund (2002.46).",
+        "usage": "按馆方开放获取CC0条款展示官方原图，保留原始衬纸与印制题名。"
+      },
+      "observation": "宽阔平静的河面沿峡谷底蜿蜒伸向远方浅白天空，左侧陡峭岩壁呈现出向河谷倾斜的密集层理与褶脊，右侧深色峭壁压出锐利暗影；正下方暗色乱石堆上，一名头戴帽子的男子独坐望向河谷，成为整幅岩壁尺度的参照。衬纸下方印有摄影者署名、编号No. 15及“ICEBERG CAÑON, COLORADO RIVER, LOOKING ABOVE”。",
+      "evidence": "克利夫兰艺术博物馆编目（2002.46）确认本作由蒂莫西·H. 奥沙利文于约1871年随惠勒西部测绘考察队在科罗拉多河冰山峡谷拍摄，介质为湿版火棉胶底片蛋白银盐印相，馆方标为Public Domain / CC0。美国地质调查局报告（USGS OFR 03-320）确认冰山峡谷地处今亚利桑那州与内华达州交界的米德湖东段。已实际查看3400×2734官方原图，未见水印或色卡。",
+      "analysis": {
+        "structure": "左右山坡切出一个不对称的V形谷口，左侧受光岩壁的倾斜节理一路把视线拽向河道尽头，前景剪影般的独坐人影让岩层的真实体量瞬间落了地。",
+        "borrow": "拍摄宏大地形或工程遗址时，把唯一的尺度参照物压在前景暗部剪影里，既不抢夺地貌细节，又能让观众立刻换算出山体高度。",
+        "application": "做水库蓄水前后的地貌变迁记录时，可把这类低机位河面历史照与现代等高线／水深图并置，直观呈现淹没高度。"
+      },
+      "writing": {
+        "author": "codex",
+        "generatedAt": "2026-12-13T15:05:58.139Z",
+        "inputHash": "a97c3812a4d059ee8b6b2d9da5ee016c69294038a7003f9a02a7bdd1209b082e",
+        "referenceSources": [
+          "https://www.clevelandart.org/art/2002.46",
+          "https://openaccess-api.clevelandart.org/api/artworks/2002.46",
+          "https://pubs.usgs.gov/of/2003/of03-320/htmldocs/morphology.htm",
+          "https://creativecommons.org/publicdomain/zero/1.0/"
+        ]
+      },
+      "addedAt": "2026-12-18T00:06:33.981Z"
+    },
+    {
+      "id": "saam-moran-upper-colorado-cliffs-1936-12-4",
+      "title": "怀俄明领地上科罗拉多河悬崖",
+      "titleOriginal": "Cliffs of the Upper Colorado River, Wyoming Territory",
+      "creator": "托马斯·莫兰",
+      "year": "1882年",
+      "category": "art",
+      "methods": [
+        "戏剧聚光",
+        "岩色分层"
+      ],
+      "topics": [
+        "砂岩峭壁",
+        "西部风景"
+      ],
+      "sourceUrl": "https://americanart.si.edu/artwork/cliffs-upper-colorado-river-wyoming-territory-17816",
+      "locations": {
+        "collection": {
+          "id": "smithsonian-american-art-museum",
+          "name": "史密森尼美国艺术博物馆",
+          "region": "美国华盛顿哥伦比亚特区",
+          "note": "馆藏编号 1936.12.4。",
+          "mapQuery": "Smithsonian American Art Museum, Washington, DC, USA",
+          "sourceUrl": "https://americanart.si.edu/artwork/cliffs-upper-colorado-river-wyoming-territory-17816",
+          "checkedAt": "2026-12-13",
+          "verification": "source"
+        },
+        "depicted": [
+          {
+            "id": "green-river-cliffs-wyoming",
+            "name": "格林河（上科罗拉多河）砂岩峭壁",
+            "region": "美国怀俄明州格林河市一带",
+            "note": "史密森尼美国艺术博物馆展签指出画中砂岩悬崖取材自当时怀俄明领地的格林河（又称上科罗拉多河）河谷，但画家隐去了1882年已建成的铁路市镇并改绘为荒野骑手景象。",
+            "mapQuery": "Green River, Wyoming, USA",
+            "sourceUrl": "https://americanart.si.edu/artwork/cliffs-upper-colorado-river-wyoming-territory-17816",
+            "checkedAt": "2026-12-13",
+            "verification": "source"
+          }
+        ]
+      },
+      "imageKey": "saam-moran-upper-colorado-cliffs-1936-12-4.jpg",
+      "width": 2999,
+      "height": 2018,
+      "rights": {
+        "label": "公有领域图像 · CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "Thomas Moran, Cliffs of the Upper Colorado River, Wyoming Territory, 1882. Smithsonian American Art Museum, Bequest of Henry Ward Ranger through the National Academy of Design (1936.12.4).",
+        "usage": "按史密森尼开放获取CC0条款展示官方原图并保留署名。"
+      },
+      "observation": "暗沉的雷雨云幕与斜织雨帘笼罩天空，一束强烈日光正巧打在河对岸几座拔地而起的方柱形砂岩峭壁上，照亮下部淡黄灰与上部铁锈红的水平岩层分界；前景亮坡上四名骑手背身望向青蓝河水，左岸绿地远处散落着几顶白色锥形帐篷，右下角签有“T. MORAN 1882”。",
+      "evidence": "史密森尼美国艺术博物馆编目（1936.12.4）确认本作由托马斯·莫兰于1882年以布面油画创作，展签注明画中砂岩悬崖取材自怀俄明领地的格林河（亦称上科罗拉多河）河谷，并指出画家刻意略去1882年已建成的铁路市镇。馆方网页标明“Free to use”（史密森尼开放获取CC0）。已实际查看2999×2018官方原图，未见水印、画框或色卡。",
+      "analysis": {
+        "structure": "乌云压暗了四周空气，却把一束斜阳单单投在悬崖中段，让不同矿物质形成的淡黄与铁红岩层像舞台布景一样从暗景里浮出来。",
+        "borrow": "想在复杂自然景观中突出层次结构，可以降低背景与前景的明度反差，把最高亮度和最高纯度集中留给要强调的岩层界面。",
+        "application": "做历史风景与实景地貌的对比解读时，既可以借画作的光色分层认识地质轮廓，也要注明画家在人文细节上的删改与重构。"
+      },
+      "writing": {
+        "author": "codex",
+        "generatedAt": "2026-12-13T15:05:58.139Z",
+        "inputHash": "fd6d9c23982cee5233f9156bb3b0aadb84ea452ea3705ea13f2108ba0d7923b3",
+        "referenceSources": [
+          "https://americanart.si.edu/artwork/cliffs-upper-colorado-river-wyoming-territory-17816",
+          "https://www.si.edu/openaccess",
+          "https://creativecommons.org/publicdomain/zero/1.0/"
+        ]
+      },
+      "addedAt": "2026-12-18T00:06:33.981Z"
+    },
+    {
       "id": "loc-prevost-tuileries-balloon-1783",
       "title": "杜乐丽花园氢气球升空与航迹图",
       "titleOriginal": "Seconds voyageurs aëriens, ou expérience de MM. Charles et Robert faite a Paris dans le parterre du Jardin royal des Thuilleries le I. decembre 1783. Vue prise du Pont Royal",
@@ -9914,6 +10120,19 @@
   ],
   "batches": [
     {
+      "id": "daily-2026-12-18",
+      "date": "2026-12-18",
+      "featuredIds": [
+        "nps-grand-canyon-stratigraphic-column-2021",
+        "cma-osullivan-iceberg-canyon-2002-46",
+        "saam-moran-upper-colorado-cliffs-1936-12-4"
+      ],
+      "status": "published",
+      "count": 3,
+      "createdAt": "2026-12-18T00:06:33.981Z",
+      "queueId": "queue-rock-strata"
+    },
+    {
       "id": "daily-2026-12-17",
       "date": "2026-12-17",
       "featuredIds": [
@@ -10583,5 +10802,5 @@
       "createdAt": "2026-10-22T04:49:27.635Z"
     }
   ],
-  "latestSuccess": "2026-12-17T00:05:46.593Z"
+  "latestSuccess": "2026-12-18T00:06:33.981Z"
 }
