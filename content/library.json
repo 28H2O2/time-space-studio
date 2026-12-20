@@ -1,6 +1,258 @@
 {
   "artworks": [
     {
+      "id": "cma-barbari-venice-1949-565",
+      "title": "威尼斯鸟瞰图",
+      "titleOriginal": "View of Venice",
+      "creator": "雅各布·德巴尔巴里，安东·科尔布出版",
+      "year": "1500年",
+      "category": "time-space",
+      "methods": [
+        "多点观察",
+        "拼版"
+      ],
+      "topics": [
+        "威尼斯",
+        "城市鸟瞰"
+      ],
+      "sourceUrl": "https://www.clevelandart.org/art/1949.565",
+      "locations": {
+        "collection": {
+          "id": "cleveland-museum-of-art",
+          "name": "克利夫兰艺术博物馆",
+          "region": "美国俄亥俄州克利夫兰市",
+          "note": "六张拼合木刻，馆藏编号 1949.565。",
+          "mapQuery": "Cleveland Museum of Art, 11150 East Boulevard, Cleveland, Ohio, USA",
+          "sourceUrl": "https://www.clevelandart.org/art/1949.565",
+          "verification": "source",
+          "isImpression": true,
+          "checkedAt": "2026-12-15"
+        },
+        "depicted": [
+          {
+            "id": "venice",
+            "name": "威尼斯",
+            "region": "意大利威尼托大区",
+            "note": "约1500年的城市全景，综合多个高处的观察，地图只指向城市。",
+            "mapQuery": "Venice, Veneto, Italy",
+            "sourceUrl": "https://www.clevelandart.org/art/1949.565",
+            "verification": "source",
+            "checkedAt": "2026-12-15"
+          },
+          {
+            "id": "grand-canal-venice",
+            "name": "威尼斯大运河",
+            "region": "意大利威尼斯",
+            "note": "馆方说明指出海神所在处是大运河入口。",
+            "mapQuery": "Grand Canal, Venice, Italy",
+            "sourceUrl": "https://www.clevelandart.org/art/1949.565",
+            "verification": "source",
+            "checkedAt": "2026-12-15"
+          }
+        ]
+      },
+      "imageKey": "cma-barbari-venice-1949-565.jpg",
+      "width": 3400,
+      "height": 1637,
+      "rights": {
+        "label": "公有领域图像 · CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "View of Venice, 1500. Jacopo de' Barbari (Italian, c. 1460/70–c. 1516), published by Anton Kolb (German, 1474–1566). Woodcut from six blocks on six sheets of paper; overall: 132.7 x 277.5 cm (52 1/4 x 109 1/4 in.). The Cleveland Museum of Art, Purchase from the J. H. Wade Fund, 1949.565",
+        "usage": "采用馆方开放的印刷级 JPEG 原图，保留馆藏署名。"
+      },
+      "observation": "两道竖缝和一道横缝把长图分成六块。水道弯进密集的屋顶之间，前排大船的桅杆伸到岸线以上。",
+      "evidence": "馆方记载此印本由六块木版分纸印成。画家和测绘者登上多座高楼，分段记录再拼合，局部透视并不完全一致。",
+      "analysis": {
+        "structure": "顺着大运河看，水面始终留出一条浅色的弯道。即使视点换了，读者还能沿着这条线穿城。",
+        "borrow": "拼接分区写生时，先对准跨过两张纸的河岸，再处理各自的屋顶。",
+        "application": "给老城步行图配一幅全景，用接缝标出换视点的位置，另附有比例尺的路线图。"
+      },
+      "writing": {
+        "author": "codex",
+        "referenceSources": [
+          "https://www.clevelandart.org/art/1949.565",
+          "https://openaccess-api.clevelandart.org/api/artworks/127250",
+          "https://www.clevelandart.org/open-access",
+          "https://creativecommons.org/publicdomain/zero/1.0/",
+          "https://openaccess-cdn.clevelandart.org/1949.565/1949.565_print.jpg"
+        ],
+        "generatedAt": "2026-12-15T02:32:46.893Z",
+        "inputHash": "f7088eb3da295cdc7944c40f7bbbcee836ab6f873dfd21921eb7654412902bf0"
+      },
+      "addedAt": "2026-12-20T03:07:19.265Z"
+    },
+    {
+      "id": "cma-bonington-doge-1985-56",
+      "title": "水上望总督宫",
+      "titleOriginal": "The Doge's Palace, Venice",
+      "creator": "理查德·帕克斯·博宁顿",
+      "year": "1826年",
+      "category": "time-space",
+      "methods": [
+        "前景遮挡",
+        "明暗对照"
+      ],
+      "topics": [
+        "威尼斯",
+        "水岸"
+      ],
+      "sourceUrl": "https://www.clevelandart.org/art/1985.56",
+      "locations": {
+        "collection": {
+          "id": "cleveland-museum-of-art",
+          "name": "克利夫兰艺术博物馆",
+          "region": "美国俄亥俄州克利夫兰市",
+          "note": "纸板油画，馆藏编号 1985.56。",
+          "mapQuery": "Cleveland Museum of Art, 11150 East Boulevard, Cleveland, Ohio, USA",
+          "sourceUrl": "https://www.clevelandart.org/art/1985.56",
+          "verification": "source",
+          "checkedAt": "2026-12-15"
+        },
+        "depicted": [
+          {
+            "id": "doges-palace-venice",
+            "name": "总督宫",
+            "region": "意大利威尼斯",
+            "note": "画家从附近潟湖的船上望向总督宫。地图标示建筑，停船点未详。",
+            "mapQuery": "Palazzo Ducale, Venice, Italy",
+            "sourceUrl": "https://www.clevelandart.org/art/1985.56",
+            "verification": "source",
+            "checkedAt": "2026-12-15"
+          },
+          {
+            "id": "venetian-lagoon",
+            "name": "威尼斯潟湖",
+            "region": "意大利威尼斯",
+            "note": "馆方记载博宁顿从潟湖里停泊的小船上写生。画面近处是总督宫前的水面，具体船位未知。",
+            "mapQuery": "Laguna di Venezia, Venezia, Italia",
+            "sourceUrl": "https://www.clevelandart.org/art/1985.56",
+            "checkedAt": "2026-12-17",
+            "verification": "source"
+          }
+        ]
+      },
+      "imageKey": "cma-bonington-doge-1985-56.jpg",
+      "width": 3400,
+      "height": 2816,
+      "rights": {
+        "label": "公有领域图像 · CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "The Doge's Palace, Venice, 1826. Richard Parkes Bonington (British, 1802–1828). Oil on millboard; framed: 53.5 x 61 x 6 cm (21 1/16 x 24 x 2 3/8 in.); unframed: 35.5 x 42.7 cm (14 x 16 13/16 in.). The Cleveland Museum of Art, John L. Severance Fund, 1985.56",
+        "usage": "采用馆方开放的印刷级 JPEG 原图，保留馆藏署名。"
+      },
+      "observation": "右边的宫殿露出一排尖拱，下方被船篷挡住。白帆挨着高高的桅杆，帆尖上方是一大片亮云。",
+      "evidence": "馆方将这幅纸板油画记为博宁顿在总督宫附近的潟湖里，从停泊的小船上画下的习作。",
+      "analysis": {
+        "structure": "宫殿在画面右端，船却横穿了它的底楼。视线从船篷上沿越过去，才看见岸上那排拱。",
+        "borrow": "要交代观看者离岸有多近，可以让船舷切过岸边建筑的底层，保留上层作参照。",
+        "application": "为水上巴士做停靠站图，画一幅乘客将要看见的侧影，突出船篷上方还能辨认的窗列。"
+      },
+      "writing": {
+        "author": "codex",
+        "referenceSources": [
+          "https://www.clevelandart.org/art/1985.56",
+          "https://openaccess-api.clevelandart.org/api/artworks/152765",
+          "https://www.clevelandart.org/open-access",
+          "https://creativecommons.org/publicdomain/zero/1.0/",
+          "https://openaccess-cdn.clevelandart.org/1985.56/1985.56_print.jpg"
+        ],
+        "generatedAt": "2026-12-15T02:32:46.893Z",
+        "inputHash": "43de939c43135105e0cda2d0acae601af4b969799af55827921770291c7e33c4"
+      },
+      "addedAt": "2026-12-20T03:07:19.265Z"
+    },
+    {
+      "id": "cma-naya-moonlight-2009-350",
+      "title": "从圣马可广场望向月下的圣乔治马焦雷岛",
+      "titleOriginal": "Venice: Saint Mark's Looking toward San Giorgio Maggiore, in Moonlight",
+      "creator": "卡洛·纳亚",
+      "year": "约1870年",
+      "category": "time-space",
+      "methods": [
+        "框景",
+        "暗房加工"
+      ],
+      "topics": [
+        "威尼斯",
+        "月光"
+      ],
+      "sourceUrl": "https://www.clevelandart.org/art/2009.350",
+      "locations": {
+        "collection": {
+          "id": "cleveland-museum-of-art",
+          "name": "克利夫兰艺术博物馆",
+          "region": "美国俄亥俄州克利夫兰市",
+          "note": "蛋白银盐印相，馆藏编号 2009.350。",
+          "mapQuery": "Cleveland Museum of Art, 11150 East Boulevard, Cleveland, Ohio, USA",
+          "sourceUrl": "https://www.clevelandart.org/art/2009.350",
+          "verification": "source",
+          "isImpression": true,
+          "checkedAt": "2026-12-15"
+        },
+        "depicted": [
+          {
+            "id": "piazza-san-marco",
+            "name": "圣马可广场临水一侧",
+            "region": "意大利威尼斯",
+            "note": "馆方说明指认圣马可广场，月色经过暗房加工。",
+            "mapQuery": "Piazza San Marco, Venice, Italy",
+            "sourceUrl": "https://www.clevelandart.org/art/2009.350",
+            "verification": "source",
+            "checkedAt": "2026-12-15"
+          },
+          {
+            "id": "san-giorgio-maggiore",
+            "name": "圣乔治马焦雷岛",
+            "region": "意大利威尼斯",
+            "note": "馆方题名标明隔水望向圣乔治马焦雷，地图指向远景。",
+            "mapQuery": "San Giorgio Maggiore, Venice, Italy",
+            "sourceUrl": "https://www.clevelandart.org/art/2009.350",
+            "verification": "source",
+            "checkedAt": "2026-12-15"
+          },
+          {
+            "id": "doges-palace-venice",
+            "name": "总督宫",
+            "region": "意大利威尼斯",
+            "note": "馆方图像说明将左侧带有拱廊和菱形花纹的建筑辨认为总督宫。",
+            "mapQuery": "Palazzo Ducale, Venice, Italy",
+            "sourceUrl": "https://www.clevelandart.org/art/2009.350",
+            "checkedAt": "2026-12-17",
+            "verification": "source"
+          }
+        ]
+      },
+      "imageKey": "cma-naya-moonlight-2009-350.jpg",
+      "width": 3400,
+      "height": 2674,
+      "rights": {
+        "label": "公有领域图像 · CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "Venice: Saint Mark's Looking toward San Giorgio Maggiore, in Moonlight, c. 1870. Carlo Naya (Italian, 1816–1882). Albumen print; image: 42.3 x 53.7 cm (16 5/8 x 21 1/8 in.); paper: 42.3 x 53.7 cm (16 5/8 x 21 1/8 in.); matted: 61 x 76.2 cm (24 x 30 in.). The Cleveland Museum of Art, Dudley P. Allen Fund, 2009.350",
+        "usage": "采用馆方开放的印刷级 JPEG 原图，保留馆藏署名。"
+      },
+      "observation": "两根高柱立在水边。右侧的灯沿着柱廊排开，水上横着一条深色的船，远处能看见钟楼和圆顶。",
+      "evidence": "馆方说明纳亚在白天拍摄，暗房里调整曝光，又在底片上手绘灯火和部分高光。云后的太阳在印相里成了月亮。",
+      "analysis": {
+        "structure": "近处的两根柱子框住对岸的建筑，船身把两边接起来。最亮的水面偏在左侧，让人顺着明暗再看一遍这段距离。",
+        "borrow": "给经过加工的照片加注释时，把原来的拍摄条件与后加的光线分开写。",
+        "application": "在城市摄影展里把白天拍摄和夜景效果并列标在时间轴上，用局部放大图指出手绘灯光。"
+      },
+      "writing": {
+        "author": "codex",
+        "referenceSources": [
+          "https://www.clevelandart.org/art/2009.350",
+          "https://openaccess-api.clevelandart.org/api/artworks/167673",
+          "https://www.clevelandart.org/open-access",
+          "https://creativecommons.org/publicdomain/zero/1.0/",
+          "https://openaccess-cdn.clevelandart.org/2009.350/2009.350_print.jpg"
+        ],
+        "generatedAt": "2026-12-15T02:32:46.893Z",
+        "inputHash": "ab80186d1db727a9d005110b85a4768ab971c5403ead5d5fed74b6c58e1cd3d1"
+      },
+      "addedAt": "2026-12-20T03:07:19.265Z"
+    },
+    {
       "id": "nps-grand-canyon-stratigraphic-column-2021",
       "title": "大峡谷地质地层柱状剖面图（2021年修订版）",
       "titleOriginal": "2021 Revised NPS Geologic Stratigraphic Column of the Grand Canyon",
@@ -10120,6 +10372,19 @@
   ],
   "batches": [
     {
+      "id": "daily-2026-12-20",
+      "date": "2026-12-20",
+      "featuredIds": [
+        "cma-barbari-venice-1949-565",
+        "cma-bonington-doge-1985-56",
+        "cma-naya-moonlight-2009-350"
+      ],
+      "status": "published",
+      "count": 3,
+      "createdAt": "2026-12-20T03:07:19.265Z",
+      "queueId": "queue-venice-viewpoints"
+    },
+    {
       "id": "daily-2026-12-18",
       "date": "2026-12-18",
       "featuredIds": [
@@ -10802,5 +11067,5 @@
       "createdAt": "2026-10-22T04:49:27.635Z"
     }
   ],
-  "latestSuccess": "2026-12-18T00:06:33.981Z"
+  "latestSuccess": "2026-12-20T03:07:19.265Z"
 }
