@@ -1052,6 +1052,420 @@
           "addedAt": "2026-12-17T05:09:41.725Z"
         }
       ]
+    },
+    {
+      "id": "queue-river-translations",
+      "notBefore": "2026-12-24",
+      "title": "河流如何变成山水",
+      "approvedBy": "codex",
+      "featuredIds": [
+        "cma-han-river-bottle-1986-86",
+        "cma-shitao-qinhuai-1966-31-8",
+        "cma-legros-sunrise-1945-311"
+      ],
+      "artworks": [
+        {
+          "id": "cma-han-river-bottle-1986-86",
+          "title": "汉江山水方瓶",
+          "titleOriginal": "Square-shaped Bottle with the Scenery of the Han River",
+          "creator": "未知（朝鲜王朝工匠）",
+          "year": "19世纪",
+          "category": "art",
+          "methods": [
+            "青花山水",
+            "方器构成"
+          ],
+          "topics": [
+            "汉江",
+            "朝鲜白瓷"
+          ],
+          "sourceUrl": "https://www.clevelandart.org/art/1986.86",
+          "locations": {
+            "collection": {
+              "id": "cleveland-museum-of-art",
+              "name": "克利夫兰艺术博物馆",
+              "region": "美国俄亥俄州克利夫兰市",
+              "note": "馆藏青花釉下彩方瓶，图像对应完整实物，馆藏编号1986.86。",
+              "mapQuery": "Cleveland Museum of Art, 11150 East Boulevard, Cleveland, Ohio, USA",
+              "sourceUrl": "https://www.clevelandart.org/art/1986.86",
+              "verification": "source",
+              "checkedAt": "2026-12-20"
+            },
+            "depicted": [
+              {
+                "id": "han-river-seoul",
+                "name": "汉江",
+                "region": "韩国首尔特别市",
+                "note": "馆方说明瓶上山水描绘汉江这一穿过首尔中心的河流，画面为概括景色，未核实具体机位。",
+                "mapQuery": "Han River, Seoul, South Korea",
+                "sourceUrl": "https://www.clevelandart.org/art/1986.86",
+                "verification": "source",
+                "checkedAt": "2026-12-20"
+              }
+            ]
+          },
+          "imageKey": "cma-han-river-bottle-1986-86.jpg",
+          "width": 3400,
+          "height": 3097,
+          "rights": {
+            "label": "公有领域图像 · CC0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "credit": "Square-shaped Bottle with the Scenery of the Han River, 1800s. Korea, Joseon dynasty (1392–1910). Porcelain with underglaze cobalt blue decoration. The Cleveland Museum of Art, Leonard C. Hanna Jr. Fund, 1986.86",
+            "usage": "采用馆方开放的印刷级 JPEG 原图，保留馆藏署名。"
+          },
+          "observation": "白色方形瓶身收进短颈，正面以钴蓝画出尖峰、岩岸、树枝和水面，瓶底两侧各有一只小鸟，四周可见连续的蓝线和卷草纹。",
+          "evidence": "馆方说明瓶上景色为汉江，并将器物记为19世纪朝鲜王朝青花釉下彩瓷；页面未列作者。",
+          "analysis": {
+            "structure": "方形轮廓把山水压进一块平面，颈部和肩部的水平蓝线形成清晰边界。",
+            "borrow": "把真实河流的山石和水面转译成可绕器物转折的蓝色线条，观察平面图样如何适应立体边缘。",
+            "application": "为水杯或收纳盒制作连续图案时，先画出四个面的折线，再让山峰和枝叶跨面连接，检查转角处的比例。"
+          },
+          "writing": {
+            "author": "codex",
+            "referenceSources": [
+              "https://www.clevelandart.org/art/1986.86",
+              "https://openaccess-api.clevelandart.org/api/artworks/153402",
+              "https://www.clevelandart.org/open-access",
+              "https://creativecommons.org/publicdomain/zero/1.0/",
+              "https://openaccess-cdn.clevelandart.org/1986.86/1986.86_print.jpg"
+            ],
+            "generatedAt": "2026-12-20T05:10:04.000Z",
+            "inputHash": "14514b0abdf7d7d2fe1def28e87060e67feb31a59684fb5beb4235753e8deb8d"
+          },
+          "addedAt": "2026-12-20T05:10:04.000Z"
+        },
+        {
+          "id": "cma-shitao-qinhuai-1966-31-8",
+          "title": "秦淮河旧游册页",
+          "titleOriginal": "Reminiscences of Qinhuai River",
+          "creator": "石涛（1642–1707）",
+          "year": "约1695年",
+          "category": "art",
+          "methods": [
+            "水墨设色",
+            "册页"
+          ],
+          "topics": [
+            "秦淮河",
+            "山水画"
+          ],
+          "sourceUrl": "https://www.clevelandart.org/art/1966.31.8",
+          "locations": {
+            "collection": {
+              "id": "cleveland-museum-of-art",
+              "name": "克利夫兰艺术博物馆",
+              "region": "美国俄亥俄州克利夫兰市",
+              "note": "纸本设色册页，图像对应馆藏编号1966.31.8的单页实物。",
+              "mapQuery": "Cleveland Museum of Art, 11150 East Boulevard, Cleveland, Ohio, USA",
+              "sourceUrl": "https://www.clevelandart.org/art/1966.31.8",
+              "verification": "source",
+              "checkedAt": "2026-12-20"
+            },
+            "depicted": [
+              {
+                "id": "qinhuai-river-nanjing",
+                "name": "秦淮河",
+                "region": "中国江苏省南京市",
+                "note": "馆方说明此册页与沿秦淮河访问六朝古迹的旅程有关，画面保留历史化山水，未核实具体机位。",
+                "mapQuery": "Qinhuai River, Nanjing, Jiangsu, China",
+                "sourceUrl": "https://www.clevelandart.org/art/1966.31.8",
+                "verification": "source",
+                "checkedAt": "2026-12-20"
+              }
+            ]
+          },
+          "imageKey": "cma-shitao-qinhuai-1966-31-8.jpg",
+          "width": 3037,
+          "height": 3400,
+          "rights": {
+            "label": "公有领域图像 · CC0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "credit": "Reminiscences of Qinhuai River (秦淮憶舊圖冊), c. 1695. Shitao (Chinese, 1642–1707). Album leaf; ink and color on Song paper; image: 25.5 x 20.2 cm; overall: 33 x 24.3 cm. The Cleveland Museum of Art, John L. Severance Fund, 1966.31.8",
+            "usage": "采用馆方开放的印刷级 JPEG 原图，保留馆藏署名。"
+          },
+          "observation": "山体从画面下方陡然升起，墨色和赭色沿着垂直皴线叠出岩壁。下方一叶小舟载着白衣人物，淡色水面从山脚向右展开，左上和边缘留有题字与朱印。",
+          "evidence": "馆方将其记录为石涛册页，并说明作品约作于1695年，画中人物沿秦淮河访问六朝古迹；这是画中地点的来源，未推断具体视角。",
+          "analysis": {
+            "structure": "高耸山体占据中心，浅色河面和小舟把视线压在底部，题字与印章形成上方的平衡。",
+            "borrow": "让一处很小的行舟承载尺度，把山壁的垂直笔触和河面留白放在同一张纸上。",
+            "application": "画旅行路线时可用大块地形和一个小标记建立尺度关系，再用留白表示河面或未测区域。"
+          },
+          "writing": {
+            "author": "codex",
+            "referenceSources": [
+              "https://www.clevelandart.org/art/1966.31.8",
+              "https://openaccess-api.clevelandart.org/api/artworks/142579",
+              "https://www.clevelandart.org/open-access",
+              "https://creativecommons.org/publicdomain/zero/1.0/",
+              "https://openaccess-cdn.clevelandart.org/1966.31.8/1966.31.8_print.jpg"
+            ],
+            "generatedAt": "2026-12-20T05:10:04.000Z",
+            "inputHash": "b917404ccac4a715ff8a235ce39c64429223c6cedb8edef2f95fb3e7a13e997c"
+          },
+          "addedAt": "2026-12-20T05:10:04.000Z"
+        },
+        {
+          "id": "cma-legros-sunrise-1945-311",
+          "title": "日出前的林间空地",
+          "titleOriginal": "Landscape: Sunrise",
+          "creator": "阿尔方斯·勒格罗（1837–1911）",
+          "year": "约1857–1911年",
+          "category": "graphic",
+          "methods": [
+            "干点刻线",
+            "明暗留白"
+          ],
+          "topics": [
+            "树林",
+            "路径"
+          ],
+          "sourceUrl": "https://www.clevelandart.org/art/1945.311",
+          "locations": {
+            "collection": {
+              "id": "cleveland-museum-of-art",
+              "name": "克利夫兰艺术博物馆",
+              "region": "美国俄亥俄州克利夫兰市",
+              "note": "干点刻版画印本，图像对应馆藏编号1945.311的纸本印本。",
+              "mapQuery": "Cleveland Museum of Art, 11150 East Boulevard, Cleveland, Ohio, USA",
+              "isImpression": true,
+              "sourceUrl": "https://www.clevelandart.org/art/1945.311",
+              "verification": "source",
+              "checkedAt": "2026-12-20"
+            }
+          },
+          "imageKey": "cma-legros-sunrise-1945-311.jpg",
+          "width": 3400,
+          "height": 2190,
+          "rights": {
+            "label": "公有领域图像 · CC0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "credit": "Landscape: Sunrise, c. 1857–1911. Alphonse Legros (French, 1837–1911). Drypoint. The Cleveland Museum of Art, Mr. and Mrs. Lewis B. Williams Collection, 1945.311",
+            "usage": "采用馆方开放的印刷级 JPEG 原图，保留馆藏署名。"
+          },
+          "observation": "深色树丛从左右包住一块开阔地，细密交叉线覆盖前景和树冠。中央路径向远处平坦地平线收窄，天空占据上半幅，右下角留有签名。",
+          "evidence": "馆方将此件记为勒格罗的干点刻版画，标题指向日出景象，但未提供可核实的具体地理地点。",
+          "analysis": {
+            "structure": "两侧树丛构成窄入口，路径和地平线把空白天空拉向中远景。",
+            "borrow": "用刻线密度区分树叶、草地和天空，把光线作为没有刻线的区域保留下来。",
+            "application": "做单色路线图时，可用线条密度表达遮蔽物，把开阔区留白，避免用颜色替代空间层级。"
+          },
+          "writing": {
+            "author": "codex",
+            "referenceSources": [
+              "https://www.clevelandart.org/art/1945.311",
+              "https://openaccess-api.clevelandart.org/api/artworks/124335",
+              "https://www.clevelandart.org/open-access",
+              "https://creativecommons.org/publicdomain/zero/1.0/",
+              "https://openaccess-cdn.clevelandart.org/1945.311/1945.311_print.jpg"
+            ],
+            "generatedAt": "2026-12-20T05:10:04.000Z",
+            "inputHash": "7a2eb72ddf9df09b22e2e65377aa37cb1682c5819cce07cc21c3701c679fdde1"
+          },
+          "addedAt": "2026-12-20T05:10:04.000Z"
+        }
+      ],
+      "approvedAt": "2026-12-20T05:10:04.000Z"
+    },
+    {
+      "id": "queue-horizon-light",
+      "notBefore": "2026-12-25",
+      "title": "地平线上的光怎样分层",
+      "approvedBy": "codex",
+      "featuredIds": [
+        "cma-cezanne-brook-1958-20",
+        "cma-martin-landscape-1946-291",
+        "cma-jacque-landscape-1921-1463"
+      ],
+      "artworks": [
+        {
+          "id": "cma-cezanne-brook-1958-20",
+          "title": "溪流的色块",
+          "titleOriginal": "The Brook",
+          "creator": "保罗·塞尚（1839–1906）",
+          "year": "约1895–1900年",
+          "category": "art",
+          "methods": [
+            "油彩笔触",
+            "色面叠置"
+          ],
+          "topics": [
+            "溪流",
+            "树丛"
+          ],
+          "sourceUrl": "https://www.clevelandart.org/art/1958.20",
+          "locations": {
+            "collection": {
+              "id": "cleveland-museum-of-art",
+              "name": "克利夫兰艺术博物馆",
+              "region": "美国俄亥俄州克利夫兰市",
+              "note": "布面油画，图像对应馆藏编号1958.20的完整实物。",
+              "mapQuery": "Cleveland Museum of Art, 11150 East Boulevard, Cleveland, Ohio, USA",
+              "sourceUrl": "https://www.clevelandart.org/art/1958.20",
+              "verification": "source",
+              "checkedAt": "2026-12-20"
+            },
+            "depicted": [
+              {
+                "id": "arc-river-aix-en-provence",
+                "name": "阿克河谷",
+                "region": "法国普罗旺斯地区艾克斯附近",
+                "note": "馆方说明画面描绘艾克斯附近、向东南流经的阿克河谷，未提供具体取景点。",
+                "mapQuery": "Arc River, Aix-en-Provence, France",
+                "sourceUrl": "https://www.clevelandart.org/art/1958.20",
+                "verification": "source",
+                "checkedAt": "2026-12-20"
+              }
+            ]
+          },
+          "imageKey": "cma-cezanne-brook-1958-20.jpg",
+          "width": 3400,
+          "height": 2460,
+          "rights": {
+            "label": "公有领域图像 · CC0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "credit": "The Brook, c. 1895–1900. Paul Cezanne (French, 1839–1906). Oil on fabric; framed: 74.9 x 97.2 cm; unframed: 59.2 x 81 cm. The Cleveland Museum of Art, Bequest of Leonard C. Hanna Jr., 1958.20",
+            "usage": "采用馆方开放的印刷级 JPEG 原图，保留馆藏署名。"
+          },
+          "observation": "蓝绿和浅橙色笔触组成一条弯曲溪流，深色树干从左右上方伸入画面。左侧树丛较密，右侧露出天空，水面反射周围的色块。",
+          "evidence": "馆方说明画面描绘普罗旺斯艾克斯附近的阿克河谷，并以不同色调的笔触组织树叶、枝干和溪流，而不是先勾轮廓。",
+          "analysis": {
+            "structure": "溪流从前景向中景收束，树枝在上方形成框架，水面反光把左右色块重新连接。",
+            "borrow": "用相邻色块而非轮廓线区分水、树叶和枝干，观察色彩如何承担空间分界。",
+            "application": "制作环境导览图时，可先用色面标出水体和植被，再以少量线条补充路径与边界。"
+          },
+          "writing": {
+            "author": "codex",
+            "referenceSources": [
+              "https://www.clevelandart.org/art/1958.20",
+              "https://openaccess-api.clevelandart.org/api/artworks/135173",
+              "https://www.clevelandart.org/open-access",
+              "https://creativecommons.org/publicdomain/zero/1.0/",
+              "https://openaccess-cdn.clevelandart.org/1958.20/1958.20_print.jpg"
+            ],
+            "generatedAt": "2026-12-20T05:10:04.000Z",
+            "inputHash": "6bb35aeb68d003512cac4fccdfbcb47ad4cb66f08a61d0b25e631f247f7b06f7"
+          },
+          "addedAt": "2026-12-20T05:10:04.000Z"
+        },
+        {
+          "id": "cma-martin-landscape-1946-291",
+          "title": "低丘与薄云",
+          "titleOriginal": "Landscape",
+          "creator": "霍默·道奇·马丁（1836–1897）",
+          "year": "1896年",
+          "category": "art",
+          "methods": [
+            "水彩渲染",
+            "远近色阶"
+          ],
+          "topics": [
+            "丘陵",
+            "地平线"
+          ],
+          "sourceUrl": "https://www.clevelandart.org/art/1946.291",
+          "locations": {
+            "collection": {
+              "id": "cleveland-museum-of-art",
+              "name": "克利夫兰艺术博物馆",
+              "region": "美国俄亥俄州克利夫兰市",
+              "note": "纸本水彩，图像对应馆藏编号1946.291的完整实物。",
+              "mapQuery": "Cleveland Museum of Art, 11150 East Boulevard, Cleveland, Ohio, USA",
+              "sourceUrl": "https://www.clevelandart.org/art/1946.291",
+              "verification": "source",
+              "checkedAt": "2026-12-20"
+            }
+          },
+          "imageKey": "cma-martin-landscape-1946-291.jpg",
+          "width": 3400,
+          "height": 2430,
+          "rights": {
+            "label": "公有领域图像 · CC0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "credit": "Landscape, 1896. Homer Dodge Martin (American, 1836–1897). Watercolor; overall: 24.8 x 34.4 cm. The Cleveland Museum of Art, In memory of Ralph King, gift of Mrs. Ralph King; Ralph T. Woods, Charles G. King; and Frances King Schafer, 1946.291",
+            "usage": "采用馆方开放的印刷级 JPEG 原图，保留馆藏署名。"
+          },
+          "observation": "天空以浅蓝、灰和淡粉色的透明水彩铺开，中央低矮灰岩被红褐与深绿色植被围住。远处地形压成一条细蓝线，右下角有签名和日期。",
+          "evidence": "馆方将此件记为马丁1896年的水彩画，页面未指明画中具体地点。",
+          "analysis": {
+            "structure": "大面积天空压低地形，中央岩块和细地平线把视线固定在中远景。",
+            "borrow": "让透明色层叠出天气和距离，不用硬边线分隔每一块地形。",
+            "application": "设计天气图例时可用半透明色层表示不确定边界，把明确的地标留在较低对比度的背景中。"
+          },
+          "writing": {
+            "author": "codex",
+            "referenceSources": [
+              "https://www.clevelandart.org/art/1946.291",
+              "https://openaccess-api.clevelandart.org/api/artworks/124812",
+              "https://www.clevelandart.org/open-access",
+              "https://creativecommons.org/publicdomain/zero/1.0/",
+              "https://openaccess-cdn.clevelandart.org/1946.291/1946.291_print.jpg"
+            ],
+            "generatedAt": "2026-12-20T05:10:04.000Z",
+            "inputHash": "662ae3aaa855d8204ab29d9aee8ec8848c334aebdfbc829ad4957cf71d29119f"
+          },
+          "addedAt": "2026-12-20T05:10:04.000Z"
+        },
+        {
+          "id": "cma-jacque-landscape-1921-1463",
+          "title": "树荫下的弯路",
+          "titleOriginal": "Landscape",
+          "creator": "夏尔-埃米尔·雅克（1813–1894）",
+          "year": "1864年",
+          "category": "graphic",
+          "methods": [
+            "蚀刻排线",
+            "路径引导"
+          ],
+          "topics": [
+            "乡野",
+            "树木"
+          ],
+          "sourceUrl": "https://www.clevelandart.org/art/1921.1463",
+          "locations": {
+            "collection": {
+              "id": "cleveland-museum-of-art",
+              "name": "克利夫兰艺术博物馆",
+              "region": "美国俄亥俄州克利夫兰市",
+              "note": "蚀刻版画印本，图像对应馆藏编号1921.1463的纸本印本。",
+              "mapQuery": "Cleveland Museum of Art, 11150 East Boulevard, Cleveland, Ohio, USA",
+              "isImpression": true,
+              "sourceUrl": "https://www.clevelandart.org/art/1921.1463",
+              "verification": "source",
+              "checkedAt": "2026-12-20"
+            }
+          },
+          "imageKey": "cma-jacque-landscape-1921-1463.jpg",
+          "width": 3400,
+          "height": 2307,
+          "rights": {
+            "label": "公有领域图像 · CC0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "credit": "Landscape, 1864. Charles-Émile Jacque (French, 1813–1894). Etching. The Cleveland Museum of Art, Gift of Leonard C. Hanna Jr., 1921.1463",
+            "usage": "采用馆方开放的印刷级 JPEG 原图，保留馆藏署名。"
+          },
+          "observation": "弯曲小路从左下向中央树木靠近，右侧大树形成阴影，远处有小屋和栅栏。细碎排线画出草地与树冠，天空中散着几只鸟，人物、牛和羊位于中景。",
+          "evidence": "馆方将此件记为雅克1864年的蚀刻版画，页面描述了乡野景物但未给出具体地点。",
+          "analysis": {
+            "structure": "路径、中央高树和右侧树冠组成三段式纵深，人物和牲畜把景物尺度压低。",
+            "borrow": "用同方向短线织出草地和树叶，再让一条弯路穿过线性纹理成为阅读主轴。",
+            "application": "绘制公园导视图时，可用一条弯曲主路径串起树荫、开阔地和服务点，并用少量小人形标示尺度。"
+          },
+          "writing": {
+            "author": "codex",
+            "referenceSources": [
+              "https://www.clevelandart.org/art/1921.1463",
+              "https://openaccess-api.clevelandart.org/api/artworks/102827",
+              "https://www.clevelandart.org/open-access",
+              "https://creativecommons.org/publicdomain/zero/1.0/",
+              "https://openaccess-cdn.clevelandart.org/1921.1463/1921.1463_print.jpg"
+            ],
+            "generatedAt": "2026-12-20T05:10:04.000Z",
+            "inputHash": "a70e7d2b4cb7498912a1ba434ed03dcb88d019cf450cdc54a82eb5c7f1214b46"
+          },
+          "addedAt": "2026-12-20T05:10:04.000Z"
+        }
+      ],
+      "approvedAt": "2026-12-20T05:10:04.000Z"
     }
   ]
 }
