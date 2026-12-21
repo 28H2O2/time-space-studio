@@ -1278,6 +1278,171 @@
         }
       ],
       "approvedAt": "2026-12-20T05:10:04.000Z"
+    },
+    {
+      "id": "queue-routes-genealogy-valley",
+      "notBefore": "2026-12-26",
+      "title": "路线、谱系与河谷",
+      "approvedBy": "codex",
+      "featuredIds": [
+        "ts-carey-persia",
+        "loc-tanner-us-98688302",
+        "saam-cropsey-catskill-creek-1966-50"
+      ],
+      "artworks": [
+        {
+          "id": "loc-tanner-us-98688302",
+          "title": "美国东部的道路与运河图",
+          "titleOriginal": "United States",
+          "creator": "Henry Schenck Tanner",
+          "year": "1835年",
+          "category": "time-space",
+          "methods": [
+            "州界分区",
+            "道路网络",
+            "运河标注"
+          ],
+          "topics": [
+            "美国东部",
+            "铁路地图",
+            "交通"
+          ],
+          "sourceUrl": "https://www.loc.gov/item/98688302/",
+          "locations": {
+            "collection": {
+              "id": "library-of-congress-geography-map-division",
+              "name": "美国国会图书馆地理与地图部",
+              "region": "美国华盛顿哥伦比亚特区",
+              "note": "Henry Schenck Tanner《United States》，1835年，馆藏号 G3700 1835 .T3；本图为该地图印本的数字图像。",
+              "mapQuery": "Library of Congress Geography and Map Division, Washington, DC, USA",
+              "sourceUrl": "https://www.loc.gov/item/98688302/",
+              "verification": "source",
+              "isImpression": true,
+              "checkedAt": "2026-12-21"
+            },
+            "depicted": [
+              {
+                "id": "eastern-united-states",
+                "name": "美国东部",
+                "region": "美国东部",
+                "note": "馆方说明该图覆盖美国东半部，标示州界、城市、道路、运河与铁路；地图没有提供更精确的单一观察点。",
+                "mapQuery": "Eastern United States",
+                "sourceUrl": "https://www.loc.gov/item/98688302/",
+                "verification": "source",
+                "checkedAt": "2026-12-21"
+              }
+            ]
+          },
+          "imageKey": "loc-tanner-us-98688302.jpg",
+          "width": 3754,
+          "height": 4729,
+          "rights": {
+            "label": "公有领域 · Library of Congress 开放使用说明",
+            "url": "https://www.loc.gov/legal/",
+            "credit": "Henry Schenck Tanner, United States, 1835. Library of Congress Geography and Map Division, call number G3700 1835 .T3.",
+            "usage": "依据馆方条目与 Rights Advisory 下载高分辨率 TIFF，转换为 JPEG；未裁剪，仅保留原图内容。"
+          },
+          "observation": "竖幅地图以美国东部为主体，州界、湖泊、河流和海岸线密集交错。纽约、宾夕法尼亚、弗吉尼亚等州名横跨版面，东北部和大湖区的道路、运河与铁路标记最密，右下角留有图例与比例尺。",
+          "evidence": "Library of Congress 条目标为 Henry Schenck Tanner 1835 年地图，说明覆盖美国东半部并显示道路、运河、铁路、州界和城市。页面列出地理与地图部为保存机构，并说明数字化地图在无 Rights Advisory 时可自由使用。",
+          "analysis": {
+            "structure": "州界把版面切成相互嵌接的区域，湖泊和海岸线形成大片留白，交通线沿河谷和海岸汇聚。",
+            "borrow": "把网络关系压进地理底图时，先保留边界和水系，再用不同线型叠加道路、运河与铁路。",
+            "application": "制作区域交通史图时，可用底色区分行政区，用线型区分交通方式，并把图例放在不遮挡主要线路的边缘。"
+          },
+          "writing": {
+            "author": "codex",
+            "referenceSources": [
+              "https://www.loc.gov/item/98688302/",
+              "https://www.loc.gov/resource/g3700.rr000030/",
+              "https://www.loc.gov/legal/",
+              "https://tile.loc.gov/storage-services/master/gmd/gmd370/g3700/g3700/rr000030.tif"
+            ],
+            "generatedAt": "2026-12-21T05:10:23.000Z",
+            "inputHash": "7bd1b31bf1c9a917ed9541839f63d32c991eb9678720c8bbb95127ea23ac75a6"
+          },
+          "addedAt": "2026-12-21T05:10:23.000Z"
+        },
+        {
+          "id": "saam-cropsey-catskill-creek-1966-50",
+          "title": "暴雨后的卡茨基尔溪",
+          "titleOriginal": "Catskill Creek",
+          "creator": "Jasper Francis Cropsey",
+          "year": "1850年",
+          "category": "art",
+          "methods": [
+            "低地平线",
+            "暖冷色对照",
+            "河谷框景"
+          ],
+          "topics": [
+            "河谷",
+            "卡茨基尔山",
+            "风暴后的光"
+          ],
+          "sourceUrl": "https://americanart.si.edu/artwork/catskill-creek-5974",
+          "locations": {
+            "collection": {
+              "id": "smithsonian-american-art-museum",
+              "name": "史密森尼美国艺术博物馆",
+              "region": "美国华盛顿哥伦比亚特区",
+              "note": "Jasper Francis Cropsey《Catskill Creek》，1850年，布面油画，馆藏编号 1966.50。",
+              "mapQuery": "Smithsonian American Art Museum, 8th and G Streets NW, Washington, DC, USA",
+              "sourceUrl": "https://americanart.si.edu/artwork/catskill-creek-5974",
+              "verification": "source",
+              "checkedAt": "2026-12-21"
+            },
+            "depicted": [
+              {
+                "id": "catskill-creek",
+                "name": "卡茨基尔溪",
+                "region": "美国纽约州卡茨基尔地区",
+                "note": "馆方题名与说明均指向 Catskill Creek；画面呈现溪流、山地和暴雨后的天空，未声称具体取景点。",
+                "mapQuery": "Catskill Creek, New York, USA",
+                "sourceUrl": "https://americanart.si.edu/artwork/catskill-creek-5974",
+                "verification": "source",
+                "checkedAt": "2026-12-21"
+              },
+              {
+                "id": "catskill-mountains",
+                "name": "卡茨基尔山",
+                "region": "美国纽约州",
+                "note": "馆方主题字段标注 Catskill Mountains，画面中部为山脊和溪谷。",
+                "mapQuery": "Catskill Mountains, New York, USA",
+                "sourceUrl": "https://americanart.si.edu/artwork/catskill-creek-5974",
+                "verification": "source",
+                "checkedAt": "2026-12-21"
+              }
+            ]
+          },
+          "imageKey": "saam-cropsey-catskill-creek-1966-50.jpg",
+          "width": 2600,
+          "height": 1742,
+          "rights": {
+            "label": "公有领域 · Smithsonian American Art Museum",
+            "url": "https://americanart.si.edu/artwork/catskill-creek-5974",
+            "credit": "Jasper Francis Cropsey, Catskill Creek, 1850, oil on canvas, Smithsonian American Art Museum, Museum purchase, 1966.50.",
+            "usage": "采用馆方页面提供的高分辨率公开图像；页面标明 Free to use，图像按比例转换为 JPEG，未裁剪。"
+          },
+          "observation": "溪流从前景向远处收窄，暗色水面占据下方。两岸树木和灌木形成不规则边框，右侧高树向上伸展；中景山脊压在橙紫色云层下，左侧天空透出一片暖光。",
+          "evidence": "Smithsonian American Art Museum 条目将作品记为 Jasper Francis Cropsey 1850 年的布面油画，馆藏号 1966.50，主题包含河流、纽约州和 Catskill Mountains。馆方说明画家曾在 Catskill 村停留并据当地景观作画，同时明确图像可自由使用。",
+          "analysis": {
+            "structure": "溪流的暗色带从底部把视线引向低矮山脊，左右树木形成开口，大片云层把垂直树干压回水平地平线。",
+            "borrow": "用一条低而连续的水面路径承接远景，再让两侧树冠形成不对称的入口。",
+            "application": "设计河谷导览图时，可把水系作为主轴，把山脊和树线压成两侧边界，用色温变化表示天气转折。"
+          },
+          "writing": {
+            "author": "codex",
+            "referenceSources": [
+              "https://americanart.si.edu/artwork/catskill-creek-5974",
+              "https://ids.si.edu/ids/deliveryService?id=SAAM-1966.50_1&max=2600"
+            ],
+            "generatedAt": "2026-12-21T05:10:23.000Z",
+            "inputHash": "5e35257c6a7ca0b222e8ed3815efcaacfa889d75d86c68a89181027f4da6e316"
+          },
+          "addedAt": "2026-12-21T05:10:23.000Z"
+        }
+      ],
+      "approvedAt": "2026-12-21T05:10:23.000Z"
     }
   ]
 }
