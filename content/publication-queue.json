@@ -932,11 +932,11 @@
                 "id": "arc-river-aix-en-provence",
                 "name": "阿克河谷",
                 "region": "法国普罗旺斯地区艾克斯附近",
-                "note": "馆方说明画面描绘艾克斯附近、向东南流经的阿克河谷，未提供具体取景点。",
+                "note": "馆方指出，画中是阿克河谷，河流从塞尚在普罗旺斯艾克斯的住所东南方经过。地图只标示河流，具体写生点未核实。",
                 "mapQuery": "Arc River, Aix-en-Provence, France",
                 "sourceUrl": "https://www.clevelandart.org/art/1958.20",
                 "verification": "source",
-                "checkedAt": "2026-12-20"
+                "checkedAt": "2026-12-22"
               }
             ]
           },
@@ -1254,6 +1254,227 @@
         }
       ],
       "approvedAt": "2026-12-21T05:10:23.000Z"
+    },
+    {
+      "id": "queue-theatre-audience",
+      "notBefore": "2026-12-27",
+      "title": "剧场里的观众席",
+      "approvedBy": "codex",
+      "approvedAt": "2026-12-22T05:08:35.002Z",
+      "featuredIds": [
+        "met-vanvitelli-caserta-theatre-341572",
+        "met-kiyotada-ichimura-45035",
+        "cma-lunois-opera-box-2016-217"
+      ],
+      "artworks": [
+        {
+          "id": "met-vanvitelli-caserta-theatre-341572",
+          "title": "卡塞塔王宫小剧院横剖面：面向王室包厢",
+          "titleOriginal": "Transverse Section of the Small Theater in the Palace of Caserta with a View Towards the Royal Box",
+          "creator": "路易吉·范维特利工作室",
+          "year": "1700—1773年（馆方编目范围）",
+          "category": "time-space",
+          "methods": [
+            "建筑剖面",
+            "中轴对称",
+            "淡彩明暗"
+          ],
+          "topics": [
+            "宫廷剧院",
+            "王室包厢"
+          ],
+          "sourceUrl": "https://www.metmuseum.org/art/collection/search/341572",
+          "locations": {
+            "collection": {
+              "id": "metropolitan-museum-of-art",
+              "name": "大都会艺术博物馆",
+              "region": "美国纽约州纽约市",
+              "mapQuery": "The Metropolitan Museum of Art, New York, USA",
+              "note": "灰黑墨水笔绘、灰色淡彩，纸上留有圆规和直尺画出的石墨底线。馆藏编号 64.669.2。",
+              "sourceUrl": "https://www.metmuseum.org/art/collection/search/341572",
+              "checkedAt": "2026-12-22",
+              "verification": "source"
+            },
+            "depicted": [
+              {
+                "id": "caserta-court-theatre",
+                "name": "卡塞塔王宫宫廷剧院",
+                "region": "意大利卡塞塔",
+                "note": "图纸横剖王宫内的小剧院，朝向王室包厢。王宫官网将剧院定位在宫殿西翼中部。图上细节未必与现状完全相同。",
+                "mapQuery": "Teatro di Corte, Reggia di Caserta, Caserta, Italia",
+                "sourceUrl": "https://www.metmuseum.org/art/collection/search/341572",
+                "checkedAt": "2026-12-22",
+                "verification": "source"
+              }
+            ]
+          },
+          "imageKey": "met-vanvitelli-caserta-theatre-341572.jpg",
+          "rights": {
+            "label": "公有领域图像 · CC0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "credit": "Workshop of Luigi Vanvitelli, Transverse Section of the Small Theater in the Palace of Caserta with a View Towards the Royal Box, 1700–1773. The Metropolitan Museum of Art, The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 1964, 64.669.2.",
+            "usage": "使用大都会艺术博物馆开放获取的原尺寸 JPEG，保留全图及馆藏署名。"
+          },
+          "observation": "图纸两侧各有五层灰色拱洞。沿楼板向内看，一排排小包厢在中央让出一大片空当，帷幔从冠饰下垂到两根柱子旁。下方的法文题字与比例尺横贯纸面。",
+          "evidence": "大都会艺术博物馆将这张横剖面图归于路易吉·范维特利工作室，年代栏列为1700至1773年，未给出确切绘制年份。卡塞塔王宫官网记载，剧院呈马蹄形，五层包厢环绕观众席，王室包厢正对舞台。",
+          "analysis": {
+            "structure": "从两边数楼层很容易，数到中间却会碰到帷幔。两侧原本可以上下排几间包厢的高度，中央只留给了一间。",
+            "borrow": "画剖面时，给重复出现的小房间留一列完整的侧影。读者拿它作尺子，就能看出相邻大厅跨了几层。",
+            "application": "为图书馆画楼层导览，沿中庭剖开建筑，把两侧阅览室的楼板画到挑空处为止。读者能一眼看出哪层可以横穿，哪层需要绕行。"
+          },
+          "width": 1913,
+          "height": 1691,
+          "writing": {
+            "author": "codex",
+            "referenceSources": [
+              "https://www.metmuseum.org/art/collection/search/341572",
+              "https://collectionapi.metmuseum.org/public/collection/v1/objects/341572",
+              "https://reggiadicaserta.cultura.gov.it/en/discover-the-complex/teatro-di-corte/",
+              "https://www.metmuseum.org/about-the-met/policies-and-documents/open-access",
+              "https://creativecommons.org/publicdomain/zero/1.0/",
+              "https://images.metmuseum.org/CRDImages/dp/original/DP801614.jpg"
+            ],
+            "generatedAt": "2026-12-22T05:08:34.979Z",
+            "inputHash": "e8ff84ed9530efffad5fdc4251a112a03dbfd9d8be20c490725fe62f1c2fb995"
+          },
+          "addedAt": "2026-12-22T05:08:34.979Z"
+        },
+        {
+          "id": "met-kiyotada-ichimura-45035",
+          "title": "市村座上演《暂》",
+          "titleOriginal": "Ichikawa Danjūrō II (?) Performing Shibaraku in the Ichimura Theater",
+          "creator": "鸟居清忠",
+          "year": "约1738年",
+          "category": "time-space",
+          "methods": [
+            "两点透视",
+            "斜向引导",
+            "木版设色"
+          ],
+          "topics": [
+            "歌舞伎",
+            "花道",
+            "观众席"
+          ],
+          "sourceUrl": "https://www.metmuseum.org/art/collection/search/45035",
+          "locations": {
+            "collection": {
+              "id": "metropolitan-museum-of-art",
+              "name": "大都会艺术博物馆",
+              "region": "美国纽约州纽约市",
+              "mapQuery": "The Metropolitan Museum of Art, New York, USA",
+              "note": "纸本墨印设色木版画，馆藏编号 JP1567。",
+              "isImpression": true,
+              "sourceUrl": "https://www.metmuseum.org/art/collection/search/45035",
+              "checkedAt": "2026-12-22",
+              "verification": "source"
+            },
+            "depicted": [
+              {
+                "id": "ichimura-za-fukiyacho",
+                "name": "江户葺屋町市村座",
+                "region": "日本东京都中央区",
+                "note": "画中是市村座迁往浅草以前的剧场。中央区图书馆将旧址所在的葺屋町对应到今天的日本桥人形町三丁目，地图只标示街区。",
+                "mapQuery": "日本橋人形町三丁目, 中央区, 東京都, 日本",
+                "sourceUrl": "https://www.metmuseum.org/art/collection/search/45035",
+                "checkedAt": "2026-12-22",
+                "verification": "source"
+              }
+            ]
+          },
+          "imageKey": "met-kiyotada-ichimura-45035.jpg",
+          "rights": {
+            "label": "公有领域图像 · CC0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "credit": "Torii Kiyotada, Ichikawa Danjūrō II (?) Performing Shibaraku in the Ichimura Theater, ca. 1738. The Metropolitan Museum of Art, Fletcher Fund, 1929, JP1567.",
+            "usage": "使用大都会艺术博物馆开放获取的原尺寸 JPEG，保留全图及馆藏署名。"
+          },
+          "observation": "成排灯笼挂在梁下，两侧栏杆斜向远处的屋顶。左下方一名演员站在穿过人群的窄台上，两只宽袖各有一组套叠的方框。近旁有人转头，台下还有人托着一摞盒子。",
+          "evidence": "大都会艺术博物馆将这张木版画定为约1738年，说明鸟居清忠用两点透视描绘市村座，演员在通往舞台的花道上表演《暂》。馆方对演员是否为二代市川团十郎保留了问号。东京中央区图书馆资料记载了市村座迁址前所在的街区。",
+          "analysis": {
+            "structure": "顺着楼座的栏杆往里看，视线会落到正中的舞台。左下角那两组大方框却比台上的人醒目，顺着演员脚下的斜线回看，才看清花道从观众中间穿过。",
+            "borrow": "要在拥挤的场面里标出一个人，可以让他身上的图案比四周的纹样大出几倍。这样既能找到人，也看得清他和旁人的距离。",
+            "application": "画巡游路线时，在领队的旗子上放一个醒目的几何记号。让路线从人群间露出来，读者就能辨认队伍此刻走到了哪一段。"
+          },
+          "width": 3877,
+          "height": 2596,
+          "writing": {
+            "author": "codex",
+            "referenceSources": [
+              "https://www.metmuseum.org/art/collection/search/45035",
+              "https://collectionapi.metmuseum.org/public/collection/v1/objects/45035",
+              "https://www.library.city.chuo.tokyo.jp/images/upload/nihonbashi_102.pdf#page=5",
+              "https://www.metmuseum.org/about-the-met/policies-and-documents/open-access",
+              "https://creativecommons.org/publicdomain/zero/1.0/",
+              "https://images.metmuseum.org/CRDImages/as/original/DP144548.jpg"
+            ],
+            "generatedAt": "2026-12-22T05:08:34.985Z",
+            "inputHash": "c423978667295730d85c2b0e512108c94fded97384ab59607aa5bbb57f1fccd7"
+          },
+          "addedAt": "2026-12-22T05:08:34.985Z"
+        },
+        {
+          "id": "cma-lunois-opera-box-2016-217",
+          "title": "歌剧院包厢",
+          "titleOriginal": "The Opera Box (La Loge de L'Opera)",
+          "creator": "亚历山大·吕努瓦",
+          "year": "1894年",
+          "category": "art",
+          "methods": [
+            "人物遮挡",
+            "明暗对照",
+            "彩色石版"
+          ],
+          "topics": [
+            "歌剧院",
+            "观众",
+            "视线"
+          ],
+          "sourceUrl": "https://www.clevelandart.org/art/2016.217",
+          "locations": {
+            "collection": {
+              "id": "cleveland-museum-of-art",
+              "name": "克利夫兰艺术博物馆",
+              "region": "美国俄亥俄州克利夫兰市",
+              "mapQuery": "Cleveland Museum of Art, 11150 East Boulevard, Cleveland, Ohio, USA",
+              "note": "薄纸石版画，伊丽莎白·卡罗尔·希勒遗赠，馆藏编号 2016.217。",
+              "isImpression": true,
+              "sourceUrl": "https://www.clevelandart.org/art/2016.217",
+              "checkedAt": "2026-12-22",
+              "verification": "source"
+            }
+          },
+          "imageKey": "cma-lunois-opera-box-2016-217.jpg",
+          "rights": {
+            "label": "公有领域图像 · CC0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "credit": "The Opera Box (La Loge de L'Opera), 1894. Alexandre Lunois (French, 1863–1916). Tissue paper; sheet: 24.4 x 30.5 cm (9 5/8 x 12 in.). The Cleveland Museum of Art, Bequest of Elizabeth Carroll Shearer, 2016.217",
+            "usage": "采用馆方开放的全尺寸 TIFF，按原像素转为 JPEG，保留纸边及题字，未裁剪。"
+          },
+          "observation": "黑衣男子背对观者，挡住白衣女子的半边身子。右边的女子穿浅绿色长裙，戴着黑手套，举起望远镜。两名女子之间露出橙红色的墙面，远处几层栏板上方排着一串小黑点。",
+          "evidence": "克利夫兰艺术博物馆将这张薄纸印本收入版画部，媒介分类为石版画。馆方记录作者为亚历山大·吕努瓦，作于1894年，图像说明提到望远镜和对面的楼座，未指明是哪座歌剧院。",
+          "analysis": {
+            "structure": "画里看不见舞台。近处能看清手套和望远镜，对面的观众却小到只剩一排头影。两边相隔多远，从人头的大小就能看出个大概。",
+            "borrow": "用同一种东西交代远近。近处画到能辨认动作，远处只留轮廓，读者会拿两者的大小估量间隔。",
+            "application": "画球场看台的跨页插图，可以从一名举着围巾的球迷肩后望出去。对面看台只留一排排细小的同色围巾，场地即使落在画外，也能读出两侧看台相隔多远。"
+          },
+          "width": 5083,
+          "height": 4201,
+          "writing": {
+            "author": "codex",
+            "referenceSources": [
+              "https://www.clevelandart.org/art/2016.217",
+              "https://openaccess-api.clevelandart.org/api/artworks/2016.217",
+              "https://www.clevelandart.org/open-access",
+              "https://creativecommons.org/publicdomain/zero/1.0/",
+              "https://openaccess-cdn.clevelandart.org/2016.217/2016.217_full.tif"
+            ],
+            "generatedAt": "2026-12-22T05:08:35.002Z",
+            "inputHash": "bcb3b1e59b7e3dc94bb1afdce9d7a763a289dc2bb431772018e78d8babd5adbb"
+          },
+          "addedAt": "2026-12-22T05:08:35.002Z"
+        }
+      ]
     }
   ]
 }
