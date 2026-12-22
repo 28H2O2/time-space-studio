@@ -1,6 +1,181 @@
 {
   "artworks": [
     {
+      "id": "cma-shiva-dance-1930-331",
+      "title": "舞王湿婆像",
+      "titleOriginal": "Nataraja, Shiva as the Lord of Dance",
+      "creator": "作者未知，印度南部朱罗时期",
+      "year": "11世纪",
+      "category": "art",
+      "methods": [
+        "环形构图",
+        "单脚支撑"
+      ],
+      "topics": [
+        "舞蹈",
+        "青铜雕塑"
+      ],
+      "sourceUrl": "https://www.clevelandart.org/art/1930.331",
+      "locations": {
+        "collection": {
+          "id": "cleveland-museum-of-art",
+          "name": "克利夫兰艺术博物馆",
+          "region": "美国俄亥俄州克利夫兰市",
+          "note": "青铜雕塑，馆藏编号 1930.331。",
+          "mapQuery": "Cleveland Museum of Art, 11150 East Boulevard, Cleveland, Ohio, USA",
+          "sourceUrl": "https://www.clevelandart.org/art/1930.331",
+          "verification": "source",
+          "checkedAt": "2026-12-15"
+        }
+      },
+      "imageKey": "cma-shiva-dance-1930-331.jpg",
+      "width": 3039,
+      "height": 3400,
+      "rights": {
+        "label": "公有领域图像 · CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "Nataraja, Shiva as the Lord of Dance, 1000s. South India, Tamil Nadu, Chola period (900–1200s). Bronze; overall: 113 x 102 x 30 cm (44 1/2 x 40 3/16 x 11 13/16 in.); base: 35 x 24 cm (13 3/4 x 9 7/16 in.). The Cleveland Museum of Art, Purchase from the J. H. Wade Fund, 1930.331",
+        "usage": "采用馆方开放的印刷级 JPEG 原图，保留馆藏署名。"
+      },
+      "observation": "一只脚踏在下方的小人身上，另一条腿向画面左侧抬起。四臂朝不同方向伸展，外圈布满朝外的火焰。",
+      "evidence": "馆方将青铜像断代为11世纪，并将鼓与火焰联系到时间的节拍和毁灭。题材为神话形象，未指认具体舞蹈场所。",
+      "analysis": {
+        "structure": "圆环的下端紧贴支撑脚。抬起的腿和横过胸前的手臂向同一边探出，身体的重心显得更偏了。",
+        "borrow": "记录动态姿势，可以先标出唯一的着力点，再量抬起的脚和指尖离它有多远。",
+        "application": "给舞蹈课程做定格图时，保留脚下的基准线，让学生比较换脚前后身体的倾斜。"
+      },
+      "writing": {
+        "author": "codex",
+        "referenceSources": [
+          "https://www.clevelandart.org/art/1930.331",
+          "https://openaccess-api.clevelandart.org/api/artworks/111811",
+          "https://www.clevelandart.org/open-access",
+          "https://creativecommons.org/publicdomain/zero/1.0/",
+          "https://openaccess-cdn.clevelandart.org/1930.331/1930.331_print.jpg"
+        ],
+        "generatedAt": "2026-12-15T02:32:46.893Z",
+        "inputHash": "056edf8f32d82e85780a23e571eaacb5baca74683b976ec22ba8cc373ed02bbd"
+      },
+      "addedAt": "2026-12-22T00:06:00.232Z"
+    },
+    {
+      "id": "cma-kolbe-dance-1916-1066",
+      "title": "林间的舞蹈",
+      "titleOriginal": "The Dance",
+      "creator": "卡尔·威廉·科尔贝（老）",
+      "year": "1799年",
+      "category": "art",
+      "methods": [
+        "远景人物",
+        "明暗分区"
+      ],
+      "topics": [
+        "舞蹈",
+        "风景版画"
+      ],
+      "sourceUrl": "https://www.clevelandart.org/art/1916.1066",
+      "locations": {
+        "collection": {
+          "id": "cleveland-museum-of-art",
+          "name": "克利夫兰艺术博物馆",
+          "region": "美国俄亥俄州克利夫兰市",
+          "note": "雕版画，馆藏编号 1916.1066。",
+          "mapQuery": "Cleveland Museum of Art, 11150 East Boulevard, Cleveland, Ohio, USA",
+          "sourceUrl": "https://www.clevelandart.org/art/1916.1066",
+          "verification": "source",
+          "isImpression": true,
+          "checkedAt": "2026-12-15"
+        }
+      },
+      "imageKey": "cma-kolbe-dance-1916-1066.jpg",
+      "width": 3400,
+      "height": 2912,
+      "rights": {
+        "label": "公有领域图像 · CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "The Dance , 1799. Carl Wilhelm I Kolbe (German, 1757–1835). Engraving. The Cleveland Museum of Art, Gift of Mrs. Edward W. Haines, 1916.1066",
+        "usage": "采用馆方开放的印刷级 JPEG 原图，保留馆藏署名。"
+      },
+      "observation": "大树铺满左半边的天空，树下坐着一个人。右下方几个人牵手围成圈，身后的桥有连续的拱洞。",
+      "evidence": "馆方将此作列为雕版画，说明中提到吹奏的萨堤尔、舞圈和古典遗迹，未将这片理想化的风景对应到实地。",
+      "analysis": {
+        "structure": "舞者只占画幅很小的一块。浅色手臂在深色树丛前接成一串，让人隔着大片枝叶也能看清舞圈。",
+        "borrow": "画远处的队形，先检查相邻两人伸手相接的地方在缩小后能否看清。",
+        "application": "做户外演出示意图时，把演员手臂的连线放在背景最单纯的地段，给观众指明队形。"
+      },
+      "writing": {
+        "author": "codex",
+        "referenceSources": [
+          "https://www.clevelandart.org/art/1916.1066",
+          "https://openaccess-api.clevelandart.org/api/artworks/95294",
+          "https://www.clevelandart.org/open-access",
+          "https://creativecommons.org/publicdomain/zero/1.0/",
+          "https://openaccess-cdn.clevelandart.org/1916.1066/1916.1066_print.jpg"
+        ],
+        "generatedAt": "2026-12-15T02:32:46.893Z",
+        "inputHash": "d0d3e01c6f6d64fe86403b187a86d72e60f109d980074b8916d1d025ed48153c"
+      },
+      "addedAt": "2026-12-22T00:06:00.232Z"
+    },
+    {
+      "id": "cma-schwitters-dance-1963-1",
+      "title": "小舞曲",
+      "titleOriginal": "Little Dance",
+      "creator": "库尔特·施维特斯",
+      "year": "1920年",
+      "category": "graphic",
+      "methods": [
+        "纸片拼贴",
+        "跳色"
+      ],
+      "topics": [
+        "舞蹈",
+        "拼贴"
+      ],
+      "sourceUrl": "https://www.clevelandart.org/art/1963.1",
+      "locations": {
+        "collection": {
+          "id": "cleveland-museum-of-art",
+          "name": "克利夫兰艺术博物馆",
+          "region": "美国俄亥俄州克利夫兰市",
+          "note": "纸本拼贴，馆藏编号 1963.1。",
+          "mapQuery": "Cleveland Museum of Art, 11150 East Boulevard, Cleveland, Ohio, USA",
+          "sourceUrl": "https://www.clevelandart.org/art/1963.1",
+          "verification": "source",
+          "checkedAt": "2026-12-15"
+        }
+      },
+      "imageKey": "cma-schwitters-dance-1963-1.jpg",
+      "width": 2535,
+      "height": 3400,
+      "rights": {
+        "label": "公有领域图像 · CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "Little Dance, 1920. Kurt Schwitters (German, 1887–1948). Collage; sheet: 13.1 x 10.4 cm (5 3/16 x 4 1/8 in.); mounted: 23 x 17 cm (9 1/16 x 6 11/16 in.). The Cleveland Museum of Art, Contemporary Collection of The Cleveland Museum of Art, 1963.1",
+        "usage": "采用馆方开放的印刷级 JPEG 原图，保留馆藏署名。"
+      },
+      "observation": "方形画面上方露出大块红字，中间排着几片带数字的纸，右下角的小字斜了过来。左侧边缘还能看到几段红色。",
+      "evidence": "馆方著录为纸片拼贴，并提示留意红色在灰白和赭色之间的分布。题名用舞蹈形容纸片的组合，未指向真实舞场。",
+      "analysis": {
+        "structure": "红色时断时续，从上边钻到左边，再落到中央的一小条纸上。每一次出现，字形的大小和朝向都变了。",
+        "borrow": "把同一颜色剪成大小不一的碎片，试着只靠它们的间隔安排阅读停顿。",
+        "application": "排音乐节折页时，让每场的开演时间都露出一小块红色，其他票据文字保持原有的方向和层次。"
+      },
+      "writing": {
+        "author": "codex",
+        "referenceSources": [
+          "https://www.clevelandart.org/art/1963.1",
+          "https://openaccess-api.clevelandart.org/api/artworks/138684",
+          "https://www.clevelandart.org/open-access",
+          "https://creativecommons.org/publicdomain/zero/1.0/",
+          "https://openaccess-cdn.clevelandart.org/1963.1/1963.1_print.jpg"
+        ],
+        "generatedAt": "2026-12-15T02:32:46.893Z",
+        "inputHash": "0bb4a72e6c6ca46afb72f4541f3f4f25dae2b23ad51f4a5ff1a7c12d867daeea"
+      },
+      "addedAt": "2026-12-22T00:06:00.232Z"
+    },
+    {
       "id": "cma-peacock-basin-1945-383-a",
       "title": "孔雀形洗手机械图",
       "titleOriginal": "Peacock-shaped Hand Washing Device: Illustration from The Book of Knowledge of Ingenious Mechanical Devices (Automata) of Ibn al-Razza al-Jazari (recto)",
@@ -10546,6 +10721,19 @@
   ],
   "batches": [
     {
+      "id": "daily-2026-12-22",
+      "date": "2026-12-22",
+      "featuredIds": [
+        "cma-shiva-dance-1930-331",
+        "cma-kolbe-dance-1916-1066",
+        "cma-schwitters-dance-1963-1"
+      ],
+      "status": "published",
+      "count": 3,
+      "createdAt": "2026-12-22T00:06:00.232Z",
+      "queueId": "queue-dance-rhythm"
+    },
+    {
       "id": "daily-2026-12-21",
       "date": "2026-12-21",
       "featuredIds": [
@@ -11254,5 +11442,5 @@
       "createdAt": "2026-10-22T04:49:27.635Z"
     }
   ],
-  "latestSuccess": "2026-12-21T00:08:52.166Z"
+  "latestSuccess": "2026-12-22T00:06:00.232Z"
 }
