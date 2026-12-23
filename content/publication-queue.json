@@ -1250,6 +1250,230 @@
           "addedAt": "2026-12-22T05:08:35.002Z"
         }
       ]
+    },
+    {
+      "id": "queue-curves-of-cats",
+      "notBefore": "2026-12-28",
+      "title": "猫背的弧线",
+      "approvedBy": "codex",
+      "approvedAt": "2026-12-23T05:08:15.339Z",
+      "featuredIds": [
+        "cma-cat-1942-776",
+        "met-manet-cats-337429",
+        "met-hiroshige-asakusa-cat-36539"
+      ],
+      "artworks": [
+        {
+          "id": "cma-cat-1942-776",
+          "title": "戴金耳环的铜猫",
+          "titleOriginal": "Cat",
+          "creator": "作者未知，古埃及",
+          "year": "公元前664至前30年或前664至前330年",
+          "category": "art",
+          "methods": [
+            "青铜塑形",
+            "材质对比"
+          ],
+          "topics": [
+            "坐姿",
+            "供奉物"
+          ],
+          "sourceUrl": "https://www.clevelandart.org/art/1942.776",
+          "locations": {
+            "collection": {
+              "id": "cleveland-museum-of-art",
+              "name": "克利夫兰艺术博物馆",
+              "region": "美国俄亥俄州克利夫兰市",
+              "mapQuery": "Cleveland Museum of Art, 11150 East Boulevard, Cleveland, Ohio, USA",
+              "note": "青铜与金制成的小像，高9.2厘米，扣除底部榫头后高7.5厘米。约翰·L·塞弗伦斯遗赠，馆藏编号 1942.776。",
+              "sourceUrl": "https://www.clevelandart.org/art/1942.776",
+              "checkedAt": "2026-12-23",
+              "verification": "source"
+            }
+          },
+          "imageKey": "cma-cat-1942-776.jpg",
+          "width": 2221,
+          "height": 2167,
+          "rights": {
+            "label": "公有领域图像 · CC0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "credit": "Cat, 664–30 BCE or 664–330 BCE, Egypt. Bronze and gold. The Cleveland Museum of Art, Bequest of John L. Severance, 1942.776.",
+            "usage": "使用克利夫兰艺术博物馆提供的原尺寸印刷版 JPEG，与馆方全幅 TIFF 像素相同，未裁剪。"
+          },
+          "observation": "猫的两条前腿直伸到脚爪，中间透出一条窄缝。背部从肩后斜着向下，到后腿处鼓出一个圆弧。画面右边的耳朵上挂着一只金环。",
+          "evidence": "克利夫兰艺术博物馆将这尊小像列为古埃及的随葬供奉物，年代栏并列两种断代，未署作者。馆方没有指出它表现了哪处场所。",
+          "analysis": {
+            "structure": "从前爪往上看，前腿和胸口几乎连成一条直线。背后的弧线却要绕过整个后腿才落地。两只前爪挨得很近，身后仍有宽宽的一块托住身体。",
+            "borrow": "画坐姿时先找出身体靠哪里撑住，再看重量落在哪一侧。用一段直线和一段弧线把两处区分开。",
+            "application": "给动物园画一枚小尺寸的猫科动物图标，可以先涂成黑影。若前腿和后腿连在一起，就在腹下留一道缝，再缩小检查。"
+          },
+          "writing": {
+            "author": "codex",
+            "referenceSources": [
+              "https://www.clevelandart.org/art/1942.776",
+              "https://openaccess-api.clevelandart.org/api/artworks/1942.776",
+              "https://www.clevelandart.org/open-access",
+              "https://creativecommons.org/publicdomain/zero/1.0/",
+              "https://openaccess-cdn.clevelandart.org/1942.776/1942.776_print.jpg"
+            ],
+            "generatedAt": "2026-12-23T05:08:15.325Z",
+            "inputHash": "09b9a3d7c11b9730437902af0e2d2dd70588bdd76b1a3dcec00ffb487dddf11a"
+          },
+          "addedAt": "2026-12-23T05:08:15.325Z"
+        },
+        {
+          "id": "met-manet-cats-337429",
+          "title": "猫的三种姿态",
+          "titleOriginal": "Cats",
+          "creator": "爱德华·马奈（Édouard Manet）",
+          "year": "1868至1869年，斯特勒林1905年版",
+          "category": "graphic",
+          "methods": [
+            "蚀刻排线",
+            "疏密对照"
+          ],
+          "topics": [
+            "猫的姿态",
+            "组图"
+          ],
+          "sourceUrl": "https://www.metmuseum.org/art/collection/search/337429",
+          "locations": {
+            "collection": {
+              "id": "metropolitan-museum-of-art",
+              "name": "大都会艺术博物馆",
+              "region": "美国纽约州纽约市",
+              "mapQuery": "The Metropolitan Museum of Art, New York, USA",
+              "isImpression": true,
+              "note": "蓝色帘纹纸蚀刻印本，属1905年斯特勒林版（Strölin edition）。馆藏编号 21.76.26。",
+              "sourceUrl": "https://www.metmuseum.org/art/collection/search/337429",
+              "checkedAt": "2026-12-23",
+              "verification": "source"
+            }
+          },
+          "imageKey": "met-manet-cats-337429.jpg",
+          "width": 3652,
+          "height": 2929,
+          "rights": {
+            "label": "公有领域图像 · CC0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "credit": "Edouard Manet, Cats, 1868–69, Strölin edition, 1905. The Metropolitan Museum of Art, Rogers Fund, 1921, 21.76.26.",
+            "usage": "采用大都会艺术博物馆开放获取接口所列的原尺寸 JPEG，保留完整画面和馆藏署名。"
+          },
+          "observation": "左边的猫低着头，身上排满弯曲的细线，尾巴贴着身子向右卷。右上那只把头探到两条木腿之间。下方的猫背对着人，尾巴向左伸出去。",
+          "evidence": "大都会艺术博物馆把作品年代记作1868至1869年，另在版次栏列出1905年斯特勒林版。馆方未注明画中地点，仅凭几根家具横档也认不出具体场所。",
+          "analysis": {
+            "structure": "左边那只猫几乎黑成一团，细看才发觉，背上的线在腰间拐了弯，一路顺到尾巴尖。下面那只猫恰好相反，背上空着，只靠一圈细线就看得出它蜷得多紧。",
+            "borrow": "把同一姿势画两遍，一遍顺着身体的转折排线，一遍只留外轮廓。并排看，哪些地方少画几笔也能认出来？",
+            "application": "做动物行为图鉴时，可以把最难辨认的蜷身姿势画深些，旁边几幅只在耳尖和尾巴上加墨，方便读者对照朝向。"
+          },
+          "writing": {
+            "author": "codex",
+            "referenceSources": [
+              "https://www.metmuseum.org/art/collection/search/337429",
+              "https://collectionapi.metmuseum.org/public/collection/v1/objects/337429",
+              "https://www.metmuseum.org/about-the-met/policies-and-documents/open-access",
+              "https://creativecommons.org/publicdomain/zero/1.0/",
+              "https://images.metmuseum.org/CRDImages/dp/original/DP815335.jpg"
+            ],
+            "generatedAt": "2026-12-23T05:08:15.338Z",
+            "inputHash": "81194b6673e1d23d08aff817dfaa8b8a71ae6f70b6209dfd4c37374ca9f9e2f1"
+          },
+          "addedAt": "2026-12-23T05:08:15.338Z"
+        },
+        {
+          "id": "met-hiroshige-asakusa-cat-36539",
+          "title": "名所江户百景·浅草田野酉日参拜",
+          "titleOriginal": "名所江戸百景　浅草田甫酉の町詣",
+          "creator": "歌川广重",
+          "year": "1857年（安政四年）十一月",
+          "category": "time-space",
+          "methods": [
+            "锦绘木版套印",
+            "窗格框景"
+          ],
+          "topics": [
+            "酉之市",
+            "江户远眺"
+          ],
+          "sourceUrl": "https://www.metmuseum.org/art/collection/search/36539",
+          "locations": {
+            "collection": {
+              "id": "metropolitan-museum-of-art",
+              "name": "大都会艺术博物馆",
+              "region": "美国纽约州纽约市",
+              "mapQuery": "The Metropolitan Museum of Art, New York, USA",
+              "isImpression": true,
+              "note": "纸本墨印设色锦绘，大判竖幅，馆藏编号 JP60。",
+              "sourceUrl": "https://www.metmuseum.org/art/collection/search/36539",
+              "checkedAt": "2026-12-23",
+              "verification": "source"
+            },
+            "depicted": [
+              {
+                "id": "shin-yoshiwara-edo",
+                "name": "江户新吉原",
+                "region": "日本东京都台东区",
+                "note": "Japan Search 的酉之市专题推测，画中的格窗在吉原一座妓楼的二层。台东区将新吉原对应到今天的千束一带，地图只标街区，具体楼址未知。",
+                "mapQuery": "千束, 台東区, 東京都, 日本",
+                "sourceUrl": "https://jpsearch.go.jp/gallery/ndl-q4qw6ZGpAXk",
+                "checkedAt": "2026-12-23",
+                "verification": "source"
+              },
+              {
+                "id": "asakusa-tanbo-edo",
+                "name": "浅草田野",
+                "region": "日本江户（今东京）",
+                "note": "窗外是浅草寺以北、环绕新吉原的旧时稻田。田间人群正前往鹫神社参加酉之市，画面未标出具体田埂或神社建筑。",
+                "sourceUrl": "https://www.metmuseum.org/art/collection/search/36539",
+                "checkedAt": "2026-12-23",
+                "verification": "source"
+              },
+              {
+                "id": "fuji",
+                "name": "富士山",
+                "region": "日本山梨县与静冈县交界",
+                "note": "远处山峰从窗格间露出。地图指向富士山，无法据此确定画中房间的位置。",
+                "mapQuery": "Mount Fuji, Japan",
+                "sourceUrl": "https://www.metmuseum.org/art/collection/search/36539",
+                "checkedAt": "2026-12-23",
+                "verification": "source"
+              }
+            ]
+          },
+          "imageKey": "met-hiroshige-asakusa-cat-36539.jpg",
+          "width": 2627,
+          "height": 3905,
+          "rights": {
+            "label": "公有领域图像 · CC0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "credit": "Utagawa Hiroshige, Asakusa tanbo Torinomachi mōde, One Hundred Famous Views of Edo, 1857, 11th month. The Metropolitan Museum of Art, Rogers Fund, 1914, JP60.",
+            "usage": "采用大都会艺术博物馆开放获取接口所列的原尺寸 JPEG，保留完整画面和馆藏署名。"
+          },
+          "observation": "白猫背朝屋内，坐在粉红色窗台上，耳尖朝右。窗外有一长排行人。更远处的山顶被一根竖窗棂挡住，两侧山坡都露在外面。",
+          "evidence": "大都会艺术博物馆将这张锦绘著录为歌川广重《名所江户百景》中的一图，指出窗外是浅草田野，远山是富士山。日本国家数字档案平台 Japan Search 的酉之市专题将室内推定为吉原妓楼的二层。",
+          "analysis": {
+            "structure": "一根窗棂在白猫背后断了，别的窗棂却一路向下，把田埂上的行人截成好几段。视线从猫背移到人群，再往上到富士山，远近三层景物都落在这几格窗里。",
+            "borrow": "让近处的物体遮掉一小段窗框，再让窗框遮住远景。即使三层都画成平涂色块，前后关系也很清楚。",
+            "application": "画一张从车里看站台的插图，可以让乘客的肩头挡住窗框下沿，站名牌的长边从另一扇窗里接着露出来。"
+          },
+          "writing": {
+            "author": "codex",
+            "referenceSources": [
+              "https://www.metmuseum.org/art/collection/search/36539",
+              "https://collectionapi.metmuseum.org/public/collection/v1/objects/36539",
+              "https://www.metmuseum.org/about-the-met/policies-and-documents/open-access",
+              "https://creativecommons.org/publicdomain/zero/1.0/",
+              "https://images.metmuseum.org/CRDImages/as/original/DP121510.jpg",
+              "https://jpsearch.go.jp/gallery/ndl-q4qw6ZGpAXk",
+              "https://www.city.taito.lg.jp/kusei/sanka/koho/koho/reiwa7/070605.files/taito1374_2.html",
+              "https://www.japan.travel/en/fuji-guide/mt-fuji-more-than-a-mountain/"
+            ],
+            "generatedAt": "2026-12-23T05:08:15.339Z",
+            "inputHash": "fc9fba4e2fd6bd6df29b466f193e151854267a1aa8e42e92a4f55c02ecff2ddf"
+          },
+          "addedAt": "2026-12-23T05:08:15.339Z"
+        }
+      ]
     }
   ]
 }
