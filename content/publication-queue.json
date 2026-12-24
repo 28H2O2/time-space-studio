@@ -578,9 +578,9 @@
               "note": "蚀刻版画印本，图像对应馆藏编号1921.1463的纸本印本。",
               "mapQuery": "Cleveland Museum of Art, 11150 East Boulevard, Cleveland, Ohio, USA",
               "isImpression": true,
-              "sourceUrl": "https://www.clevelandart.org/art/1921.1463",
+              "sourceUrl": "https://www.clevelandart.org/print/art/1921.1463",
               "verification": "source",
-              "checkedAt": "2026-12-20"
+              "checkedAt": "2026-12-24"
             }
           },
           "imageKey": "cma-jacque-landscape-1921-1463.jpg",
@@ -1223,6 +1223,246 @@
             "inputHash": "fc9fba4e2fd6bd6df29b466f193e151854267a1aa8e42e92a4f55c02ecff2ddf"
           },
           "addedAt": "2026-12-23T05:08:15.339Z"
+        }
+      ]
+    },
+    {
+      "id": "queue-water-reflections",
+      "notBefore": "2026-12-29",
+      "title": "水面上的倒影",
+      "approvedBy": "codex",
+      "approvedAt": "2026-12-24T05:09:33.883Z",
+      "featuredIds": [
+        "met-watkins-mirror-lake-264928",
+        "met-hokusai-misaka-54868",
+        "cma-monet-water-lilies-1960-81"
+      ],
+      "artworks": [
+        {
+          "id": "met-watkins-mirror-lake-264928",
+          "title": "优胜美地镜湖",
+          "titleOriginal": "Mirror Lake, Yosemite",
+          "creator": "卡尔顿·E. 沃特金斯（馆方推定）",
+          "year": "约1872年拍摄，约1876年印制",
+          "category": "time-space",
+          "methods": [
+            "蛋白银印相",
+            "上下对照"
+          ],
+          "topics": [
+            "镜湖",
+            "山林倒影"
+          ],
+          "sourceUrl": "https://www.metmuseum.org/art/collection/search/264928",
+          "locations": {
+            "collection": {
+              "id": "metropolitan-museum-of-art",
+              "name": "大都会艺术博物馆",
+              "region": "美国纽约州纽约市",
+              "mapQuery": "The Metropolitan Museum of Art, New York, USA",
+              "isImpression": true,
+              "note": "这张蛋白银印相由玻璃底片印制，馆藏编号 1986.1189.37。馆方对摄影者的归属有所保留。",
+              "sourceUrl": "https://www.metmuseum.org/art/collection/search/264928",
+              "checkedAt": "2026-12-24",
+              "verification": "source"
+            },
+            "depicted": [
+              {
+                "id": "mirror-lake-yosemite",
+                "name": "优胜美地镜湖",
+                "region": "美国加利福尼亚州优胜美地国家公园",
+                "note": "馆方题名指明镜湖。美国国家公园管理局记载，这是特纳亚溪上的季节性湖泊。地图指向湖区，照片的取景点未核实。",
+                "mapQuery": "Mirror Lake, Yosemite National Park, California, USA",
+                "sourceUrl": "https://www.metmuseum.org/art/collection/search/264928",
+                "checkedAt": "2026-12-24",
+                "verification": "source"
+              }
+            ]
+          },
+          "imageKey": "met-watkins-mirror-lake-264928.jpg",
+          "width": 2701,
+          "height": 3601,
+          "rights": {
+            "label": "公有领域图像 · CC0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "credit": "Attributed to Carleton E. Watkins, Mirror Lake, Yosemite, ca. 1872, printed ca. 1876. The Metropolitan Museum of Art, Gift of Carole and Irwin Lainoff, Ruth P. Lasser and Joseph R. Lasser, Mr. and Mrs. John T. Marvin, Martin E. and Joan Messinger, Richard L. Yett and Sheri and Paul Siegel, 1986, 1986.1189.37.",
+            "usage": "使用大都会艺术博物馆开放接口提供的原尺寸 JPEG，保留全幅及馆藏署名。"
+          },
+          "observation": "一条浅色的岸线横穿照片。右边两棵高树从岸上伸向天空，水里也有两棵，树梢朝下。下沿的草叶盖住了山崖的倒影。",
+          "evidence": "大都会艺术博物馆将这张照片归于沃特金斯名下，署名仍存疑。馆方把底片拍摄和这张照片的印制分开断代，前后相差约四年。馆藏页标明图像属于公有领域。",
+          "analysis": {
+            "structure": "顺着右边的树梢往下找，很容易把每棵树和它的倒影配成一对。到了山顶，这个办法就不太管用了。近岸的草叶伸进水里的山影，提醒人注意脚下还有一道岸。",
+            "borrow": "先留出一段清楚的倒影，让人看懂上下的对应关系。再让近处的东西遮掉一角，交代观看的位置。",
+            "application": "拍河对岸的楼群时，可以把桥栏的一端收进下角，压住一两扇窗的倒影，给其余窗户留出完整的水面。"
+          },
+          "writing": {
+            "author": "codex",
+            "referenceSources": [
+              "https://www.metmuseum.org/art/collection/search/264928",
+              "https://collectionapi.metmuseum.org/public/collection/v1/objects/264928",
+              "https://www.metmuseum.org/about-the-met/policies-and-documents/open-access",
+              "https://creativecommons.org/publicdomain/zero/1.0/",
+              "https://images.metmuseum.org/CRDImages/ph/original/DP152212.jpg",
+              "https://www.nps.gov/places/000/mirror-lake.htm"
+            ],
+            "generatedAt": "2026-12-24T05:09:33.877Z",
+            "inputHash": "9c95da647e0ea4d63ca07c2736e5ed4b1d2af76674319a34ab31b4d81cf6794f"
+          },
+          "addedAt": "2026-12-24T05:09:33.877Z"
+        },
+        {
+          "id": "met-hokusai-misaka-54868",
+          "title": "富岳三十六景·甲州三坂水面",
+          "titleOriginal": "冨嶽三十六景　甲州三坂水面",
+          "creator": "葛饰北斋",
+          "year": "约1830至1832年",
+          "category": "time-space",
+          "methods": [
+            "彩色木版画",
+            "倒影错位"
+          ],
+          "topics": [
+            "富士山",
+            "河口湖"
+          ],
+          "sourceUrl": "https://www.metmuseum.org/art/collection/search/54868",
+          "locations": {
+            "collection": {
+              "id": "metropolitan-museum-of-art",
+              "name": "大都会艺术博物馆",
+              "region": "美国纽约州纽约市",
+              "mapQuery": "The Metropolitan Museum of Art, New York, USA",
+              "isImpression": true,
+              "note": "纸本墨印设色木版画，亨利·L. 菲利普斯旧藏，1939年遗赠。此印本的馆藏编号为 JP2969。",
+              "sourceUrl": "https://www.metmuseum.org/art/collection/search/54868",
+              "checkedAt": "2026-12-24",
+              "verification": "source"
+            },
+            "depicted": [
+              {
+                "id": "lake-kawaguchi",
+                "name": "河口湖",
+                "region": "日本山梨县富士河口湖町",
+                "note": "题中的“三坂”指旧御坂峠。大都会的解说提到从山口眺望，墨田北斋美术馆则指出从那里看不到湖中的倒富士，并介绍了从湖畔或湖上取景的说法。地图只标湖面。",
+                "mapQuery": "河口湖, 富士河口湖町, 山梨県, 日本",
+                "sourceUrl": "https://hokusai-museum.jp/modules/Collection/collections/view/1030?lang=ja",
+                "checkedAt": "2026-12-24",
+                "verification": "source"
+              },
+              {
+                "id": "fuji",
+                "name": "富士山",
+                "region": "日本山梨县与静冈县交界",
+                "note": "湖面上方和水中画的是同一座山。倒影向左偏移，山顶的积雪也与上方不同。",
+                "mapQuery": "Mount Fuji, Japan",
+                "sourceUrl": "https://www.metmuseum.org/art/collection/search/54868",
+                "checkedAt": "2026-12-24",
+                "verification": "source"
+              }
+            ]
+          },
+          "imageKey": "met-hokusai-misaka-54868.jpg",
+          "width": 3834,
+          "height": 2516,
+          "rights": {
+            "label": "公有领域图像 · CC0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "credit": "Katsushika Hokusai, Kōshū Misaka suimen, Thirty-six Views of Mount Fuji, ca. 1830–32. The Metropolitan Museum of Art, Henry L. Phillips Collection, Bequest of Henry L. Phillips, 1939, JP2969.",
+            "usage": "使用大都会艺术博物馆开放接口提供的原尺寸 JPEG，保留全幅及馆藏署名。"
+          },
+          "observation": "山尖在画面中线右边，湖里的尖角却落在中线左边。岸上有成排的黄屋顶。水中的山顶泛白，右边有一叶小舟。",
+          "evidence": "大都会艺术博物馆将这张公有领域印本定为约1830至1832年。馆方提出，山和带雪的倒影或许分属两个季节。墨田北斋美术馆对同图的解说确认湖为河口湖。",
+          "analysis": {
+            "structure": "从山顶垂直往下看，先碰到一排屋顶，再往下就错过了水里的峰尖。要把两座山对起来，眼睛得往左移。移过去才容易看清，倒影还多了一顶白雪。",
+            "borrow": "保留最容易辨认的外轮廓，把上下两幅景物稍稍错开，给读者一个回头比对细节的理由。",
+            "application": "做一张季节交替的海报，可以让岸上的树满是绿叶，水里的树只剩枝干。把两棵树的分杈画成同样的形状。"
+          },
+          "writing": {
+            "author": "codex",
+            "referenceSources": [
+              "https://www.metmuseum.org/art/collection/search/54868",
+              "https://collectionapi.metmuseum.org/public/collection/v1/objects/54868",
+              "https://www.metmuseum.org/about-the-met/policies-and-documents/open-access",
+              "https://creativecommons.org/publicdomain/zero/1.0/",
+              "https://images.metmuseum.org/CRDImages/as/original/DP141064.jpg",
+              "https://hokusai-museum.jp/modules/Collection/collections/view/1030?lang=ja",
+              "https://www.japan.travel/en/fuji-guide/mt-fuji-more-than-a-mountain/"
+            ],
+            "generatedAt": "2026-12-24T05:09:33.879Z",
+            "inputHash": "3061cee716f644f5197e72a248f0ee7d05dc1816737ba4d7ac45c8d7e9ef2d6f"
+          },
+          "addedAt": "2026-12-24T05:09:33.879Z"
+        },
+        {
+          "id": "cma-monet-water-lilies-1960-81",
+          "title": "睡莲（百子莲）",
+          "titleOriginal": "Water Lilies (Agapanthus)",
+          "creator": "克洛德·莫奈",
+          "year": "约1915至1926年",
+          "category": "art",
+          "methods": [
+            "布面油画",
+            "横向取景"
+          ],
+          "topics": [
+            "睡莲",
+            "水面反光"
+          ],
+          "sourceUrl": "https://www.clevelandart.org/art/1960.81",
+          "locations": {
+            "collection": {
+              "id": "cleveland-museum-of-art",
+              "name": "克利夫兰艺术博物馆",
+              "region": "美国俄亥俄州克利夫兰市",
+              "mapQuery": "Cleveland Museum of Art, 11150 East Boulevard, Cleveland, Ohio, USA",
+              "note": "布面油画，画布高201.3厘米、宽425.6厘米。馆藏编号 1960.81。",
+              "sourceUrl": "https://www.clevelandart.org/art/1960.81",
+              "checkedAt": "2026-12-24",
+              "verification": "source"
+            },
+            "depicted": [
+              {
+                "id": "giverny-monet-pond",
+                "name": "莫奈花园的睡莲池",
+                "region": "法国诺曼底吉维尼",
+                "note": "馆方说明，画中是莫奈在吉维尼自家花园里开辟的睡莲池。画面没有池岸，地图指向花园，具体作画位置未核实。",
+                "mapQuery": "Maison et jardins de Claude Monet, 84 rue Claude Monet, Giverny, France",
+                "sourceUrl": "https://www.clevelandart.org/art/1960.81",
+                "checkedAt": "2026-12-24",
+                "verification": "source"
+              }
+            ]
+          },
+          "imageKey": "cma-monet-water-lilies-1960-81.jpg",
+          "width": 6388,
+          "height": 2970,
+          "rights": {
+            "label": "公有领域图像 · CC0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "credit": "Claude Monet, Water Lilies (Agapanthus), c. 1915–26. The Cleveland Museum of Art, John L. Severance Fund and an anonymous gift, 1960.81.",
+            "usage": "使用克利夫兰艺术博物馆提供的全尺寸 TIFF，按原尺寸转为 JPEG（质量 95，4:4:4），保留完整画面。"
+          },
+          "observation": "一大片蓝紫色从画幅上沿铺到中间，下方渐渐透出绿色。浅色的椭圆一簇簇横着排开。右下角有几笔橙黄和红色，四边都看不到池岸。",
+          "evidence": "克利夫兰艺术博物馆将此画定为约1915至1926年，解说提到阳光透入水中又从水面反射出来。馆方开放目录将这幅画的图像标为 CC0。",
+          "analysis": {
+            "structure": "看上方那一簇睡莲，短短的横笔把叶片托在水面。目光移到叶片之间，大片蓝紫色里又浮出一道道竖着的绿痕。池岸留在画外，一时很难分清哪些颜色来自水下，哪些是倒影。",
+            "borrow": "画水面可以只画漂浮物和它们之间的颜色。让叶片的边缘清楚些，把倒影的边缘揉开，水面就有了深浅。",
+            "application": "给池塘观察手册画跨页时，把几片浮叶分放在书脊两侧，让一片连续的树影从页缝穿过去。"
+          },
+          "writing": {
+            "author": "codex",
+            "referenceSources": [
+              "https://www.clevelandart.org/art/1960.81",
+              "https://openaccess-api.clevelandart.org/api/artworks/1960.81",
+              "https://www.clevelandart.org/open-access",
+              "https://creativecommons.org/publicdomain/zero/1.0/",
+              "https://openaccess-cdn.clevelandart.org/1960.81/1960.81_full.tif",
+              "https://claudemonetgiverny.fr/en/decouvrir/water-lily-pond/"
+            ],
+            "generatedAt": "2026-12-24T05:09:33.883Z",
+            "inputHash": "07716ca43e62c843f5dc5089de5c8ff5c2829f86b54470336a846161e5ac4e10"
+          },
+          "addedAt": "2026-12-24T05:09:33.883Z"
         }
       ]
     }
