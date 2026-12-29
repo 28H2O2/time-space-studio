@@ -1264,6 +1264,207 @@
           "addedAt": "2026-12-24T05:09:33.883Z"
         }
       ]
+    },
+    {
+      "id": "queue-sailboats-near-and-far",
+      "notBefore": "2026-12-30",
+      "title": "帆船的远近",
+      "approvedBy": "codex",
+      "approvedAt": "2026-12-29T03:28:09.659Z",
+      "featuredIds": [
+        "cma-windy-landscape-sailboat-1982-131",
+        "cma-huys-four-master-1980-105",
+        "cma-denis-belon-yacht-2020-110"
+      ],
+      "artworks": [
+        {
+          "id": "cma-windy-landscape-sailboat-1982-131",
+          "title": "风中山水与帆船",
+          "titleOriginal": "Windy Landscape with Sailboat",
+          "creator": "作者未知，日本室町时代",
+          "year": "15世纪中叶",
+          "category": "time-space",
+          "methods": [
+            "纸本水墨",
+            "留白"
+          ],
+          "topics": [
+            "水边居所",
+            "远帆"
+          ],
+          "sourceUrl": "https://www.clevelandart.org/art/1982.131",
+          "locations": {
+            "collection": {
+              "id": "cleveland-museum-of-art",
+              "name": "克利夫兰艺术博物馆",
+              "region": "美国俄亥俄州克利夫兰市",
+              "mapQuery": "Cleveland Museum of Art, 11150 East Boulevard, Cleveland, Ohio, USA",
+              "note": "纸本水墨立轴，画心高83.2厘米、宽30.2厘米。馆藏编号 1982.131。",
+              "sourceUrl": "https://www.clevelandart.org/art/1982.131",
+              "checkedAt": "2026-12-29",
+              "verification": "source"
+            }
+          },
+          "imageKey": "cma-windy-landscape-sailboat-1982-131.jpg",
+          "width": 3005,
+          "height": 7865,
+          "rights": {
+            "label": "公有领域图像 · CC0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "credit": "Windy Landscape with Sailboat, mid-1400s. Japan, Muromachi period. The Cleveland Museum of Art, John L. Severance Fund, 1982.131.",
+            "usage": "使用克利夫兰艺术博物馆提供的全尺寸 TIFF，按原尺寸转为 JPEG（质量 95，4:4:4），保留完整画面。"
+          },
+          "observation": "岸边的船藏在松树下，桅杆伸进枝叶。往右上方看，另一条船斜着浮在一片淡墨里，船帆弯成半圆。再往上，几道山脊时断时续。",
+          "evidence": "克利夫兰艺术博物馆将这幅立轴断为日本室町时代的作品，未列出作者。馆方说楼中人已经离任，正越过帆船望向远山，未指明水边居所的地点。",
+          "analysis": {
+            "structure": "把远处那条船遮住，松梢和山脚之间的空白很容易看成雾。小船一出现，水面就从岸边一直铺到了山下。两条船之间，几乎找不到一道波纹。",
+            "borrow": "画一片辽阔的水域时，试着省去水纹，只在远处留一面小帆。挪动它，看水面在哪里接上山脚。",
+            "application": "给湖区步道画导览插图，可以让近岸的船挨着码头，湖心的船单独落在纸白处，给读者留出一段开阔的湖面。"
+          },
+          "writing": {
+            "author": "codex",
+            "referenceSources": [
+              "https://www.clevelandart.org/art/1982.131",
+              "https://openaccess-api.clevelandart.org/api/artworks/1982.131",
+              "https://www.clevelandart.org/open-access",
+              "https://creativecommons.org/publicdomain/zero/1.0/",
+              "https://openaccess-cdn.clevelandart.org/1982.131/1982.131_full.tif"
+            ],
+            "generatedAt": "2026-12-29T03:28:09.524Z",
+            "inputHash": "78b854061962100875322a66197426ec5f35db3e1e93eac1eeed97f7e648fb91"
+          },
+          "addedAt": "2026-12-29T03:28:09.524Z"
+        },
+        {
+          "id": "cma-huys-four-master-1980-105",
+          "title": "帆船系列·驶向大海的武装四桅船",
+          "titleOriginal": "Sailing Vessels: Armed Four-Master Putting Out to Sea",
+          "creator": "弗兰斯·赫伊斯据老彼得·勃鲁盖尔的设计刻制",
+          "year": "1561至1565年（馆方编目年代）",
+          "category": "time-space",
+          "methods": [
+            "雕版画",
+            "疏密对照"
+          ],
+          "topics": [
+            "四桅船",
+            "港城"
+          ],
+          "sourceUrl": "https://www.clevelandart.org/art/1980.105",
+          "locations": {
+            "collection": {
+              "id": "cleveland-museum-of-art",
+              "name": "克利夫兰艺术博物馆",
+              "region": "美国俄亥俄州克利夫兰市",
+              "mapQuery": "Cleveland Museum of Art, 11150 East Boulevard, Cleveland, Ohio, USA",
+              "isImpression": true,
+              "note": "查尔斯·G. 普拉斯夫妇收藏的雕版画印本，馆藏编号 1980.105。",
+              "sourceUrl": "https://www.clevelandart.org/art/1980.105",
+              "checkedAt": "2026-12-29",
+              "verification": "source"
+            }
+          },
+          "imageKey": "cma-huys-four-master-1980-105.jpg",
+          "width": 4995,
+          "height": 3816,
+          "rights": {
+            "label": "公有领域图像 · CC0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "credit": "After Pieter Bruegel, engraved by Frans Huys, Sailing Vessels: Armed Four-Master Putting Out to Sea, 1561–65. The Cleveland Museum of Art, Mr. and Mrs. Charles G. Prasse Collection, 1980.105.",
+            "usage": "使用克利夫兰艺术博物馆提供的全尺寸 TIFF，按原尺寸转为 JPEG（质量 95，4:4:4），保留完整画面。"
+          },
+          "observation": "船头一面大帆向左鼓起，帆脚旁边有人攀着斜杆。透过交叉的缆绳能看见城墙。画面最左边，海天交界处还有一小片黑帆。",
+          "evidence": "克利夫兰艺术博物馆的目录把设计和刻制分开署名，印本来自普拉斯夫妇收藏。馆方提及背景中的城防建筑，没有给出港城的名称。",
+          "analysis": {
+            "structure": "左边那片黑帆比大船上的人还小。目光从黑帆移到船头，先能分辨出帆布的接缝，再往下，连船身上一排炮口都数得清。细节逐渐增多，大船像是驶到了眼前。",
+            "borrow": "同一画面里放几条船，最远的一条只留剪影，把能数清的细节集中在近船上。",
+            "application": "做港口史展板时，让远处的船队横过海平线，在前景放大一条船，把索具和炮口的标注引到页边。"
+          },
+          "writing": {
+            "author": "codex",
+            "referenceSources": [
+              "https://www.clevelandart.org/art/1980.105",
+              "https://openaccess-api.clevelandart.org/api/artworks/1980.105",
+              "https://www.clevelandart.org/open-access",
+              "https://creativecommons.org/publicdomain/zero/1.0/",
+              "https://openaccess-cdn.clevelandart.org/1980.105/1980.105_full.tif"
+            ],
+            "generatedAt": "2026-12-29T03:28:09.589Z",
+            "inputHash": "d8c242848cfb1a04aab61db5f34460e51e1e719ce774df3cb5a780e31233a9b4"
+          },
+          "addedAt": "2026-12-29T03:28:09.589Z"
+        },
+        {
+          "id": "cma-denis-belon-yacht-2020-110",
+          "title": "贝隆河上的游艇祝福仪式",
+          "titleOriginal": "Blessing of a Yacht on the Belon River",
+          "creator": "莫里斯·德尼",
+          "year": "1899年",
+          "category": "time-space",
+          "methods": [
+            "布面油画",
+            "前景遮挡"
+          ],
+          "topics": [
+            "贝隆河",
+            "河岸观众"
+          ],
+          "sourceUrl": "https://www.clevelandart.org/art/2020.110",
+          "locations": {
+            "collection": {
+              "id": "cleveland-museum-of-art",
+              "name": "克利夫兰艺术博物馆",
+              "region": "美国俄亥俄州克利夫兰市",
+              "mapQuery": "Cleveland Museum of Art, 11150 East Boulevard, Cleveland, Ohio, USA",
+              "note": "布面油画，画布高75厘米、宽80厘米。馆藏编号 2020.110。",
+              "sourceUrl": "https://www.clevelandart.org/art/2020.110",
+              "checkedAt": "2026-12-29",
+              "verification": "source"
+            },
+            "depicted": [
+              {
+                "id": "belon-river-brittany",
+                "name": "贝隆河",
+                "region": "法国布列塔尼",
+                "note": "画中是贝隆河上的祝福仪式。地图指向河流，未核实画家所在的河岸或船只停泊的位置。",
+                "mapQuery": "Rivière du Bélon, Bretagne, France",
+                "sourceUrl": "https://www.clevelandart.org/art/2020.110",
+                "checkedAt": "2026-12-29",
+                "verification": "source"
+              }
+            ]
+          },
+          "imageKey": "cma-denis-belon-yacht-2020-110.jpg",
+          "width": 10778,
+          "height": 10084,
+          "rights": {
+            "label": "公有领域图像 · CC0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "credit": "Maurice Denis, Blessing of a Yacht on the Belon River, 1899. The Cleveland Museum of Art, Nancy F. and Joseph P. Keithley Collection Gift, 2020.110.",
+            "usage": "使用克利夫兰艺术博物馆提供的全尺寸 TIFF，按原尺寸转为 JPEG（质量 70，4:2:0），保留完整画面。"
+          },
+          "observation": "两棵深色树干从画面下沿附近一直伸到顶端。树干之间露出一串彩旗和半截船身，左上角的绿帆却能看全。岸上浅蓝绿色的头巾排成一行。",
+          "evidence": "克利夫兰艺术博物馆将这幅画定在1899年夏，题名与解说都指向布列塔尼的贝隆河。解说还提到德尼当时和家人在勒普尔迪度假，未指明画中河岸的确切位置。",
+          "analysis": {
+            "structure": "最靠近画面中央的船，偏偏被树干挡住了两边。想看清它，视线得从树缝里穿过去。岸边的人也朝着河面站成一排，观画的人仿佛比他们又往后站了几步。",
+            "borrow": "先定下观众站在哪里，再决定前景要挡住多少。哪怕只露出一截桅杆和几面彩旗，也能让人认出河上的船。",
+            "application": "拍岸边的帆船赛时，可以从观众身后取景。等一面亮帆驶入两人之间的空隙，连同两侧的肩膀一起拍下来。"
+          },
+          "writing": {
+            "author": "codex",
+            "referenceSources": [
+              "https://www.clevelandart.org/art/2020.110",
+              "https://openaccess-api.clevelandart.org/api/artworks/2020.110",
+              "https://www.clevelandart.org/open-access",
+              "https://creativecommons.org/publicdomain/zero/1.0/",
+              "https://openaccess-cdn.clevelandart.org/2020.110/2020.110_full.tif"
+            ],
+            "generatedAt": "2026-12-29T03:28:09.652Z",
+            "inputHash": "513b796c9b85dbf7fd95ec44c8fec61f906640ac718e8eadd89449033bdc1397"
+          },
+          "addedAt": "2026-12-29T03:28:09.652Z"
+        }
+      ]
     }
   ]
 }
