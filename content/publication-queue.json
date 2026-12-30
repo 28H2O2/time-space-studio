@@ -1252,6 +1252,232 @@
           "addedAt": "2026-12-29T03:28:09.652Z"
         }
       ]
+    },
+    {
+      "id": "queue-new-year-greetings",
+      "notBefore": "2026-12-31",
+      "title": "迎新年",
+      "approvedBy": "codex",
+      "approvedAt": "2026-12-30T05:09:37.381Z",
+      "featuredIds": [
+        "cma-li-shida-stone-lake-1980-178",
+        "cma-hatsune-writing-box-1970-28",
+        "met-new-year-old-new-york-700939"
+      ],
+      "artworks": [
+        {
+          "id": "cma-li-shida-stone-lake-1980-178",
+          "title": "石湖村舍",
+          "titleOriginal": "New Year's Day in a Village at Stone Lake",
+          "creator": "李士达",
+          "year": "1609年",
+          "category": "time-space",
+          "methods": [
+            "纸本水墨淡设色",
+            "俯瞰取景"
+          ],
+          "topics": [
+            "拜年",
+            "江南水乡"
+          ],
+          "sourceUrl": "https://www.clevelandart.org/art/1980.178",
+          "locations": {
+            "collection": {
+              "id": "cleveland-museum-of-art",
+              "name": "克利夫兰艺术博物馆",
+              "region": "美国俄亥俄州克利夫兰市",
+              "mapQuery": "Cleveland Museum of Art, 11150 East Boulevard, Cleveland, Ohio, USA",
+              "note": "纸本水墨淡设色册页，高33.3厘米、宽53厘米。馆藏编号 1980.178。",
+              "sourceUrl": "https://www.clevelandart.org/art/1980.178",
+              "checkedAt": "2026-12-30",
+              "verification": "source"
+            },
+            "depicted": [
+              {
+                "id": "shihu-suzhou",
+                "name": "石湖一带的水村",
+                "region": "中国江苏省苏州市西南",
+                "note": "馆方题名点出石湖，解说把水村归入江南，并推测李士达作画时可能想到苏州故乡。地图只标示石湖，画里的木桥和村舍未能对应到具体旧址。",
+                "mapQuery": "石湖，苏州市，江苏省，中国",
+                "sourceUrl": "https://www.clevelandart.org/art/1980.178",
+                "checkedAt": "2026-12-30",
+                "verification": "source"
+              }
+            ]
+          },
+          "imageKey": "cma-li-shida-stone-lake-1980-178.jpg",
+          "width": 12490,
+          "height": 7694,
+          "rights": {
+            "label": "公有领域图像 · CC0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "credit": "Li Shida, New Year's Day in a Village at Stone Lake (石湖村舍), 1609. The Cleveland Museum of Art, Andrew R. and Martha Holden Jennings Fund, 1980.178.",
+            "usage": "采用克利夫兰艺术博物馆提供的全尺寸 TIFF，按原尺寸转为 JPEG（质量 71，4:4:4），保留完整画面。"
+          },
+          "observation": "一座窄木桥从右下方的树丛伸到院门前。桥上有个穿长袍的人。门外两人弯着腰，手里各拿着一面圆锣。隔着一排屋瓦，还能看见屋里围坐的客人。",
+          "evidence": "克利夫兰艺术博物馆将这页《石湖村舍》著录为李士达1609年所作。馆方解说提到新年拜访长辈的习俗，门前有人敲锣报客，院里有孩子放爆竹，屋里有人温酒待客。",
+          "analysis": {
+            "structure": "木桥的左端离院门只有几步远。沿桥走到门前，目光再往上抬，便越过门房看进了正屋。一趟拜年的路，在这张册页上拐了个弯。",
+            "borrow": "画一条通往屋内的路，可以把视点抬高到刚好看过前排屋顶。门槛还在，读者也看得到进门后会遇见谁。",
+            "application": "给老宅画开放日请柬，把走到院门前的最后一段路画清楚，再从屋檐上方露出签到桌。来客在门外就能认出接待处。"
+          },
+          "writing": {
+            "author": "codex",
+            "referenceSources": [
+              "https://www.clevelandart.org/art/1980.178",
+              "https://openaccess-api.clevelandart.org/api/artworks/1980.178",
+              "https://www.suzhou.gov.cn/szwgjyhsj/yhsjjbgk/202110/66b0f2bdecbb494dae5784770bbaa786.shtml",
+              "https://www.clevelandart.org/open-access",
+              "https://creativecommons.org/publicdomain/zero/1.0/",
+              "https://openaccess-cdn.clevelandart.org/1980.178/1980.178_full.tif"
+            ],
+            "generatedAt": "2026-12-30T05:09:37.357Z",
+            "inputHash": "87ab70ab48d600e19e088d82caccfc863379381e5ba3229eada465ace65e367b"
+          },
+          "addedAt": "2026-12-30T05:09:37.357Z"
+        },
+        {
+          "id": "cma-hatsune-writing-box-1970-28",
+          "title": "《源氏物语》初音莳绘砚箱",
+          "titleOriginal": "Writing Box (Suzuribako) with the “First Song” (Hatsune) Chapter from the Tale of Genji",
+          "creator": "作者未知，日本明治时期",
+          "year": "20世纪初",
+          "category": "art",
+          "methods": [
+            "金银莳绘",
+            "文字入画"
+          ],
+          "topics": [
+            "初音",
+            "新年"
+          ],
+          "sourceUrl": "https://www.clevelandart.org/art/1970.28",
+          "locations": {
+            "collection": {
+              "id": "cleveland-museum-of-art",
+              "name": "克利夫兰艺术博物馆",
+              "region": "美国俄亥俄州克利夫兰市",
+              "mapQuery": "Cleveland Museum of Art, 11150 East Boulevard, Cleveland, Ohio, USA",
+              "note": "木胎漆砚箱，饰金银莳绘、切金和金属镶嵌。纽曼·T. 哈尔沃森夫妇赠，馆藏编号 1970.28。图中为合盖的整件砚箱。",
+              "sourceUrl": "https://www.clevelandart.org/art/1970.28",
+              "checkedAt": "2026-12-30",
+              "verification": "source"
+            },
+            "depicted": [
+              {
+                "id": "genji-murasaki-garden",
+                "name": "《源氏物语》中紫之上的庭园",
+                "note": "馆方将盒上的庭园认作《初音》一帖中光源氏和紫之上共赏的庭园。此处记的是小说场景，无法据此定位一座现存园林。",
+                "sourceUrl": "https://www.clevelandart.org/art/1970.28",
+                "checkedAt": "2026-12-30",
+                "verification": "source"
+              }
+            ]
+          },
+          "imageKey": "cma-hatsune-writing-box-1970-28.jpg",
+          "width": 9499,
+          "height": 6076,
+          "rights": {
+            "label": "公有领域图像 · CC0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "credit": "Writing Box (Suzuribako) with the “First Song” (Hatsune) Chapter from the Tale of Genji, early 1900s. The Cleveland Museum of Art, Gift of Mr. and Mrs. Newman T. Halvorson, 1970.28.",
+            "usage": "采用克利夫兰艺术博物馆提供的全尺寸 TIFF，按原尺寸转为 JPEG（质量 93，4:4:4），保留完整画面。"
+          },
+          "observation": "盒盖左边的屋檐斜伸向树梢，桥栏弯过左下角。桥边和树根旁各有一个凸起的金字。顺着盒盖的弧边往下看，侧面还能看到一排细密的梁柱。",
+          "evidence": "克利夫兰艺术博物馆把这件砚箱断为20世纪初，未列出作者。馆方解说指出，图中的“初”和“音”取自《源氏物语》的篇名，指新春莺鸟的第一声啼鸣。盒内盛水的砚滴也做成了鸟形。",
+          "analysis": {
+            "structure": "两个字隔着一段水面。目光从树根移向桥栏，沿途有花朵和石块，金字和它们差不多大，得凑近才读得出来。",
+            "borrow": "给题字找一处能落脚的地方。沿着桥栏安放一笔，让字的转折顺着栏杆走。",
+            "application": "做一套新年书签，可以把同一句祝词分藏在几幅小景里。书签并排摆好，读者沿着一条小径就能找齐整句话。"
+          },
+          "writing": {
+            "author": "codex",
+            "referenceSources": [
+              "https://www.clevelandart.org/art/1970.28",
+              "https://openaccess-api.clevelandart.org/api/artworks/1970.28",
+              "https://www.clevelandart.org/art/1970.28.b",
+              "https://www.clevelandart.org/art/1970.28.a",
+              "https://www.clevelandart.org/open-access",
+              "https://creativecommons.org/publicdomain/zero/1.0/",
+              "https://openaccess-cdn.clevelandart.org/1970.28/1970.28_full.tif"
+            ],
+            "generatedAt": "2026-12-30T05:09:37.357Z",
+            "inputHash": "53be44b86ad1678bf5e6443b768f936efb7c8c55934a20b259a1959d13ce5a9a"
+          },
+          "addedAt": "2026-12-30T05:09:37.357Z"
+        },
+        {
+          "id": "met-new-year-old-new-york-700939",
+          "title": "旧纽约的新年",
+          "titleOriginal": "New Year's Day in Old New York, from \"The Graphic\" Christmas Number",
+          "creator": "据乔治·亨利·鲍顿的画作刻印，刻工未知",
+          "year": "1882年12月2日",
+          "category": "graphic",
+          "methods": [
+            "彩色木口木刻",
+            "人物分组"
+          ],
+          "topics": [
+            "街头问候",
+            "旧纽约"
+          ],
+          "sourceUrl": "https://www.metmuseum.org/art/collection/search/700939",
+          "locations": {
+            "collection": {
+              "id": "metropolitan-museum-of-art",
+              "name": "大都会艺术博物馆",
+              "region": "美国纽约州纽约市",
+              "mapQuery": "The Metropolitan Museum of Art, New York, USA",
+              "note": "《图画报》（The Graphic）圣诞号彩色木口木刻印本，纸张高40厘米、宽28.5厘米。多纳托·埃斯波西托于2015年捐赠，馆藏编号 2015.653.13。",
+              "sourceUrl": "https://www.metmuseum.org/art/collection/search/700939",
+              "checkedAt": "2026-12-30",
+              "verification": "source",
+              "isImpression": true
+            },
+            "depicted": [
+              {
+                "id": "old-new-york-seventeenth-century",
+                "name": "17世纪的纽约",
+                "region": "今美国纽约州纽约市",
+                "note": "大都会艺术博物馆将画面解读为对17世纪纽约的想象。1882年是图版的刊印年份，画中街道没有确切地址。地图只指向今天的纽约市。",
+                "mapQuery": "New York City, New York, USA",
+                "sourceUrl": "https://www.metmuseum.org/art/collection/search/700939",
+                "checkedAt": "2026-12-30",
+                "verification": "source"
+              }
+            ]
+          },
+          "imageKey": "met-new-year-old-new-york-700939.jpg",
+          "width": 2692,
+          "height": 3704,
+          "rights": {
+            "label": "公有领域图像 · CC0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "credit": "After George Henry Boughton, New Year's Day in Old New York, from \"The Graphic\" Christmas Number, December 2, 1882. The Metropolitan Museum of Art, Gift of Donato Esposito, 2015, 2015.653.13.",
+            "usage": "采用大都会艺术博物馆提供的原始 JPEG，保留整张纸及页脚题记。"
+          },
+          "observation": "男子一手托着女子戴手套的手，另一手把羽饰帽举过头顶。两人身后，左边有人举着一张纸，右边几个人在门前交谈。屋顶和脚下的街面都覆着雪。",
+          "evidence": "大都会艺术博物馆将这张彩色木口木刻著录为据鲍顿的画作刻印，未列刻工姓名。页脚印有《图画报》圣诞号和年份，馆方将刊印日期定为1882年12月2日。",
+          "analysis": {
+            "structure": "后排的人头几乎排成一条横线。前面两个人的脸也落在这条线上，男子举起的帽子却高出一截，绿色的羽毛几乎碰到屋顶。",
+            "borrow": "想让人从一群人中认出主角，可以给他留出举手的空间。手里的东西一旦高过人群，视线就会顺着手臂落回他脸上。",
+            "application": "画车站接人的插图时，把接站牌举到人群上方。再从举牌人的视线看过去，让刚出站的旅客在画面另一头招手。"
+          },
+          "writing": {
+            "author": "codex",
+            "referenceSources": [
+              "https://www.metmuseum.org/art/collection/search/700939",
+              "https://collectionapi.metmuseum.org/public/collection/v1/objects/700939",
+              "https://www.metmuseum.org/about-the-met/policies-and-documents/open-access",
+              "https://creativecommons.org/publicdomain/zero/1.0/",
+              "https://images.metmuseum.org/CRDImages/dp/original/DP861778.jpg"
+            ],
+            "generatedAt": "2026-12-30T05:09:37.357Z",
+            "inputHash": "1c0d7f66cec41dc756f599e30ff75ade48f236b7a1f9b825d1430f480c705566"
+          },
+          "addedAt": "2026-12-30T05:09:37.357Z"
+        }
+      ]
     }
   ]
 }
