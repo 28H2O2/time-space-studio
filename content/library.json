@@ -1,6 +1,193 @@
 {
   "artworks": [
     {
+      "id": "cma-cezanne-brook-1958-20",
+      "title": "溪流的色块",
+      "titleOriginal": "The Brook",
+      "creator": "保罗·塞尚（1839–1906）",
+      "year": "约1895–1900年",
+      "category": "art",
+      "methods": [
+        "油彩笔触",
+        "色面叠置"
+      ],
+      "topics": [
+        "溪流",
+        "树丛"
+      ],
+      "sourceUrl": "https://www.clevelandart.org/art/1958.20",
+      "locations": {
+        "collection": {
+          "id": "cleveland-museum-of-art",
+          "name": "克利夫兰艺术博物馆",
+          "region": "美国俄亥俄州克利夫兰市",
+          "note": "布面油画，图像对应馆藏编号1958.20的完整实物。",
+          "mapQuery": "Cleveland Museum of Art, 11150 East Boulevard, Cleveland, Ohio, USA",
+          "sourceUrl": "https://www.clevelandart.org/art/1958.20",
+          "verification": "source",
+          "checkedAt": "2026-12-20"
+        },
+        "depicted": [
+          {
+            "id": "arc-river-aix-en-provence",
+            "name": "阿克河谷",
+            "region": "法国普罗旺斯地区艾克斯附近",
+            "note": "馆方指出，画中是阿克河谷，河流从塞尚在普罗旺斯艾克斯的住所东南方经过。地图只标示河流，具体写生点未核实。",
+            "mapQuery": "Arc River, Aix-en-Provence, France",
+            "sourceUrl": "https://www.clevelandart.org/art/1958.20",
+            "verification": "source",
+            "checkedAt": "2026-12-22"
+          }
+        ]
+      },
+      "imageKey": "cma-cezanne-brook-1958-20.jpg",
+      "width": 3400,
+      "height": 2460,
+      "rights": {
+        "label": "公有领域图像 · CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "The Brook, c. 1895–1900. Paul Cezanne (French, 1839–1906). Oil on fabric; framed: 74.9 x 97.2 cm; unframed: 59.2 x 81 cm. The Cleveland Museum of Art, Bequest of Leonard C. Hanna Jr., 1958.20",
+        "usage": "采用馆方开放的印刷级 JPEG 原图，保留馆藏署名。"
+      },
+      "observation": "蓝绿和浅橙色笔触组成一条弯曲溪流，深色树干从左右上方伸入画面。左侧树丛较密，右侧露出天空，水面反射周围的色块。",
+      "evidence": "馆方说明画面描绘普罗旺斯艾克斯附近的阿克河谷，并以不同色调的笔触组织树叶、枝干和溪流，而不是先勾轮廓。",
+      "analysis": {
+        "structure": "溪流从前景向中景收束，树枝在上方形成框架，水面反光把左右色块重新连接。",
+        "borrow": "用相邻色块而非轮廓线区分水、树叶和枝干，观察色彩如何承担空间分界。",
+        "application": "制作环境导览图时，可先用色面标出水体和植被，再以少量线条补充路径与边界。"
+      },
+      "writing": {
+        "author": "codex",
+        "referenceSources": [
+          "https://www.clevelandart.org/art/1958.20",
+          "https://openaccess-api.clevelandart.org/api/artworks/135173",
+          "https://www.clevelandart.org/open-access",
+          "https://creativecommons.org/publicdomain/zero/1.0/",
+          "https://openaccess-cdn.clevelandart.org/1958.20/1958.20_print.jpg"
+        ],
+        "generatedAt": "2026-12-20T05:10:04.000Z",
+        "inputHash": "6bb35aeb68d003512cac4fccdfbcb47ad4cb66f08a61d0b25e631f247f7b06f7"
+      },
+      "addedAt": "2026-12-31T00:06:11.142Z"
+    },
+    {
+      "id": "cma-martin-landscape-1946-291",
+      "title": "低丘与薄云",
+      "titleOriginal": "Landscape",
+      "creator": "霍默·道奇·马丁（1836–1897）",
+      "year": "1896年",
+      "category": "art",
+      "methods": [
+        "水彩渲染",
+        "远近色阶"
+      ],
+      "topics": [
+        "丘陵",
+        "地平线"
+      ],
+      "sourceUrl": "https://www.clevelandart.org/art/1946.291",
+      "locations": {
+        "collection": {
+          "id": "cleveland-museum-of-art",
+          "name": "克利夫兰艺术博物馆",
+          "region": "美国俄亥俄州克利夫兰市",
+          "note": "纸本水彩，图像对应馆藏编号1946.291的完整实物。",
+          "mapQuery": "Cleveland Museum of Art, 11150 East Boulevard, Cleveland, Ohio, USA",
+          "sourceUrl": "https://www.clevelandart.org/art/1946.291",
+          "verification": "source",
+          "checkedAt": "2026-12-20"
+        }
+      },
+      "imageKey": "cma-martin-landscape-1946-291.jpg",
+      "width": 3400,
+      "height": 2430,
+      "rights": {
+        "label": "公有领域图像 · CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "Landscape, 1896. Homer Dodge Martin (American, 1836–1897). Watercolor; overall: 24.8 x 34.4 cm. The Cleveland Museum of Art, In memory of Ralph King, gift of Mrs. Ralph King; Ralph T. Woods, Charles G. King; and Frances King Schafer, 1946.291",
+        "usage": "采用馆方开放的印刷级 JPEG 原图，保留馆藏署名。"
+      },
+      "observation": "天空以浅蓝、灰和淡粉色的透明水彩铺开，中央低矮灰岩被红褐与深绿色植被围住。远处地形压成一条细蓝线，右下角有签名和日期。",
+      "evidence": "馆方将此件记为马丁1896年的水彩画，页面未指明画中具体地点。",
+      "analysis": {
+        "structure": "大面积天空压低地形，中央岩块和细地平线把视线固定在中远景。",
+        "borrow": "让透明色层叠出天气和距离，不用硬边线分隔每一块地形。",
+        "application": "设计天气图例时可用半透明色层表示不确定边界，把明确的地标留在较低对比度的背景中。"
+      },
+      "writing": {
+        "author": "codex",
+        "referenceSources": [
+          "https://www.clevelandart.org/art/1946.291",
+          "https://openaccess-api.clevelandart.org/api/artworks/124812",
+          "https://www.clevelandart.org/open-access",
+          "https://creativecommons.org/publicdomain/zero/1.0/",
+          "https://openaccess-cdn.clevelandart.org/1946.291/1946.291_print.jpg"
+        ],
+        "generatedAt": "2026-12-20T05:10:04.000Z",
+        "inputHash": "662ae3aaa855d8204ab29d9aee8ec8848c334aebdfbc829ad4957cf71d29119f"
+      },
+      "addedAt": "2026-12-31T00:06:11.142Z"
+    },
+    {
+      "id": "cma-jacque-landscape-1921-1463",
+      "title": "树荫下的弯路",
+      "titleOriginal": "Landscape",
+      "creator": "夏尔-埃米尔·雅克（1813–1894）",
+      "year": "1864年",
+      "category": "graphic",
+      "methods": [
+        "蚀刻排线",
+        "路径引导"
+      ],
+      "topics": [
+        "乡野",
+        "树木"
+      ],
+      "sourceUrl": "https://www.clevelandart.org/art/1921.1463",
+      "locations": {
+        "collection": {
+          "id": "cleveland-museum-of-art",
+          "name": "克利夫兰艺术博物馆",
+          "region": "美国俄亥俄州克利夫兰市",
+          "note": "蚀刻版画印本，图像对应馆藏编号1921.1463的纸本印本。",
+          "mapQuery": "Cleveland Museum of Art, 11150 East Boulevard, Cleveland, Ohio, USA",
+          "isImpression": true,
+          "sourceUrl": "https://www.clevelandart.org/print/art/1921.1463",
+          "verification": "source",
+          "checkedAt": "2026-12-24"
+        }
+      },
+      "imageKey": "cma-jacque-landscape-1921-1463.jpg",
+      "width": 3400,
+      "height": 2307,
+      "rights": {
+        "label": "公有领域图像 · CC0",
+        "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "Landscape, 1864. Charles-Émile Jacque (French, 1813–1894). Etching. The Cleveland Museum of Art, Gift of Leonard C. Hanna Jr., 1921.1463",
+        "usage": "采用馆方开放的印刷级 JPEG 原图，保留馆藏署名。"
+      },
+      "observation": "弯曲小路从左下向中央树木靠近，右侧大树形成阴影，远处有小屋和栅栏。细碎排线画出草地与树冠，天空中散着几只鸟，人物、牛和羊位于中景。",
+      "evidence": "馆方将此件记为雅克1864年的蚀刻版画，页面描述了乡野景物但未给出具体地点。",
+      "analysis": {
+        "structure": "路径、中央高树和右侧树冠组成三段式纵深，人物和牲畜把景物尺度压低。",
+        "borrow": "用同方向短线织出草地和树叶，再让一条弯路穿过线性纹理成为阅读主轴。",
+        "application": "绘制公园导视图时，可用一条弯曲主路径串起树荫、开阔地和服务点，并用少量小人形标示尺度。"
+      },
+      "writing": {
+        "author": "codex",
+        "referenceSources": [
+          "https://www.clevelandart.org/art/1921.1463",
+          "https://openaccess-api.clevelandart.org/api/artworks/102827",
+          "https://www.clevelandart.org/open-access",
+          "https://creativecommons.org/publicdomain/zero/1.0/",
+          "https://openaccess-cdn.clevelandart.org/1921.1463/1921.1463_print.jpg"
+        ],
+        "generatedAt": "2026-12-20T05:10:04.000Z",
+        "inputHash": "a70e7d2b4cb7498912a1ba434ed03dcb88d019cf450cdc54a82eb5c7f1214b46"
+      },
+      "addedAt": "2026-12-31T00:06:11.142Z"
+    },
+    {
       "id": "cma-han-river-bottle-1986-86",
       "title": "汉江山水方瓶",
       "titleOriginal": "Square-shaped Bottle with the Scenery of the Han River",
@@ -11553,6 +11740,19 @@
   ],
   "batches": [
     {
+      "id": "daily-2026-12-31",
+      "date": "2026-12-31",
+      "featuredIds": [
+        "cma-cezanne-brook-1958-20",
+        "cma-martin-landscape-1946-291",
+        "cma-jacque-landscape-1921-1463"
+      ],
+      "status": "published",
+      "count": 3,
+      "createdAt": "2026-12-31T00:06:11.142Z",
+      "queueId": "queue-horizon-light"
+    },
+    {
       "id": "daily-2026-12-30",
       "date": "2026-12-30",
       "featuredIds": [
@@ -12326,5 +12526,5 @@
       "createdAt": "2026-10-22T04:49:27.635Z"
     }
   ],
-  "latestSuccess": "2026-12-30T00:06:20.709Z"
+  "latestSuccess": "2026-12-31T00:06:11.142Z"
 }
