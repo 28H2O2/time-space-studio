@@ -1277,6 +1277,197 @@
           "addedAt": "2026-12-30T05:09:37.357Z"
         }
       ]
+    },
+    {
+      "id": "queue-four-seasons-together",
+      "notBefore": "2027-01-01",
+      "title": "四季同图",
+      "approvedBy": "codex",
+      "approvedAt": "2026-12-31T05:11:45.081Z",
+      "featuredIds": [
+        "cma-yi-four-seasons-1976-92",
+        "met-bosse-four-seasons-371590",
+        "met-four-seasons-birds-42221"
+      ],
+      "artworks": [
+        {
+          "id": "cma-yi-four-seasons-1976-92",
+          "title": "四季山水图屏风",
+          "titleOriginal": "Landscape of the Four Seasons",
+          "creator": "Yi Sumun",
+          "year": "15世纪晚期",
+          "category": "time-space",
+          "methods": [
+            "纸本水墨淡设色",
+            "六曲屏风"
+          ],
+          "topics": [
+            "四季",
+            "山水长景"
+          ],
+          "sourceUrl": "https://www.clevelandart.org/art/1976.92",
+          "locations": {
+            "collection": {
+              "id": "cleveland-museum-of-art",
+              "name": "克利夫兰艺术博物馆",
+              "region": "美国俄亥俄州克利夫兰市",
+              "mapQuery": "Cleveland Museum of Art, 11150 East Boulevard, Cleveland, Ohio, USA",
+              "note": "纸本水墨淡设色六曲屏风一对，约翰·L. 塞弗伦斯基金购藏。图中两架屏风合编为 1976.92，单件编号为 1976.92.1 和 1976.92.2。",
+              "sourceUrl": "https://www.clevelandart.org/art/1976.92",
+              "checkedAt": "2026-12-31",
+              "verification": "source"
+            }
+          },
+          "imageKey": "cma-yi-four-seasons-1976-92.jpg",
+          "width": 10900,
+          "height": 6486,
+          "rights": {
+            "label": "公有领域图像 · CC0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "credit": "Yi Sumun, Landscape of the Four Seasons, late 1400s. The Cleveland Museum of Art, John L. Severance Fund, 1976.92.",
+            "usage": "采用克利夫兰艺术博物馆开放的整对屏风 TIFF 原图（16848 × 10026），等比缩至 10900 × 6486，转为 JPEG（质量 88），保留两架屏风的装裱边缘。"
+          },
+          "observation": "上面一架屏风的右边，两人站在拱桥最高处，桥头的树枝伸过一道折缝。往左，陡峭的山峰挡住了水面。下面一架的水面宽得多，两条小船排在临水的屋子前，一道折缝恰好穿过右边那条船。",
+          "evidence": "克利夫兰艺术博物馆将这对屏风著录在 Yi Sumun 名下，说明从右向左看可以看到四季推移。合件和两件单独的馆藏记录都未给山水指认具体地点。",
+          "analysis": {
+            "structure": "走到折缝，桥头的树枝还在往前伸，船身也接得上。真正让视线停下来的是上屏中央那座山。绕过山脚，另一边才露出柳树和屋顶。",
+            "borrow": "折页上的景物可以跨过折线。把人脸和动作留在纸面平整处，让树枝或水纹穿过折线，展开时就能顺着它们找到下一段。",
+            "application": "画一本河岸物候折页，让一条河从右向左穿过全年。沿岸几株柳树从光枝到垂绿，读者合起一折，还能对照相邻月份的枝梢。"
+          },
+          "writing": {
+            "author": "codex",
+            "referenceSources": [
+              "https://www.clevelandart.org/art/1976.92",
+              "https://openaccess-api.clevelandart.org/api/artworks/1976.92",
+              "https://www.clevelandart.org/art/1976.92.1",
+              "https://www.clevelandart.org/art/1976.92.2",
+              "https://www.clevelandart.org/open-access",
+              "https://creativecommons.org/publicdomain/zero/1.0/",
+              "https://openaccess-cdn.clevelandart.org/1976.92/1976.92_full.tif"
+            ],
+            "generatedAt": "2026-12-31T05:11:45.055Z",
+            "inputHash": "4f41c36f518d134b57ca3c347d4cc6db80067e400fce0d058e61ee638f83512a"
+          },
+          "addedAt": "2026-12-31T05:11:45.055Z"
+        },
+        {
+          "id": "met-bosse-four-seasons-371590",
+          "title": "四季圆图",
+          "titleOriginal": "The Four Seasons",
+          "creator": "亚伯拉罕·博斯（Abraham Bosse）",
+          "year": "17世纪中后期",
+          "category": "graphic",
+          "methods": [
+            "放射构图",
+            "蚀刻与雕版"
+          ],
+          "topics": [
+            "四季",
+            "阅读方向"
+          ],
+          "sourceUrl": "https://www.metmuseum.org/art/collection/search/371590",
+          "locations": {
+            "collection": {
+              "id": "metropolitan-museum-of-art",
+              "name": "大都会艺术博物馆",
+              "region": "美国纽约州纽约市",
+              "mapQuery": "The Metropolitan Museum of Art, 1000 Fifth Avenue, New York, USA",
+              "note": "圆形蚀刻与雕版印本，纸张高29.8厘米、宽30厘米。1957年购入，馆藏编号 57.569.1。",
+              "isImpression": true,
+              "sourceUrl": "https://www.metmuseum.org/art/collection/search/371590",
+              "checkedAt": "2026-12-31",
+              "verification": "source"
+            }
+          },
+          "imageKey": "met-bosse-four-seasons-371590.jpg",
+          "width": 3308,
+          "height": 3186,
+          "rights": {
+            "label": "公有领域图像 · CC0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "credit": "Abraham Bosse, The Four Seasons, mid to late 17th century. The Metropolitan Museum of Art, Purchase, The Elisha Whittelsey Collection, The Elisha Whittelsey Fund, 1957, 57.569.1.",
+            "usage": "使用大都会艺术博物馆的原始 JPEG，保留圆图外沿的四段法文和四周纸面。"
+          },
+          "observation": "圆心上方写着春，左边是夏，右边是秋，冬在下方。四位女子的脚都朝向圆心。上方的女子手拿鲜花，下方的女子裹着厚衣，头朝下。",
+          "evidence": "大都会艺术博物馆把这张印本定为17世纪中后期，署名亚伯拉罕·博斯。馆藏记录列出蚀刻和雕版两种技法，未指明人物身后的庭园或建筑所在。",
+          "analysis": {
+            "structure": "从春天往左看是夏天，再往下却到了冬天。要按时序找秋天，视线得横穿圆心。把纸转半圈，春冬便换了位置，夏秋也一样。",
+            "borrow": "把经常要对照的两项放在圆心两端。让每组图案和文字共用一个朝向，转到哪一组，图和字就一同正过来。",
+            "application": "给四人桌做一张节气餐垫，每人面前印一季菜谱。相对而坐的两个人可以比一比，同一种食材在相隔半年的两季各有什么吃法。"
+          },
+          "writing": {
+            "author": "codex",
+            "referenceSources": [
+              "https://www.metmuseum.org/art/collection/search/371590",
+              "https://collectionapi.metmuseum.org/public/collection/v1/objects/371590",
+              "https://www.metmuseum.org/about-the-met/policies-and-documents/open-access",
+              "https://creativecommons.org/publicdomain/zero/1.0/",
+              "https://images.metmuseum.org/CRDImages/dp/original/DP818286.jpg"
+            ],
+            "generatedAt": "2026-12-31T05:11:45.055Z",
+            "inputHash": "9f1156832926459978c0453576cb4bed2ff8bf927807071099b85d100739ce71"
+          },
+          "addedAt": "2026-12-31T05:11:45.055Z"
+        },
+        {
+          "id": "met-four-seasons-birds-42221",
+          "title": "五彩四季花鸟纹方瓶",
+          "titleOriginal": "Vase with flowers and birds of the four seasons",
+          "creator": "作者未知，清康熙时期景德镇窑",
+          "year": "18世纪初",
+          "category": "art",
+          "methods": [
+            "釉上五彩",
+            "分面构图"
+          ],
+          "topics": [
+            "四季",
+            "花鸟纹"
+          ],
+          "sourceUrl": "https://www.metmuseum.org/art/collection/search/42221",
+          "locations": {
+            "collection": {
+              "id": "metropolitan-museum-of-art",
+              "name": "大都会艺术博物馆",
+              "region": "美国纽约州纽约市",
+              "mapQuery": "The Metropolitan Museum of Art, 1000 Fifth Avenue, New York, USA",
+              "note": "景德镇窑五彩瓷方瓶，高48.9厘米。本杰明·奥尔特曼于1913年遗赠，馆藏编号 14.40.91。",
+              "sourceUrl": "https://www.metmuseum.org/art/collection/search/42221",
+              "checkedAt": "2026-12-31",
+              "verification": "source"
+            }
+          },
+          "imageKey": "met-four-seasons-birds-42221.jpg",
+          "width": 2911,
+          "height": 3880,
+          "rights": {
+            "label": "公有领域图像 · CC0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "credit": "Vase with flowers and birds of the four seasons, China, Qing dynasty, Kangxi period, early 18th century. The Metropolitan Museum of Art, Bequest of Benjamin Altman, 1913, 14.40.91.",
+            "usage": "采用大都会艺术博物馆提供的原始 JPEG，保留方瓶从口沿到底足的完整斜视图。"
+          },
+          "observation": "正对镜头的一面，枝头的鸟头朝下，旁边开着一朵大花，下方还有两只鸟。左侧露出一条窄面，柳叶从上沿垂下，红栏杆旁挤满了绿色的叶子。两幅画之间留着一道白棱。",
+          "evidence": "大都会艺术博物馆将四面花鸟纹分别解作春日的牡丹与雉鸡、夏日的荷塘与翠鸟、秋日的菊花与芙蓉，以及冬日的梅花与喜鹊。景德镇是窑址，馆方没有为花鸟图指定实景。",
+          "analysis": {
+            "structure": "照片里，春天占了宽宽的一面，夏天只露出窄窄一条。白棱两边的绿叶靠得很近，左边几乎连成一片，右边却隔着大片白釉。",
+            "borrow": "要让人知道转角后面还有一幅画，可以把最容易认的轮廓放在边上。这里只露出一小截下垂的柳叶，就和旁边向上伸的花枝分开了。",
+            "application": "给植物园做四面导览柱，每面画一季花木。把花期相接的两种植物放在同一条棱的两侧，游客沿小径走近时，一眼能看到眼下和下个月的花。"
+          },
+          "writing": {
+            "author": "codex",
+            "referenceSources": [
+              "https://www.metmuseum.org/art/collection/search/42221",
+              "https://collectionapi.metmuseum.org/public/collection/v1/objects/42221",
+              "https://www.metmuseum.org/about-the-met/policies-and-documents/open-access",
+              "https://creativecommons.org/publicdomain/zero/1.0/",
+              "https://images.metmuseum.org/CRDImages/as/original/DP350410.jpg"
+            ],
+            "generatedAt": "2026-12-31T05:11:45.055Z",
+            "inputHash": "682882414515114841860d4e22903ef47459f4b78ec5e103e5aa6d4bf9ffce87"
+          },
+          "addedAt": "2026-12-31T05:11:45.055Z"
+        }
+      ]
     }
   ]
 }
