@@ -1303,6 +1303,195 @@
           "addedAt": "2026-12-31T05:11:45.055Z"
         }
       ]
+    },
+    {
+      "id": "queue-butterfly-wings",
+      "notBefore": "2027-01-02",
+      "title": "蝴蝶的两翼",
+      "approvedBy": "codex",
+      "approvedAt": "2027-01-01T05:09:27.654Z",
+      "featuredIds": [
+        "cma-nims-butterfly-1934-140",
+        "cma-butterfly-nose-ornament-1990-263-2",
+        "met-butterflies-jp2270-54043"
+      ],
+      "artworks": [
+        {
+          "id": "cma-nims-butterfly-1934-140",
+          "title": "展翅的蝴蝶",
+          "titleOriginal": "Butterfly",
+          "creator": "玛丽·阿尔塔·尼姆斯（Mary Altha Nims）",
+          "year": "19世纪",
+          "category": "art",
+          "methods": [
+            "水彩晕染",
+            "斜向构图"
+          ],
+          "topics": [
+            "蝴蝶",
+            "翅面斑纹"
+          ],
+          "sourceUrl": "https://www.clevelandart.org/art/1934.140",
+          "locations": {
+            "collection": {
+              "id": "cleveland-museum-of-art",
+              "name": "克利夫兰艺术博物馆",
+              "region": "美国俄亥俄州克利夫兰市",
+              "mapQuery": "Cleveland Museum of Art, 11150 East Boulevard, Cleveland, Ohio, USA",
+              "note": "水彩画，理查德·西摩·贝厄姆赠，馆藏编号 1934.140。",
+              "sourceUrl": "https://www.clevelandart.org/art/1934.140",
+              "checkedAt": "2027-01-01",
+              "verification": "source"
+            }
+          },
+          "imageKey": "cma-nims-butterfly-1934-140.jpg",
+          "width": 3901,
+          "height": 3080,
+          "rights": {
+            "label": "公有领域图像 · CC0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "credit": "Mary Altha Nims, Butterfly, 1800s. The Cleveland Museum of Art, Gift of Richard Seymour Bayham, 1934.140.",
+            "usage": "取自克利夫兰艺术博物馆开放的全尺寸 TIFF，保留原始像素尺寸，转为 JPEG（质量 97），未裁切。"
+          },
+          "observation": "黑色的身体从左上斜向右下。两片绿翅上有红褐色波纹，蓝灰色的后翅各有三个圆斑。沿着左翅下缘，还能看到一圈淡灰色的影子。",
+          "evidence": "克利夫兰艺术博物馆将这幅水彩画著录在玛丽·阿尔塔·尼姆斯名下，年代只记到19世纪。画中只有一只蝴蝶，馆方未注明具体场所。",
+          "analysis": {
+            "structure": "左翅几乎平伸，右翅却直指纸的上角。把纸转到蝶身竖直的位置，再看后翅，左右各有一排圆斑沿着翅缘拐弯。",
+            "borrow": "画左右成对的花纹，可以先定身体的方向，再从两侧翅尖往回数斑点。这样即使整只蝴蝶斜放，也能比较两翼。",
+            "application": "做一张辨蝶图卡，在背面沿身体中线印一道折线。对着光把卡片折起来，看看左右翅上的斑点能重合几处。"
+          },
+          "writing": {
+            "author": "codex",
+            "referenceSources": [
+              "https://www.clevelandart.org/art/1934.140",
+              "https://openaccess-api.clevelandart.org/api/artworks/1934.140",
+              "https://www.clevelandart.org/open-access",
+              "https://creativecommons.org/publicdomain/zero/1.0/",
+              "https://openaccess-cdn.clevelandart.org/1934.140/1934.140_full.tif"
+            ],
+            "generatedAt": "2027-01-01T05:09:27.642Z",
+            "inputHash": "91173c6be540e0f8281ea6bd9c2354e73665a7e5457ddaa655f25884bfd9b7f6"
+          },
+          "addedAt": "2027-01-01T05:09:27.642Z"
+        },
+        {
+          "id": "cma-butterfly-nose-ornament-1990-263-2",
+          "title": "蝶形鼻饰",
+          "titleOriginal": "Butterfly Nose Ornament",
+          "creator": "未知",
+          "year": "公元150至200年",
+          "category": "graphic",
+          "methods": [
+            "石材雕刻",
+            "对称轮廓"
+          ],
+          "topics": [
+            "鼻饰",
+            "蝶形"
+          ],
+          "sourceUrl": "https://www.clevelandart.org/art/1990.263.2",
+          "locations": {
+            "collection": {
+              "id": "cleveland-museum-of-art",
+              "name": "克利夫兰艺术博物馆",
+              "region": "美国俄亥俄州克利夫兰市",
+              "mapQuery": "Cleveland Museum of Art, 11150 East Boulevard, Cleveland, Ohio, USA",
+              "note": "石质鼻饰，宽6.5厘米、高4.8厘米、厚0.4厘米。格鲁纳夫妇赠，馆藏编号 1990.263.2。馆方对石材的具体成分存疑。",
+              "sourceUrl": "https://www.clevelandart.org/art/1990.263.2",
+              "checkedAt": "2027-01-01",
+              "verification": "source"
+            }
+          },
+          "imageKey": "cma-butterfly-nose-ornament-1990-263-2.jpg",
+          "width": 4015,
+          "height": 3231,
+          "rights": {
+            "label": "公有领域图像 · CC0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "credit": "Butterfly Nose Ornament, 150–200 CE, Central Mexico, Teotihuacán, Classic period. The Cleveland Museum of Art, Gift of Mr. and Mrs. James C. Gruener, 1990.263.2.",
+            "usage": "取自克利夫兰艺术博物馆开放的全尺寸 TIFF，保留原始像素尺寸，转为 JPEG（质量 97），未裁切。"
+          },
+          "observation": "绿色石片上沿正中有一道宽缺口，左右各伸出一个圆头。两侧从最宽处向内收，下方又鼓出两个小圆瓣，各有一道向里卷的刻痕。黄褐色的石纹斜穿过中央。",
+          "evidence": "克利夫兰艺术博物馆将这件鼻饰归入墨西哥中部特奥蒂瓦坎文化的古典期，未列作者。馆方提到神庙下出土的同类饰物，这件鼻饰本身没有描绘神庙或其他地点。",
+          "analysis": {
+            "structure": "石纹从左下斜穿到右上，左右并不对称。遮住石片中间，只看两边同样深的凹口，仍能分清哪一对是大翅，哪一对是小翅。",
+            "borrow": "把蝴蝶简化成剪影时，先试着改变两侧凹口的高度。凹口往下挪一点，上翅就显得更宽大。",
+            "application": "给昆虫展做一枚蝶形橡皮章，先用黑纸剪个等大的样子。缩到门票一角试试看，两对翅膀分得清，再决定要不要刻里面的卷纹。"
+          },
+          "writing": {
+            "author": "codex",
+            "referenceSources": [
+              "https://www.clevelandart.org/art/1990.263.2",
+              "https://openaccess-api.clevelandart.org/api/artworks/1990.263.2",
+              "https://www.clevelandart.org/open-access",
+              "https://creativecommons.org/publicdomain/zero/1.0/",
+              "https://openaccess-cdn.clevelandart.org/1990.263.2/1990.263.2_full.tif"
+            ],
+            "generatedAt": "2027-01-01T05:09:27.651Z",
+            "inputHash": "85f467a49e1d6fbc9e678db64d99a71b633c79d768e05f2f5f6d0eab135df78c"
+          },
+          "addedAt": "2027-01-01T05:09:27.651Z"
+        },
+        {
+          "id": "met-butterflies-jp2270-54043",
+          "title": "群蝶",
+          "titleOriginal": "Butterflies",
+          "creator": "或为 Kubo Shunman",
+          "year": "19世纪",
+          "category": "graphic",
+          "methods": [
+            "木版印刷",
+            "多角度并置"
+          ],
+          "topics": [
+            "蝴蝶",
+            "飞行姿态"
+          ],
+          "sourceUrl": "https://www.metmuseum.org/art/collection/search/54043",
+          "locations": {
+            "collection": {
+              "id": "metropolitan-museum-of-art",
+              "name": "大都会艺术博物馆",
+              "region": "美国纽约州纽约市",
+              "mapQuery": "The Metropolitan Museum of Art, New York, USA",
+              "note": "纸本墨印设色摺物，出自木版画册，单页高14厘米、宽13.3厘米。哈夫迈耶夫人于1929年遗赠，馆藏编号 JP2270。",
+              "isImpression": true,
+              "sourceUrl": "https://www.metmuseum.org/art/collection/search/54043",
+              "checkedAt": "2027-01-01",
+              "verification": "source"
+            }
+          },
+          "imageKey": "met-butterflies-jp2270-54043.jpg",
+          "width": 3007,
+          "height": 3021,
+          "rights": {
+            "label": "公有领域图像 · CC0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "credit": "Kubo Shunman (?), Butterflies, 19th century. The Metropolitan Museum of Art, H. O. Havemeyer Collection, Bequest of Mrs. H. O. Havemeyer, 1929, JP2270.",
+            "usage": "采用大都会艺术博物馆开放的原尺寸 JPEG，保留整页及馆藏署名。"
+          },
+          "observation": "纸上有五只蝴蝶。中央的深色大蝶一翅向左铺开，另一翅往上弯。右边一只黄蝶迎面飞来，两翅几乎连成一条横线。左上方的题字沿纸边一直写到左下。",
+          "evidence": "大都会艺术博物馆将这张摺物定为19世纪，在 Kubo Shunman 的名字后标了问号。馆藏页没有注明画中地点，五只蝴蝶周围也没有可定位的景物。",
+          "analysis": {
+            "structure": "大蝶的一边翅膀宽到能看清翅脉，另一边只露出窄窄的弧。再看右边那只黄蝶，两翅都薄得像线，全靠正中的小脑袋和两根触角才能辨出朝向。",
+            "borrow": "要画出翅膀转过来的角度，可以保留头和触角，把一侧翅面逐渐收窄。两翼露出的面积差得越多，转身的动作就越明显。",
+            "application": "给自然观察手册画一页“迎面飞来的蝴蝶”。把正面所见的细长轮廓放在展翅图旁，用引线标出两幅图里同一侧的翅尖。"
+          },
+          "writing": {
+            "author": "codex",
+            "referenceSources": [
+              "https://www.metmuseum.org/art/collection/search/54043",
+              "https://collectionapi.metmuseum.org/public/collection/v1/objects/54043",
+              "https://www.metmuseum.org/about-the-met/policies-and-documents/open-access",
+              "https://creativecommons.org/publicdomain/zero/1.0/",
+              "https://images.metmuseum.org/CRDImages/as/original/DP138904.jpg"
+            ],
+            "generatedAt": "2027-01-01T05:09:27.654Z",
+            "inputHash": "38033d6e2ed107296d40f7aacf6328dd7e6dd29e3ce061f6b8f582ab891cdd71"
+          },
+          "addedAt": "2027-01-01T05:09:27.654Z"
+        }
+      ]
     }
   ]
 }
