@@ -1271,6 +1271,235 @@
           "addedAt": "2027-01-01T05:09:27.654Z"
         }
       ]
+    },
+    {
+      "id": "queue-into-the-pantheon",
+      "notBefore": "2027-01-03",
+      "title": "走进罗马万神殿",
+      "approvedBy": "codex",
+      "approvedAt": "2027-01-02T05:10:59.748Z",
+      "featuredIds": [
+        "cma-piranesi-pantheon-1922-5",
+        "met-pantheon-portico-362553",
+        "cma-panini-pantheon-1974-39"
+      ],
+      "artworks": [
+        {
+          "id": "cma-piranesi-pantheon-1922-5",
+          "title": "罗马风景·万神殿",
+          "titleOriginal": "Views of Rome: The Pantheon",
+          "creator": "乔瓦尼·巴蒂斯塔·皮拉内西",
+          "year": "1761年",
+          "category": "time-space",
+          "methods": [
+            "蚀刻与雕版",
+            "斜向透视"
+          ],
+          "topics": [
+            "广场",
+            "门廊"
+          ],
+          "sourceUrl": "https://www.clevelandart.org/art/1922.5",
+          "locations": {
+            "collection": {
+              "id": "cleveland-museum-of-art",
+              "name": "克利夫兰艺术博物馆",
+              "region": "美国俄亥俄州克利夫兰市",
+              "mapQuery": "Cleveland Museum of Art, 11150 East Boulevard, Cleveland, Ohio, USA",
+              "note": "蚀刻与雕版印本，馆方标注版次为 H. V/V。彼得·M. 希区柯克夫妇家人捐赠，馆藏编号 1922.5。",
+              "isImpression": true,
+              "sourceUrl": "https://www.clevelandart.org/art/1922.5",
+              "checkedAt": "2027-01-02",
+              "verification": "source"
+            },
+            "depicted": [
+              {
+                "id": "pantheon-rome",
+                "name": "罗马万神殿",
+                "region": "意大利罗马",
+                "note": "从万神殿前的广场望向门廊，右侧可见圆厅外墙。版画记录了山花后方还有两座钟塔时的外观。地图指向万神殿，未标定画家的观察位置。",
+                "mapQuery": "Pantheon, Piazza della Rotonda, Roma, Italia",
+                "sourceUrl": "https://www.clevelandart.org/art/1922.5",
+                "checkedAt": "2027-01-02",
+                "verification": "source"
+              }
+            ]
+          },
+          "imageKey": "cma-piranesi-pantheon-1922-5.jpg",
+          "width": 6595,
+          "height": 4584,
+          "rights": {
+            "label": "公有领域图像 · CC0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "credit": "Giovanni Battista Piranesi, Views of Rome: The Pantheon, 1761. The Cleveland Museum of Art, Gift of the family of Mr. and Mrs. Peter M. Hitchcock, 1922.5.",
+            "usage": "使用克利夫兰艺术博物馆开放的全尺寸 TIFF，按原像素转为 JPEG（质量 95），未裁切。"
+          },
+          "observation": "八根高柱托着三角形山花，柱脚边站着三三两两的小人。两座钟塔从山花后面露出来。画面右侧，深色的弧墙上叠着几层拱，墙脚有一条窄路。",
+          "evidence": "克利夫兰艺术博物馆将这张印本著录为皮拉内西《罗马风景》系列中的万神殿外景，年代为1761年。馆藏目录将图像列为 CC0。",
+          "analysis": {
+            "structure": "沿正面八根柱子往右数，数到第八根，视线刚好拐个弯。侧面的两根柱子紧挨着它，柱头一个比一个低。正面摊开那么宽，门廊的进深只占了右边一小条。",
+            "borrow": "画一排有进深的柱廊，稍稍偏离中轴，让最外侧那根柱子同时充当横排的末尾和纵排的开头。",
+            "application": "给老街画步行导览图，挑一处转角画骑楼。把正面店铺的招牌画全，再沿侧面逐渐缩短柱间距，让人看出过了街角还能沿廊走。"
+          },
+          "writing": {
+            "author": "codex",
+            "referenceSources": [
+              "https://www.clevelandart.org/art/1922.5",
+              "https://openaccess-api.clevelandart.org/api/artworks/1922.5",
+              "https://www.clevelandart.org/open-access",
+              "https://creativecommons.org/publicdomain/zero/1.0/",
+              "https://www.turismoroma.it/en/places/pantheon",
+              "https://openaccess-cdn.clevelandart.org/1922.5/1922.5_full.tif"
+            ],
+            "generatedAt": "2027-01-02T05:10:32.608Z",
+            "inputHash": "dafabad7ed14f69e48ab54d8fc4cf4ad0c414b44e45de4ad836a0f59f09ecd23"
+          },
+          "addedAt": "2027-01-02T05:10:32.608Z"
+        },
+        {
+          "id": "met-pantheon-portico-362553",
+          "title": "万神殿门廊平面图",
+          "titleOriginal": "Pantheon, portico, plan (recto); Pantheon, portico, details and perspective (verso)",
+          "creator": "法国佚名绘图者",
+          "year": "16世纪早期至中期",
+          "category": "time-space",
+          "methods": [
+            "建筑测绘",
+            "平面投影"
+          ],
+          "topics": [
+            "柱距",
+            "入口通道"
+          ],
+          "sourceUrl": "https://www.metmuseum.org/art/collection/search/362553",
+          "locations": {
+            "collection": {
+              "id": "metropolitan-museum-of-art",
+              "name": "大都会艺术博物馆",
+              "region": "美国纽约州纽约市",
+              "mapQuery": "The Metropolitan Museum of Art, 1000 Fifth Avenue, New York, USA",
+              "note": "《戈德施密特剪贴簿》中的一张双面图纸，深褐色墨水、黑色粉笔及刻线，纸张高59厘米、宽44厘米。馆藏编号 68.769.1，本站展示正面。",
+              "sourceUrl": "https://www.metmuseum.org/art/collection/search/362553",
+              "checkedAt": "2027-01-02",
+              "verification": "source"
+            },
+            "depicted": [
+              {
+                "id": "pantheon-rome",
+                "name": "罗马万神殿",
+                "region": "意大利罗马",
+                "note": "图纸画的是罗马万神殿北面的门廊及其与圆厅相接的部分。图上方朝东，临广场的一排柱子在左边。地图指向万神殿，柱位和尺寸以这张历史测绘图为准。",
+                "mapQuery": "Pantheon, Piazza della Rotonda, Roma, Italia",
+                "sourceUrl": "https://www.metmuseum.org/art/collection/search/362553",
+                "checkedAt": "2027-01-02",
+                "verification": "source"
+              }
+            ]
+          },
+          "imageKey": "met-pantheon-portico-362553.jpg",
+          "width": 2941,
+          "height": 3749,
+          "rights": {
+            "label": "公有领域图像 · CC0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "credit": "Anonymous, French, Pantheon, portico, plan (recto), early to mid-16th century. The Metropolitan Museum of Art, Purchase, Rogers Fund, Joseph Pulitzer Bequest, and Mark J. Millard Gift, 1968, 68.769.1.",
+            "usage": "使用大都会艺术博物馆提供的图纸正面原尺寸 JPEG（DP247620），保留全页和馆藏署名。"
+          },
+          "observation": "纸张左边竖排着八个方框，每个框里都有圆。只有四行方框向右排成三列。两道半圆弧一上一下，夹着中间的空白。细线旁写着小字和数字。",
+          "evidence": "大都会艺术博物馆将这张图纸归于16世纪早中期的法国佚名绘图者。馆刊中卡罗琳·耶克斯的研究以图1对照正反两面，指出正面左侧是万神殿朝北的前排柱子。馆方将图像标为公有领域。",
+          "analysis": {
+            "structure": "把手指放在左边第四根和第五根柱子之间，往右划，正好能一直划到门口。上下两侧各有几排柱子排得很深，反倒把中间这条没画线的路衬了出来。",
+            "borrow": "平面图上可以先把障碍物画清楚。柱脚占多大就画多大，留出的空隙自然会显出哪条路直通入口。",
+            "application": "画集市摊位图时，按比例标出棚柱和摊桌。试着从街口沿纸面走到服务台，看看哪张桌子会挡住推婴儿车的人。"
+          },
+          "writing": {
+            "author": "codex",
+            "referenceSources": [
+              "https://www.metmuseum.org/art/collection/search/362553",
+              "https://collectionapi.metmuseum.org/public/collection/v1/objects/362553",
+              "https://www.metmuseum.org/about-the-met/policies-and-documents/open-access",
+              "https://creativecommons.org/publicdomain/zero/1.0/",
+              "https://resources.metmuseum.org/resources/metpublications/pdf/Drawings_of_the_Pantheon_in_Goldschmidt_Scrapbook_The_Metropolitan_Museum_Journal_v_48_2013.pdf",
+              "https://www.turismoroma.it/en/places/pantheon",
+              "https://images.metmuseum.org/CRDImages/dp/original/DP247620.jpg"
+            ],
+            "generatedAt": "2027-01-02T05:10:32.608Z",
+            "inputHash": "588daff8e8ed6a67221bd76e0ae4ca3134eebfdd0617f888a319e3a52b6addb2"
+          },
+          "addedAt": "2027-01-02T05:10:32.608Z"
+        },
+        {
+          "id": "cma-panini-pantheon-1974-39",
+          "title": "罗马万神殿内景",
+          "titleOriginal": "Interior of the Pantheon, Rome",
+          "creator": "乔瓦尼·保罗·帕尼尼",
+          "year": "1747年",
+          "category": "time-space",
+          "methods": [
+            "室内透视",
+            "明暗对照"
+          ],
+          "topics": [
+            "穹顶",
+            "天光"
+          ],
+          "sourceUrl": "https://www.clevelandart.org/art/1974.39",
+          "locations": {
+            "collection": {
+              "id": "cleveland-museum-of-art",
+              "name": "克利夫兰艺术博物馆",
+              "region": "美国俄亥俄州克利夫兰市",
+              "mapQuery": "Cleveland Museum of Art, 11150 East Boulevard, Cleveland, Ohio, USA",
+              "note": "布面油画，未装框时高127厘米、宽97.8厘米。J. H. 韦德基金购藏，馆藏编号 1974.39。",
+              "sourceUrl": "https://www.clevelandart.org/art/1974.39",
+              "checkedAt": "2027-01-02",
+              "verification": "source"
+            },
+            "depicted": [
+              {
+                "id": "pantheon-rome",
+                "name": "罗马万神殿",
+                "region": "意大利罗马",
+                "note": "画家从罗马万神殿的圆厅向入口望去，穿过敞开的大门还能看见门廊。画中是18世纪的殿内陈设，地图指向万神殿。",
+                "mapQuery": "Pantheon, Piazza della Rotonda, Roma, Italia",
+                "sourceUrl": "https://www.clevelandart.org/art/1974.39",
+                "checkedAt": "2027-01-02",
+                "verification": "source"
+              }
+            ]
+          },
+          "imageKey": "cma-panini-pantheon-1974-39.jpg",
+          "width": 5272,
+          "height": 6768,
+          "rights": {
+            "label": "公有领域图像 · CC0",
+            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "credit": "Giovanni Paolo Panini, Interior of the Pantheon, Rome, 1747. The Cleveland Museum of Art, Purchase from the J. H. Wade Fund, 1974.39.",
+            "usage": "使用克利夫兰艺术博物馆开放的全尺寸 TIFF，按原像素转为 JPEG（质量 97），未裁切。"
+          },
+          "observation": "穹顶上一圈圈方格向上收小，顶端的椭圆开口里露出蓝天和白云。门洞右上方有一块近圆形的亮斑，横跨两道檐线。地面铺着方格和圆形图案，几群人散在其间。",
+          "evidence": "克利夫兰艺术博物馆将这幅油画定为1747年，指出画中门外可见万神殿的门廊。罗马市旅游局的建筑介绍说明穹顶中央开有圆孔。馆方开放目录将图像标为 CC0。",
+          "analysis": {
+            "structure": "穹顶的开口和门边的光斑，远看像一大一小两个圆。再看圆里面，顶上那一个装着云，下面那一个却能看见窗框。顺着这两处亮色，眼睛就从天上落回了墙上。",
+            "borrow": "要让人看出光落在哪儿，给受光的墙留几道连续的线。线从暗处穿进亮处，再从另一端出来，墙面就连起来了。",
+            "application": "给教室画冬日采光图，把上午和下午的光斑分画在两张图上。两张都留着同一排课桌和地砖，学生能直接数出阳光挪过了几排座位。"
+          },
+          "writing": {
+            "author": "codex",
+            "referenceSources": [
+              "https://www.clevelandart.org/art/1974.39",
+              "https://openaccess-api.clevelandart.org/api/artworks/1974.39",
+              "https://www.clevelandart.org/open-access",
+              "https://creativecommons.org/publicdomain/zero/1.0/",
+              "https://www.turismoroma.it/en/places/pantheon",
+              "https://openaccess-cdn.clevelandart.org/1974.39/1974.39_full.tif"
+            ],
+            "generatedAt": "2027-01-02T05:10:32.608Z",
+            "inputHash": "24ceec9cca035486fa5ec4e5b86fc9d640ec72a5b276f07bf521ce1abb34ec81"
+          },
+          "addedAt": "2027-01-02T05:10:32.608Z"
+        }
+      ]
     }
   ]
 }
